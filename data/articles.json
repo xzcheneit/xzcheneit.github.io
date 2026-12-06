@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-06T03:16:34.931827+00:00",
+  "generatedAt": "2026-12-06T13:33:26.963783+00:00",
   "windowDays": 14,
   "coverage": {
     "latest": "2026-12-06T00:00:00+00:00",
-    "earliest": "2026-11-22T10:00:00+00:00",
-    "count": 1241
+    "earliest": "2026-11-23T10:00:00+00:00",
+    "count": 1231
   },
   "sources": [
     {
@@ -163,7 +163,7 @@
     }
   ],
   "buildReport": {
-    "generatedAt": "2026-12-06T03:16:34.931827+00:00",
+    "generatedAt": "2026-12-06T13:33:26.963783+00:00",
     "windowDays": 14,
     "sources": [
       {
@@ -392,6 +392,20 @@
       },
       {
         "url": "https://www.nature.com/nphys.rss",
+        "ok": true,
+        "status": 200,
+        "contentType": "application/rss+xml; charset=utf-8",
+        "entries": 8,
+        "bozo": false,
+        "error": "",
+        "latestArticleAt": "2026-12-04T00:00:00+00:00",
+        "key": "NatPhys",
+        "journal": "Nature Physics",
+        "type": "published",
+        "origin": "recent"
+      },
+      {
+        "url": "https://www.nature.com/ncomms.rss",
         "ok": false,
         "status": 200,
         "contentType": "text/html; charset=utf-8",
@@ -399,25 +413,11 @@
         "bozo": true,
         "error": "HTTP 200 response is not a recognized RSS/Atom feed",
         "latestArticleAt": null,
-        "key": "NatPhys",
-        "journal": "Nature Physics",
-        "type": "published",
-        "origin": "recent",
-        "retainedItems": 8
-      },
-      {
-        "url": "https://www.nature.com/ncomms.rss",
-        "ok": true,
-        "status": 200,
-        "contentType": "application/rss+xml; charset=utf-8",
-        "entries": 8,
-        "bozo": false,
-        "error": "",
-        "latestArticleAt": "2026-12-06T00:00:00+00:00",
         "key": "NatCommun",
         "journal": "Nature Communications",
         "type": "published",
-        "origin": "recent"
+        "origin": "recent",
+        "retainedItems": 8
       },
       {
         "url": "https://www.nature.com/nmat.rss",
@@ -435,17 +435,18 @@
       },
       {
         "url": "https://www.nature.com/nnano.rss",
-        "ok": true,
+        "ok": false,
         "status": 200,
-        "contentType": "application/rss+xml; charset=utf-8",
-        "entries": 8,
-        "bozo": false,
-        "error": "",
-        "latestArticleAt": "2026-12-04T00:00:00+00:00",
+        "contentType": "text/html; charset=utf-8",
+        "entries": 0,
+        "bozo": true,
+        "error": "HTTP 200 response is not a recognized RSS/Atom feed",
+        "latestArticleAt": null,
         "key": "NatNano",
         "journal": "Nature Nanotechnology",
         "type": "published",
-        "origin": "recent"
+        "origin": "recent",
+        "retainedItems": 8
       },
       {
         "url": "https://www.science.org/action/showFeed?feed=rss&jc=science&type=etoc",
@@ -480,10 +481,10 @@
         "ok": true,
         "status": 200,
         "contentType": "text/xml",
-        "entries": 12,
+        "entries": 3,
         "bozo": false,
         "error": "",
-        "latestArticleAt": "2026-12-05T01:00:36+00:00",
+        "latestArticleAt": "2026-12-05T15:00:41+00:00",
         "key": "NanoLett",
         "journal": "Nano Letters",
         "type": "published",
@@ -647,7 +648,7 @@
         "origin": "rss"
       }
     ],
-    "retainedItems": 27
+    "retainedItems": 35
   },
   "items": [
     {
@@ -672,6 +673,34 @@
       "link": "https://www.nature.com/articles/s41467-026-79915-6",
       "doi": "10.1038/s41467-026-79915-6",
       "summary": "Nature Communications, Published online: 06 December 2026; doi:10.1038/s41467-026-79915-6 Detecting chemical warfare agents is critical for public safety, though it is challenging to detect agents with fluorescent mechanisms. Here the authors design a dithienylethene derivative for fluorescent and colorimetric detection of chemical warfare agent simulants."
+    },
+    {
+      "journalKey": "NanoLett",
+      "journal": "Nano Letters",
+      "journalShort": "Nano Lett.",
+      "type": "published",
+      "title": "Biphenyl-Driven Nanoconfinement Enables Strong Adhesion and Low-Loss Dielectric Functionality",
+      "authors": [
+        "Pengyu Liu, Li Li, Zhangqin Yang, Tao Chen, and Xinxing Zhang"
+      ],
+      "date": "2026-12-05T15:00:41+00:00",
+      "link": "https://pubs.acs.org/nalefd/article/doi/10.1021/acs.nanolett.6c04924/5481807/Biphenyl-Driven-Nanoconfinement-Enables-Strong",
+      "doi": "10.1021/acs.nanolett.6c04924",
+      "summary": "Abstract Polymer adhesives for emerging electronic assemblies increasingly require strong adhesion with low-loss dielectric performance, yet these functions are governed by distinct molecular motions that are difficult to regulate concurrently. Herein, we devise a biphenyl-driven nanoconfinement strategy that simultaneously restricts segmental mobility and dipolar orientational mobility within a polymer adhesive network. Biphenyl organization generates a nanoconfined environment to limit excessive segmental rearrangement while maintaining localized hysteretic accommodation, resisting deformation-induced damage, and improving adhesion strength by nearly 96% to 8.03 MPa. Meanwhile, the same confined environment restricts local dipolar orientational mobility, thereby slowing dipolar relaxation and weakening field-induced dipole alignment, which together reduce dielectric dissipation (0.005@1 MHz). The adhesive maintains low dielectric loss and effective signal transmission at GHz frequencies, demonstrating its potential for high-frequency electronic applications. This work restricts segmental mobility and dipolar orientational mobility through a common local structural origin, integrating strong adhesion and low-loss dielectric functionality in polymer adhesives."
+    },
+    {
+      "journalKey": "NanoLett",
+      "journal": "Nano Letters",
+      "journalShort": "Nano Lett.",
+      "type": "published",
+      "title": "Angstrom-Confined Helix/SiN x Nanopore: Nonlinear Ion Transport and Single-Molecule Redox Monitoring",
+      "authors": [
+        "Liyuan Liang, Meili Ren, Quan Gan, Limin Xiang, Xun Chen, Andy Zeng, Daming Zhou, Jing Wang, Chunyu Zeng, and Ken Chen"
+      ],
+      "date": "2026-12-05T15:00:41+00:00",
+      "link": "https://pubs.acs.org/nalefd/article/doi/10.1021/acs.nanolett.6c04864/5481806/Angstrom-Confined-Helix-SiNx-Nanopore-Nonlinear",
+      "doi": "10.1021/acs.nanolett.6c04864",
+      "summary": "Abstract Ion transport under angstrom-scale confinement is central to nanofluidics, but how confined transport couples with single-molecule reactions remains unclear. Here, we extend our helix/SiN x hybrid nanopore platform to probe nonlinear ion transport and single-molecule redox dynamics in an ∼0.75 nm chemically defined cavity. The hybrid pore exhibits ionic Coulomb blockade (ICB)-like conductance suppression at low bias (a phenomenological signature we do not assign to a definitive single-ion charging mechanism) and photoinduced modulation of the channel current, which systematic concentration-, pH-, and ion-dependent measurements attribute to the interplay of size exclusion, ion dehydration, and interfacial electrostatics. The confined cavity further enables real-time single-molecule tracking of the oxidation of two biologically important antioxidants (epigallocatechin and glutathione), which is unattainable in bare SiN x pores. This work establishes the helix/SiN x architecture as a tunable single-molecule nanodevice, bridging angstrom-scale nanofluidics and single-molecule chemistry."
     },
     {
       "journalKey": "PRResearch",
@@ -942,48 +971,6 @@
       "link": "https://www.nature.com/articles/s41467-026-79842-6",
       "doi": "10.1038/s41467-026-79842-6",
       "summary": "Nature Communications, Published online: 05 December 2026; doi:10.1038/s41467-026-79842-6 Tin–lead perovskite solar cells require thick absorbers but face limited charge transport and unstable interfaces. Zhou et al. develop nanostructured indium tin oxide contact layers, enabling efficient, stable single-junction and tandem solar cells."
-    },
-    {
-      "journalKey": "NanoLett",
-      "journal": "Nano Letters",
-      "journalShort": "Nano Lett.",
-      "type": "published",
-      "title": "Reconfigurable Superconducting Logic for On-Chip Photon Coincidence Detection",
-      "authors": [
-        "Gabriel Le Guay, Matteo Castellani, Evan B. Golden, Reed Foster, Francesca Incalza, Alejandro Simon, Owen Medeiros, Phillip D. Keathley, and Karl K. Berggren"
-      ],
-      "date": "2026-12-04T21:00:33+00:00",
-      "link": "https://pubs.acs.org/nalefd/article/doi/10.1021/acs.nanolett.6c04016/5481595/Reconfigurable-Superconducting-Logic-for-On-Chip",
-      "doi": "10.1021/acs.nanolett.6c04016",
-      "summary": "Abstract Scaling photonic quantum-information platforms requires arrays of superconducting nanowire single-photon detectors (SNSPDs) for feedforward control, in which optical operations are conditioned on Bell-state measurements relying on photon-coincidence detections. On-chip superconducting cryotron electronics, performing logic on detector outputs and driving optical modulators, could reduce latency and room-temperature interconnect complexity for feedforward schemes. To date, no cryotron circuits designed for this purpose have been demonstrated. We demonstrate a bias-programmable logic gate based on three nanocryotrons (nTrons) that implements selectable AND (coincidence), XOR (odd-parity), and OR functions. It operates on two electrical pulses at 4.2 K, with bit-error rates below 10 –3 , bias margins up to ±20.2%, and operation extending to 25 MHz over narrower bias windows. It performs coincidence and odd-parity detection on two SNSPDs’ outputs with bit-error rates below 3.2 × 10 –2 . As proof-of-concept, we show that nTrons can drive capacitive loads up to 1.15 V, potentially enabling compatibility with electro-optic modulators in feedforward schemes."
-    },
-    {
-      "journalKey": "NanoLett",
-      "journal": "Nano Letters",
-      "journalShort": "Nano Lett.",
-      "type": "published",
-      "title": "Loss of Desmin Intermediate Filaments with Aging Alters Muscle Progenitor Cell Mechanosensitivity",
-      "authors": [
-        "Jing Zhou, Gabriela Woollard, Harsimran Kaur, Mohammad Jafari, Atharva Agashe, Kandarp M. Dave, Kun Man, Fabrisia Ambrosio, Amrinder S. Nain, Farid Alisafaei, and Kai Wang"
-      ],
-      "date": "2026-12-04T20:00:43+00:00",
-      "link": "https://pubs.acs.org/nalefd/article/doi/10.1021/acs.nanolett.6c03869/5481592/Loss-of-Desmin-Intermediate-Filaments-with-Aging",
-      "doi": "10.1021/acs.nanolett.6c03869",
-      "summary": "Abstract The skeletal muscle extracellular matrix (ECM) comprises a fibrous network that regulates the phenotype and function of muscle progenitor/stem cells (MPCs), the major cell type responsible for muscle growth and repair. Aging has been shown to alter ECM fiber size and MPC behavior. However, how aging affects MPC-fiber interactions and subsequent cell fate decisions remains unclear. Using theoretical modeling and a defined fiber system, we found that age-related loss of the intermediate filament protein desmin alters MPC mechanosensitivity. Compared to young MPCs, old MPCs exhibited reduced desmin expression and exaggerated mechanoresponses to increased fiber diameter, including enhanced cell elongation, focal adhesion assembly, and nuclear deformation. This heightened mechanosensitivity promoted YAP nuclear localization and cell activation in old MPCs. Reducing desmin in young MPCs recapitulated key morphological and activation phenotypes observed in old cells. Together, these findings reveal desmin loss as a mechanism contributing to age-dependent changes in MPC mechanosensitivity."
-    },
-    {
-      "journalKey": "NanoLett",
-      "journal": "Nano Letters",
-      "journalShort": "Nano Lett.",
-      "type": "published",
-      "title": "Atomic-Scale Interfacial Displacement in AlScN/AlN Heterostructures",
-      "authors": [
-        "Yubo Ma, Yuhao Yin, Yuehui Li, Junyue Han, Chang Liu, Dan Xu, Yuchang Cai, Zhengshang Yan, Ping Li, Shizhao Fan, and Yuanwei Sun"
-      ],
-      "date": "2026-12-04T10:00:36+00:00",
-      "link": "https://pubs.acs.org/nalefd/article/doi/10.1021/acs.nanolett.6c03888/5481215/Atomic-Scale-Interfacial-Displacement-in-AlScN-AlN",
-      "doi": "10.1021/acs.nanolett.6c03888",
-      "summary": "Abstract Wurtzite ferroelectrics hold transformative potential for microelectronics applications such as high-electron-mobility transistors, where inserting a few AlN atomic layers between the AlScN barrier and GaN channel is crucial to enhancing device performance by reducing alloy scattering and improving interface smoothness. However, the atomic-scale structure of AlScN/AlN interfaces is not yet precisely characterized. Here, we directly measure displacement at metal-polar (M-polar) and nitrogen-polar (N-polar) Al 0.7 Sc 0.3 N/AlN interfaces via quantitative annular bright field imaging. At the M-polar interface, Δ r increases from 57.9 to 71.2 pm within three-unit cells, whereas at the N-polar interface the magnitude of Δ r increases from −66.0 to −70.6 pm. Electron energy-loss spectroscopy analysis, based on changes in the Al-L 2,3 edge fine structure, suggests that the observed structural changes are spatially consistent with preferential accumulation of nitrogen vacancies at the M-polar interface. Our atomic study provides valuable insights for developing high-performance AlScN-based ferroelectric devices at the atomic scale."
     },
     {
       "journalKey": "PRL",
@@ -2724,90 +2711,6 @@
       "arxiv": "https://arxiv.org/abs/2603.11037v1"
     },
     {
-      "journalKey": "NanoLett",
-      "journal": "Nano Letters",
-      "journalShort": "Nano Lett.",
-      "type": "published",
-      "title": "Electron–Hole Cascade Dynamics Leading to Critical Transition in van der Waals Crystals",
-      "authors": [
-        "Mihir Kumar Sahoo, Takuya Iwasaki, Jun-ichi Inoue, and Masanobu Iwanaga"
-      ],
-      "date": "2026-12-04T09:00:44+00:00",
-      "link": "https://pubs.acs.org/nalefd/article/doi/10.1021/acs.nanolett.6c04936/5481205/Electron-Hole-Cascade-Dynamics-Leading-to-Critical",
-      "doi": "10.1021/acs.nanolett.6c04936",
-      "summary": "Abstract 2D materials have attracted significant interest over the past 20 years. Monolayers have been a major issue in the growth and characterization, whereas multilayers have been far less explored. Here, we show extremely nonlinear, critically high-density electron–hole ( e - h ) dynamics in van der Waals MoS 2 crystals of multilayers at room temperature. A series of prominent nonlinear effects in MoS 2 crystals of various nm thicknesses is substantiated under continuous-wave laser excitation, which starts at excitons and finally reaches a critically high-density state, e - h plasma (EHP) at an in-plane excitation density in the order of 10 12 cm –2 . The uncovered cascade dynamics holds the generality in the MoS 2 crystals and is formulated using extended rate equations. Furthermore, the critical threshold to generate EHP was found to be effectively reduced by laser microfabrication of MoS 2 crystalline flakes. Our findings strongly suggest the EHP generation and make it more practically feasible in microfabricated crystals."
-    },
-    {
-      "journalKey": "NanoLett",
-      "journal": "Nano Letters",
-      "journalShort": "Nano Lett.",
-      "type": "published",
-      "title": "PNA:DNA Hybrid Three-Way Junctions and Mesojunctions",
-      "authors": [
-        "Bharath Raj Madhanagopal, Akul Patel, Sandip Mandal, Hannah Talbot, John A. Geary, Krishna N. Ganesh, Prabal K. Maiti, and Arun Richard Chandrasekaran"
-      ],
-      "date": "2026-12-04T09:00:44+00:00",
-      "link": "https://pubs.acs.org/nalefd/article/doi/10.1021/acs.nanolett.6c04571/5481199/PNA-DNA-Hybrid-Three-Way-Junctions-and",
-      "doi": "10.1021/acs.nanolett.6c04571",
-      "summary": "Abstract Three-way junctions are fundamental structural motifs that introduce branch points into DNA nanostructures. While conventional three-way DNA junctions are well-known, mesojunctions are relatively unexplored. Here, we report the synthesis of peptide nucleic acid (PNA)/DNA hybrid three-way conventional and mesojunctions, containing a 14 bp duplex DNA arm and two PNA/DNA hybrid arms. We show that the PNA/DNA mesojunction can be assembled in magnesium-free buffers containing calcium or sodium salts. PNA/DNA hybrid junctions and mesojunctions exhibit a higher thermal stability than their DNA counterparts. Fully atomistic molecular dynamics simulations showed the influence of counterions and PNA strands on the geometry of the junctions, providing insights into their structural stability, complementing the experimental results. Furthermore, PNA/DNA hybrid junctions assembled in sodium exhibited higher nuclease resistance against DNase I. Our results pave the way for PNA/DNA hybrid three-way junctions to be integrated into complex DNA nanostructure designs to improve their structural and enzymatic stabilities."
-    },
-    {
-      "journalKey": "NanoLett",
-      "journal": "Nano Letters",
-      "journalShort": "Nano Lett.",
-      "type": "published",
-      "title": "Optomechanical Parametric Control of Mid-Infrared Photons via Molecular Vibrational Polariton",
-      "authors": [
-        "Ryoko Sakuma, Koji Sakai, Hajime Okamoto, Motoki Asano, and Hiroshi Yamaguchi"
-      ],
-      "date": "2026-12-04T08:00:43+00:00",
-      "link": "https://pubs.acs.org/nalefd/article/doi/10.1021/acs.nanolett.6c03690/5481190/Optomechanical-Parametric-Control-of-Mid-Infrared",
-      "doi": "10.1021/acs.nanolett.6c03690",
-      "summary": "Abstract Controlling mid-infrared (MIR) photons using well-developed telecom photonic platforms would enable new functionalities in molecular and quantum photonics. However, establishing efficient interactions between MIR and telecom photons remains challenging due to their large spectral separation and weak nonlinear coupling. Here, we demonstrate optomechanical control of MIR photons mediated by vibrational polaritons, suggesting a pathway toward photon–photon interaction between MIR and telecom fields across distant spectral regions. Using a Fabry–Pérot cavity incorporating a vibrationally active polymer, we observe telecom-driven attenuation of MIR photons at 9.5 μm with a modulation depth of ∼1% under a 4 mW pump. The linear power dependence, mixing-ratio dependence, and detuning response are consistent with an optomechanical cooling mechanism involving MIR-to-telecom photon conversion enabled through strong light–matter coupling. This approach establishes a polaritonic optomechanical platform for bridging disparate spectral regimes and provides a dissipation-engineered route toward hybrid MIR photonics and quantum transduction."
-    },
-    {
-      "journalKey": "NanoLett",
-      "journal": "Nano Letters",
-      "journalShort": "Nano Lett.",
-      "type": "published",
-      "title": "Hidden Phases and Natural Heterostructures in Monochalcogenide Crystals",
-      "authors": [
-        "Hardeep, Manvi Verma, Animesh Bhui, Namadi Manoja, Shibu Meher, Vivek Kumar, Abhishek Singh, Abhik Choudhury, Kanishka Biswas, and Akshay Singh"
-      ],
-      "date": "2026-12-04T08:00:43+00:00",
-      "link": "https://pubs.acs.org/nalefd/article/doi/10.1021/acs.nanolett.6c04465/5481179/Hidden-Phases-and-Natural-Heterostructures-in",
-      "doi": "10.1021/acs.nanolett.6c04465",
-      "summary": "Abstract Layered van der Waals monochalcogenides are materials with remarkable anisotropic optoelectronic properties and have applications in third-generation photovoltaics and thermoelectrics. Existing studies use both bulk crystals and exfoliated flakes, assuming a complete phase uniformity. We discover intrinsic hidden phases in both GeSe and SnSe bulk crystals below the X-ray diffraction detection limit. Using electron and optical microscopies with spectroscopic measurements, we found secondary phases including dichalcogenides and amorphous Ge inclusions. Remarkably, naturally occurring GeSe 2 –GeSe heterostructures have atomically sharp vertical interfaces and diffuse lateral interfaces. We propose a universal cation vacancy-driven mechanism for local stoichiometry fluctuations that lead to secondary phase formation. We then grow self-organized phase-alternate nanolamellae in near-eutectic composition crystals. The findings suggest that the monochalcogenide–dichalcogenide system offers a rich phase space for tuning electronic, optical, and thermal properties, without extrinsic alloying, doping, or deliberate defect engineering."
-    },
-    {
-      "journalKey": "NanoLett",
-      "journal": "Nano Letters",
-      "journalShort": "Nano Lett.",
-      "type": "published",
-      "title": "Three-Dimensional Imaging of High-Density Dislocation Networks and Their Interactions Using Multislice Electron Ptychography",
-      "authors": [
-        "Eegene Clara Chung, Anand Ithepalli, Naomi Pieczulewski, Chia-Hao Lee, Steven Zeltmann, Keun-Yeol Park, Celesta S. Chang, Debdeep Jena, and David A. Muller"
-      ],
-      "date": "2026-12-04T08:00:43+00:00",
-      "link": "https://pubs.acs.org/nalefd/article/doi/10.1021/acs.nanolett.6c04799/5481176/Three-Dimensional-Imaging-of-High-Density",
-      "doi": "10.1021/acs.nanolett.6c04799",
-      "summary": "Abstract The development of novel devices often involves combining functional materials and substrates, each chosen for properties such as low-loss or thermal conductivity. This, however, can introduce a large lattice mismatch and high density of structural defects that may limit device performance by trapping charge or creating leakage pathways. Such is the case for integrating superconducting TiN with a low-loss sapphire substrate. Here we use the depth-sectioning capabilities of multislice electron ptychography to image an epitaxial TiN/sapphire interface, revealing a dense network of dislocations and their atomic-scale interactions in three dimensions. We find misfit dislocations spaced ∼1.6 nm apart and track the out-of-plane crossings of the misfits as well as transitions into threading and screw dislocations, details which are obscured in conventional imaging methods. The ability to correlate specific dislocation types and their interactions in extremely small volumes and at high densities is valuable for understanding structure–property relations even in modern, scaled devices."
-    },
-    {
-      "journalKey": "NanoLett",
-      "journal": "Nano Letters",
-      "journalShort": "Nano Lett.",
-      "type": "published",
-      "title": "Interlayer-Confined Plasmonic Nanoreactors Enable Ambient Defluorination and Mineralization of Perfluorooctanoic Acid",
-      "authors": [
-        "Haklae Lee, Jiahan He, Paul J. M. Smeets, and Kimberly A. Gray"
-      ],
-      "date": "2026-12-04T08:00:43+00:00",
-      "link": "https://pubs.acs.org/nalefd/article/doi/10.1021/acs.nanolett.6c04397/5481171/Interlayer-Confined-Plasmonic-Nanoreactors-Enable",
-      "doi": "10.1021/acs.nanolett.6c04397",
-      "summary": "Abstract Nanoconfinement can reprogram chemical reactivity by reshaping interfacial interactions and local reaction environments, offering new opportunities for chemical transformations beyond conventional nanomaterials. Here, we design tunable interlayer-confined plasmonic nanoreactors that engineer nanoconfinement effects to activate exceptionally stable C–F bonds and mineralize perfluorooctanoic acid (PFOA) under ambient, additive-free conditions. Tailoring the interlayer spacing regulates nanoscale interparticle coupling and establishes a confined redox microenvironment unattainable in unconfined, bulk-phase nanomaterials. Under UV excitation, the nanoreactors achieve 75.2% defluorination within 12 h and 30.7% mineralization within 24 h while maintaining comparable defluorination efficiencies in the presence of two representative natural organic matter additives. Scavenger experiments and comprehensive byproduct analysis reveal a confinement-enabled reduction–oxidation synergy involving aqueous electrons and singlet oxygen, with closure of carbon and fluorine mass balances. These findings demonstrate interlayer nanoconfinement as a materials design strategy for controlling localized reactivity and activating otherwise recalcitrant chemical bonds in environmentally persistent molecules."
-    },
-    {
       "journalKey": "SciAdv",
       "journal": "Science Advances",
       "journalShort": "Sci Adv.",
@@ -3511,6 +3414,104 @@
       "summary": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03526-w Gas pressure."
     },
     {
+      "journalKey": "NatPhys",
+      "journal": "Nature Physics",
+      "journalShort": "Nat Phys.",
+      "type": "published",
+      "title": "Quantum skyrmion topology outlives entanglement",
+      "authors": [
+        "Xujing Liu",
+        "Sergey I. Bozhevolnyi"
+      ],
+      "date": "2026-12-04T00:00:00+00:00",
+      "link": "https://www.nature.com/articles/s41567-026-03546-3",
+      "doi": "10.1038/s41567-026-03546-3",
+      "summary": "Nature Physics, Published online: 04 December 2026; doi:10.1038/s41567-026-03546-3 Integrated nanophotonics can be used to implement quantum information technologies. An integrated platform with on-chip preparation of quantum skyrmions enables preservation of skyrmion properties in the presence of noise, outliving entanglement."
+    },
+    {
+      "journalKey": "NatPhys",
+      "journal": "Nature Physics",
+      "journalShort": "Nat Phys.",
+      "type": "published",
+      "title": "A singular system",
+      "authors": [
+        "Ingrid Stairs"
+      ],
+      "date": "2026-12-04T00:00:00+00:00",
+      "link": "https://www.nature.com/articles/s41567-026-03549-0",
+      "doi": "10.1038/s41567-026-03549-0",
+      "summary": "Nature Physics, Published online: 04 December 2026; doi:10.1038/s41567-026-03549-0 A system with two neutron stars has a barely bound orbit, which is promising for tests of general relativity. During the very close passage through the periastron, gravitational waves are emitted that may be seen by future experiments."
+    },
+    {
+      "journalKey": "NatPhys",
+      "journal": "Nature Physics",
+      "journalShort": "Nat Phys.",
+      "type": "published",
+      "title": "A millisecond pulsar in an extremely eccentric double neutron star system",
+      "authors": [
+        "Z. L. Yang",
+        "J. L. Han",
+        "L. G. Hou",
+        "Z. W. Chen",
+        "Y. Gong",
+        "Y. L. Guo",
+        "Y. J. Lu",
+        "C. Zhang",
+        "K. Y. Song",
+        "B. Liu",
+        "D. Lai",
+        "C. Wang",
+        "W. Q. Su",
+        "P. F. Wang",
+        "X. P. You",
+        "N. N. Cai",
+        "Q. Gao",
+        "W. C. Jing",
+        "B. Wang",
+        "H. G. Wang",
+        "T. Wang",
+        "J. Xu",
+        "Y. Yan",
+        "D. J. Zhou"
+      ],
+      "date": "2026-12-04T00:00:00+00:00",
+      "link": "https://www.nature.com/articles/s41567-026-03535-6",
+      "doi": "10.1038/s41567-026-03535-6",
+      "summary": "Nature Physics, Published online: 04 December 2026; doi:10.1038/s41567-026-03535-6 The pulsar PSR J0653+0443 features an extreme orbital eccentricity, which might be relevant for our understanding of binary stellar evolution."
+    },
+    {
+      "journalKey": "NatPhys",
+      "journal": "Nature Physics",
+      "journalShort": "Nat Phys.",
+      "type": "published",
+      "title": "Local spectroscopy of loop current order in a kagome metal",
+      "authors": [
+        "Jiangchang Zheng",
+        "Caiyun Chen",
+        "Xu Zhang",
+        "Daniel J. Schultz",
+        "Gaopei Pan",
+        "Chen Chen",
+        "Yuan Da Liao",
+        "Ganesh Pokharel",
+        "Andrea Capa Salinas",
+        "Qirong Yao",
+        "Luanjing Li",
+        "Yizhou Wei",
+        "Hoi Chun Po",
+        "Ding Pan",
+        "Han-Qing Wu",
+        "Stephen D. Wilson",
+        "Jörg Schmalian",
+        "Zi Yang Meng",
+        "Berthold Jäck"
+      ],
+      "date": "2026-12-04T00:00:00+00:00",
+      "link": "https://www.nature.com/articles/s41567-026-03498-8",
+      "doi": "10.1038/s41567-026-03498-8",
+      "summary": "Nature Physics, Published online: 04 December 2026; doi:10.1038/s41567-026-03498-8 Whether a loop current order underlies the time-reversal-symmetry-breaking state observed in kagome metals remains an open question. Now, atomic-scale magnetic probes reveal spectroscopic signatures consistent with loop current order in CsV3Sb5."
+    },
+    {
       "journalKey": "NatMater",
       "journal": "Nature Materials",
       "journalShort": "Nat Mater.",
@@ -3592,6 +3593,48 @@
       "link": "https://www.nature.com/articles/s41563-026-02805-1",
       "doi": "10.1038/s41563-026-02805-1",
       "summary": "Nature Materials, Published online: 04 December 2026; doi:10.1038/s41563-026-02805-1 Strong hyperfine interaction between an electron spin and a nuclear spin in hexagonal boron nitride enables room-temperature quantum entanglement generation, long-lived quantum memory and enhanced a.c. magnetic sensing."
+    },
+    {
+      "journalKey": "Newton",
+      "journal": "Newton",
+      "journalShort": "Newton",
+      "type": "published",
+      "title": "Altermagnetic superconductivity from proximity coupling to noncollinear compensated magnetism in Mn3Pt",
+      "authors": [
+        "Constantin Schrade, Sujit Manna, Mathias S. Scheurer"
+      ],
+      "date": "2026-12-04T00:00:00+00:00",
+      "link": "https://www.cell.com/newton/fulltext/S2950-6360(26)00367-1?rss=yes",
+      "doi": "10.1016/j.newton.2026.100765",
+      "summary": "The superconducting diode effect highlights a directional asymmetry in superconducting current. Schrade et al. develop a theory of a superconducting diode effect in Mn₃Pt-superconductor heterostructures. Symmetry analysis and model calculations show how noncollinear magnetic order can induce unequal critical currents in opposite directions. The T2 order retains zero magnetization, even with spin-orbit coupling, while the angular dependence of the diode effect offers a way to distinguish magnetic orders."
+    },
+    {
+      "journalKey": "Newton",
+      "journal": "Newton",
+      "journalShort": "Newton",
+      "type": "published",
+      "title": "The ultrafast superconducting diode effect",
+      "authors": [
+        "Eryin Wang, Mariana Chavez-Cervantes, Jyotiprakash Satapathy, Toru Matsuyama, Guido Meier, Xiaofu Zhang, Lixing You, Filip Marijanovic, Jonathan B. Curtis, Eugene Demler, Andrea Cavalleri"
+      ],
+      "date": "2026-12-04T00:00:00+00:00",
+      "link": "https://www.cell.com/newton/fulltext/S2950-6360(26)00366-X?rss=yes",
+      "doi": "10.1016/j.newton.2026.100764",
+      "summary": "Wang et al. show that a bias current shifts the quasiparticle spectrum in the superconducting phase of centrosymmetric NbN. When positive and negative picosecond current pulses interact with the sample, they add or subtract from the bias, exceeding the depairing threshold or not. As a result, one pulse polarity drives a resistive response, while the opposite pulse polarity remains inductive, producing ultrafast nonreciprocal transport and diode operation. This bias-controlled, junction-free mechanism bypasses slow vortex dynamics and enables superconducting rectification on picosecond timescales, providing a route toward electrically tunable ultrafast superconducting electronics."
+    },
+    {
+      "journalKey": "Newton",
+      "journal": "Newton",
+      "journalShort": "Newton",
+      "type": "published",
+      "title": "Crosslinker architecture programs tissue-mimicking strain-stiffening in photo-clickable bottlebrush hydrogels",
+      "authors": [
+        "Baiqiang Huang, Sara Olsen, Pu Zhang, Li-Heng Cai"
+      ],
+      "date": "2026-12-04T00:00:00+00:00",
+      "link": "https://www.cell.com/newton/fulltext/S2950-6360(26)00360-9?rss=yes",
+      "doi": "10.1016/j.newton.2026.100758",
+      "summary": "Living tissues stiffen when stretched, a response that synthetic hydrogels rarely reproduce. Here, Huang et al. demonstrate bottlebrush polymer hydrogels that capture this strain-stiffening, tunable through crosslinker architecture. Stem cells spread more initially and reach higher density on bottlebrush gels than on linear gels of equal equilibrium stiffness, suggesting that nonlinear mechanics can influence cell behavior."
     },
     {
       "journalKey": "NatNano",
@@ -3691,146 +3734,6 @@
       "link": "https://www.nature.com/articles/s41565-026-02319-6",
       "doi": "10.1038/s41565-026-02319-6",
       "summary": "Nature Nanotechnology, Published online: 04 December 2026; doi:10.1038/s41565-026-02319-6 This Article discusses the integration of a shared-control shuttling link between germanium spin qubit registers, the distribution of Bell states in the presence of strong spin–orbit interaction, contributing to the development of scalable modular quantum architectures."
-    },
-    {
-      "journalKey": "Newton",
-      "journal": "Newton",
-      "journalShort": "Newton",
-      "type": "published",
-      "title": "Altermagnetic superconductivity from proximity coupling to noncollinear compensated magnetism in Mn3Pt",
-      "authors": [
-        "Constantin Schrade, Sujit Manna, Mathias S. Scheurer"
-      ],
-      "date": "2026-12-04T00:00:00+00:00",
-      "link": "https://www.cell.com/newton/fulltext/S2950-6360(26)00367-1?rss=yes",
-      "doi": "10.1016/j.newton.2026.100765",
-      "summary": "The superconducting diode effect highlights a directional asymmetry in superconducting current. Schrade et al. develop a theory of a superconducting diode effect in Mn₃Pt-superconductor heterostructures. Symmetry analysis and model calculations show how noncollinear magnetic order can induce unequal critical currents in opposite directions. The T2 order retains zero magnetization, even with spin-orbit coupling, while the angular dependence of the diode effect offers a way to distinguish magnetic orders."
-    },
-    {
-      "journalKey": "Newton",
-      "journal": "Newton",
-      "journalShort": "Newton",
-      "type": "published",
-      "title": "The ultrafast superconducting diode effect",
-      "authors": [
-        "Eryin Wang, Mariana Chavez-Cervantes, Jyotiprakash Satapathy, Toru Matsuyama, Guido Meier, Xiaofu Zhang, Lixing You, Filip Marijanovic, Jonathan B. Curtis, Eugene Demler, Andrea Cavalleri"
-      ],
-      "date": "2026-12-04T00:00:00+00:00",
-      "link": "https://www.cell.com/newton/fulltext/S2950-6360(26)00366-X?rss=yes",
-      "doi": "10.1016/j.newton.2026.100764",
-      "summary": "Wang et al. show that a bias current shifts the quasiparticle spectrum in the superconducting phase of centrosymmetric NbN. When positive and negative picosecond current pulses interact with the sample, they add or subtract from the bias, exceeding the depairing threshold or not. As a result, one pulse polarity drives a resistive response, while the opposite pulse polarity remains inductive, producing ultrafast nonreciprocal transport and diode operation. This bias-controlled, junction-free mechanism bypasses slow vortex dynamics and enables superconducting rectification on picosecond timescales, providing a route toward electrically tunable ultrafast superconducting electronics."
-    },
-    {
-      "journalKey": "Newton",
-      "journal": "Newton",
-      "journalShort": "Newton",
-      "type": "published",
-      "title": "Crosslinker architecture programs tissue-mimicking strain-stiffening in photo-clickable bottlebrush hydrogels",
-      "authors": [
-        "Baiqiang Huang, Sara Olsen, Pu Zhang, Li-Heng Cai"
-      ],
-      "date": "2026-12-04T00:00:00+00:00",
-      "link": "https://www.cell.com/newton/fulltext/S2950-6360(26)00360-9?rss=yes",
-      "doi": "10.1016/j.newton.2026.100758",
-      "summary": "Living tissues stiffen when stretched, a response that synthetic hydrogels rarely reproduce. Here, Huang et al. demonstrate bottlebrush polymer hydrogels that capture this strain-stiffening, tunable through crosslinker architecture. Stem cells spread more initially and reach higher density on bottlebrush gels than on linear gels of equal equilibrium stiffness, suggesting that nonlinear mechanics can influence cell behavior."
-    },
-    {
-      "journalKey": "NatPhys",
-      "journal": "Nature Physics",
-      "journalShort": "Nat Phys.",
-      "type": "published",
-      "title": "Quantum skyrmion topology outlives entanglement",
-      "authors": [
-        "Xujing Liu",
-        "Sergey I. Bozhevolnyi"
-      ],
-      "date": "2026-12-04T00:00:00+00:00",
-      "link": "https://www.nature.com/articles/s41567-026-03546-3",
-      "doi": "10.1038/s41567-026-03546-3",
-      "summary": "Nature Physics, Published online: 04 December 2026; doi:10.1038/s41567-026-03546-3 Integrated nanophotonics can be used to implement quantum information technologies. An integrated platform with on-chip preparation of quantum skyrmions enables preservation of skyrmion properties in the presence of noise, outliving entanglement."
-    },
-    {
-      "journalKey": "NatPhys",
-      "journal": "Nature Physics",
-      "journalShort": "Nat Phys.",
-      "type": "published",
-      "title": "A singular system",
-      "authors": [
-        "Ingrid Stairs"
-      ],
-      "date": "2026-12-04T00:00:00+00:00",
-      "link": "https://www.nature.com/articles/s41567-026-03549-0",
-      "doi": "10.1038/s41567-026-03549-0",
-      "summary": "Nature Physics, Published online: 04 December 2026; doi:10.1038/s41567-026-03549-0 A system with two neutron stars has a barely bound orbit, which is promising for tests of general relativity. During the very close passage through the periastron, gravitational waves are emitted that may be seen by future experiments."
-    },
-    {
-      "journalKey": "NatPhys",
-      "journal": "Nature Physics",
-      "journalShort": "Nat Phys.",
-      "type": "published",
-      "title": "A millisecond pulsar in an extremely eccentric double neutron star system",
-      "authors": [
-        "Z. L. Yang",
-        "J. L. Han",
-        "L. G. Hou",
-        "Z. W. Chen",
-        "Y. Gong",
-        "Y. L. Guo",
-        "Y. J. Lu",
-        "C. Zhang",
-        "K. Y. Song",
-        "B. Liu",
-        "D. Lai",
-        "C. Wang",
-        "W. Q. Su",
-        "P. F. Wang",
-        "X. P. You",
-        "N. N. Cai",
-        "Q. Gao",
-        "W. C. Jing",
-        "B. Wang",
-        "H. G. Wang",
-        "T. Wang",
-        "J. Xu",
-        "Y. Yan",
-        "D. J. Zhou"
-      ],
-      "date": "2026-12-04T00:00:00+00:00",
-      "link": "https://www.nature.com/articles/s41567-026-03535-6",
-      "doi": "10.1038/s41567-026-03535-6",
-      "summary": "Nature Physics, Published online: 04 December 2026; doi:10.1038/s41567-026-03535-6 The pulsar PSR J0653+0443 features an extreme orbital eccentricity, which might be relevant for our understanding of binary stellar evolution."
-    },
-    {
-      "journalKey": "NatPhys",
-      "journal": "Nature Physics",
-      "journalShort": "Nat Phys.",
-      "type": "published",
-      "title": "Local spectroscopy of loop current order in a kagome metal",
-      "authors": [
-        "Jiangchang Zheng",
-        "Caiyun Chen",
-        "Xu Zhang",
-        "Daniel J. Schultz",
-        "Gaopei Pan",
-        "Chen Chen",
-        "Yuan Da Liao",
-        "Ganesh Pokharel",
-        "Andrea Capa Salinas",
-        "Qirong Yao",
-        "Luanjing Li",
-        "Yizhou Wei",
-        "Hoi Chun Po",
-        "Ding Pan",
-        "Han-Qing Wu",
-        "Stephen D. Wilson",
-        "Jörg Schmalian",
-        "Zi Yang Meng",
-        "Berthold Jäck"
-      ],
-      "date": "2026-12-04T00:00:00+00:00",
-      "link": "https://www.nature.com/articles/s41567-026-03498-8",
-      "doi": "10.1038/s41567-026-03498-8",
-      "summary": "Nature Physics, Published online: 04 December 2026; doi:10.1038/s41567-026-03498-8 Whether a loop current order underlies the time-reversal-symmetry-breaking state observed in kagome metals remains an open question. Now, atomic-scale magnetic probes reveal spectroscopic signatures consistent with loop current order in CsV3Sb5."
     },
     {
       "journalKey": "arXivCM",
@@ -4777,35 +4680,6 @@
       "arxiv": "https://arxiv.org/abs/2612.05863v1",
       "doi": null,
       "summary": "Networks of coupled polariton condensates emulate the classical XY model, but their computational speed-the analogue of the time-to-solution used to benchmark Ising machines-has not been resolved experimentally. Using time-resolved homodyne and heterodyne interferometry we separate three timescales that are usually conflated: local condensate formation, ballistic transit of phase information, and collective phase locking of the graph. In a dyad, the synchronization delay is a non-monotonic function of separation and peaks near coupling zeros, where ferromagnetic and antiferromagnetic modes compete at the onset of condensation. Two-dimensional generalized Gross-Pitaevskii simulations reproduce this behaviour, and a reduction to delay-coupled Stuart-Landau oscillators yields the locking time in closed form via the Lambert W function, scaling inversely with the effective coupling. Extending to triangles and chains, we find that geometry and connectivity set how delays accumulate: an equilateral triangle locks faster than a dyad, whereas displacing one vertex by less than ten per cent of the lattice constant halves the advantage-an ordering opposite to that of degree-normalized Kuramoto models, showing that gain-mediated couplings accumulate rather than average over inputs. Coherently seeding a single node images phase information traversing the graph ballistically at 2.8 mkm ps, the causal speed limit of the simulator, while collective mode selection sets a time-to-solution up to an order of magnitude longer. In chains and triangular lattices of up to 81 condensates, graph-wide locking times do not compound linearly with network size and remain below 150 ps. These results establish practical ways to check solution speed and construct fast-operating polariton graphs."
-    },
-    {
-      "journalKey": "NanoLett",
-      "journal": "Nano Letters",
-      "journalShort": "Nano Lett.",
-      "type": "published",
-      "title": "Deep-Ultraviolet Interband-Plasmonic Surface Lattice Resonance Drives Weak-Metal-like Photoemission in Silicon Metasurfaces",
-      "authors": [
-        "Yeqinbo Zhang, Yulu Qin, Minghao Deng, Zijian Lyu, Wu Wen, Guowei Lu, and Yunquan Liu"
-      ],
-      "date": "2026-12-03T15:00:38+00:00",
-      "link": "https://pubs.acs.org/nalefd/article/doi/10.1021/acs.nanolett.6c04982/5480664/Deep-Ultraviolet-Interband-Plasmonic-Surface",
-      "doi": "10.1021/acs.nanolett.6c04982",
-      "summary": "Abstract Silicon supports interband plasmonic responses in the deep ultraviolet (DUV), but how collective lattice-coupled modes modify nonequilibrium electronic excitation remains unclear. We reveal the dynamic electron response of a silicon surface lattice resonance (SLR) using energy- and time-resolved DUV photoemission electron microscopy (PEEM), supported by finite-difference time domain simulations. A period-controlled silicon nanobar metasurface supports a narrow DUV SLR coupling interband silicon polarization to lattice diffraction. Under SLR-active excitation, the photoemission spectrum evolves from a semiconductor-like doublet into an edge-dominated distribution with a Fermi-edge-like onset and a nonequilibrium high-energy tail, indicating spectral weight redistribution with weak-metal-like photoemission character. Time-resolved spectra show prompt recovery of positive edge broadening in the SLR-active channel. Its fitted relaxation time is shorter than the 0.33 ps effective response width of the integrated photoemission trace. The orthogonal control retained residual broadening. These results establish collective interband modes as a spectral and temporal control knob for the DUV silicon photocathodes."
-    },
-    {
-      "journalKey": "NanoLett",
-      "journal": "Nano Letters",
-      "journalShort": "Nano Lett.",
-      "type": "published",
-      "title": "Evidence for a Charge-Density Wave in Epitaxial Cubic Cu 2– x Se Thin Films",
-      "authors": [
-        "Becker M. Sharif, Tianhui Zhu, Thomas Steele, Benjamin Theunissen, Connor Westbrook, Qirong Yao, Swosti Choudhury, Ryan Baumbach, Jairo Velasco, Jr., Sergey Savrasov, and David Lederman"
-      ],
-      "date": "2026-12-03T15:00:38+00:00",
-      "link": "https://pubs.acs.org/nalefd/article/doi/10.1021/acs.nanolett.6c03616/5480660/Evidence-for-a-Charge-Density-Wave-in-Epitaxial",
-      "doi": "10.1021/acs.nanolett.6c03616",
-      "summary": "Abstract Charge-density waves (CDWs) provide a sensitive probe of how the electronic structure, lattice symmetry, and dimensionality cooperate to produce collective order. Here we report evidence consistent with CDW order in cubic α-Cu 2– x Se thin films. Temperature-dependent transport measurements on cubic Cu 1.79±0.04 Se reveal hysteretic resistivity anomalies near 190 and 150 K. Temperature-dependent X-ray diffraction shows correlated lattice anomalies and a commensurate (121212) superlattice reflection, consistent with a doubling of the lattice periodicity along [111], normal to the film. Density functional theory (DFT) calculations for Cu-deficient cubic Cu 2– x Se reveal a nested Fermi surface. Scanning tunneling spectroscopy mapping at 5 K resolves a spectroscopically dominant long-wavelength modulation in the film plane whose period is consistent with the DFT prediction. The structural doubling and electronic modulation have distinct wavevectors. These results identify epitaxially stabilized cubic Cu 2– x Se as a platform for investigating electronic order and Cu-sublattice organization in a normally high-temperature polymorph.",
-      "citation": "111"
     },
     {
       "journalKey": "arXivCM",
@@ -9324,6 +9198,44 @@
       "summary": "Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03971-7 Researchers have spent decades preparing for quantum threats. Now governments and tech firms are urging the migration to post-quantum cryptography."
     },
     {
+      "journalKey": "NatPhys",
+      "journal": "Nature Physics",
+      "journalShort": "Nat Phys.",
+      "type": "published",
+      "title": "A Planckian clock",
+      "authors": [
+        "Peizhi Mai"
+      ],
+      "date": "2026-12-03T00:00:00+00:00",
+      "link": "https://www.nature.com/articles/s41567-026-03550-7",
+      "doi": "10.1038/s41567-026-03550-7",
+      "summary": "Nature Physics, Published online: 03 December 2026; doi:10.1038/s41567-026-03550-7 A fluctuating spin model reveals Planckian behaviour — a quantum limit on the lifetime of quasiparticles — in d.c. and optical transport for a generic model of strongly correlated materials."
+    },
+    {
+      "journalKey": "NatPhys",
+      "journal": "Nature Physics",
+      "journalShort": "Nat Phys.",
+      "type": "published",
+      "title": "Superstrong dynamics and directional emission of a giant atom in a structured bath",
+      "authors": [
+        "Vincent Jouanny",
+        "Léo Peyruchat",
+        "Marco Scigliuzzo",
+        "Alberto Mercurio",
+        "Enrico Di Benedetto",
+        "Daniele De Bernardis",
+        "Davide Sbroggiò",
+        "Simone Frasca",
+        "Vincenzo Savona",
+        "Francesco Ciccarello",
+        "Pasquale Scarlino"
+      ],
+      "date": "2026-12-03T00:00:00+00:00",
+      "link": "https://www.nature.com/articles/s41567-026-03481-3",
+      "doi": "10.1038/s41567-026-03481-3",
+      "summary": "Nature Physics, Published online: 03 December 2026; doi:10.1038/s41567-026-03481-3 Engineering the coupling of a transmon qubit to a structured environment realizes a giant atom and breaks spatial inversion symmetry. This enables access to the superstrong coupling crossover and directional photon emission."
+    },
+    {
       "journalKey": "NatMater",
       "journal": "Nature Materials",
       "journalShort": "Nat Mater.",
@@ -9386,44 +9298,6 @@
       "link": "https://academic.oup.com/nsr/advance-article/doi/10.1093/nsr/nwag752/9185734?rss=1",
       "doi": "10.1093/nsr/nwag752",
       "summary": "Abstract Compact sensory hardware integrating in-sensor visual computing with reconfigurable logic is highly desirable for in-situ visual encoding and adaptive feature extraction in dynamic machine vision, which generates massive spatiotemporal visual data streams. However, achieving this functional convergence remains challenging due to their distinct operating mechanisms. Here, we report a CuInP 2 S 6 /Ph-BTBT-10 heterostructure phototransistor, in which ferroionic modulation in CuInP 2 S 6 dynamically regulates interfacial charge transport, thereby enabling device-level multifunctional integration. This unified ferroionic barrier modulation supports threshold-voltage tunability under electrical input for reconfigurable logic operations. Under optical excitation, the same interfacial modulation regulates photocarrier separation and trapping dynamics, driving bias-polarity-dependent switching between a volatile visual synaptic mode and a multilevel nonvolatile photomemory mode with long retention time (&gt;10 4 s). The device also exhibits high photosensing performance, with photosensitivity exceeding 10 4 , responsivity up to 3.98 × 10 3 A W −1 and detectivity reaching 2.2 × 10 14 Jones. Leveraging this multifunctional platform, we further implement dynamic human-action recognition that combines in-sensor reservoir computing with XNOR-based convolution, achieving an accuracy of 97.3%. This work provides a programmable heterointerface strategy that bridges reconfigurable logic and in-sensor visual computing, offering a new design paradigm for intelligent machine-vision hardware."
-    },
-    {
-      "journalKey": "NatPhys",
-      "journal": "Nature Physics",
-      "journalShort": "Nat Phys.",
-      "type": "published",
-      "title": "A Planckian clock",
-      "authors": [
-        "Peizhi Mai"
-      ],
-      "date": "2026-12-03T00:00:00+00:00",
-      "link": "https://www.nature.com/articles/s41567-026-03550-7",
-      "doi": "10.1038/s41567-026-03550-7",
-      "summary": "Nature Physics, Published online: 03 December 2026; doi:10.1038/s41567-026-03550-7 A fluctuating spin model reveals Planckian behaviour — a quantum limit on the lifetime of quasiparticles — in d.c. and optical transport for a generic model of strongly correlated materials."
-    },
-    {
-      "journalKey": "NatPhys",
-      "journal": "Nature Physics",
-      "journalShort": "Nat Phys.",
-      "type": "published",
-      "title": "Superstrong dynamics and directional emission of a giant atom in a structured bath",
-      "authors": [
-        "Vincent Jouanny",
-        "Léo Peyruchat",
-        "Marco Scigliuzzo",
-        "Alberto Mercurio",
-        "Enrico Di Benedetto",
-        "Daniele De Bernardis",
-        "Davide Sbroggiò",
-        "Simone Frasca",
-        "Vincenzo Savona",
-        "Francesco Ciccarello",
-        "Pasquale Scarlino"
-      ],
-      "date": "2026-12-03T00:00:00+00:00",
-      "link": "https://www.nature.com/articles/s41567-026-03481-3",
-      "doi": "10.1038/s41567-026-03481-3",
-      "summary": "Nature Physics, Published online: 03 December 2026; doi:10.1038/s41567-026-03481-3 Engineering the coupling of a transmon qubit to a structured environment realizes a giant atom and breaks spatial inversion symmetry. This enables access to the superstrong coupling crossover and directional photon emission."
     },
     {
       "journalKey": "arXivCM",
@@ -14225,6 +14099,63 @@
       "summary": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11340-7 A quantitative framework for studying internal perception establishes a neural basis for perception of internal sensation."
     },
     {
+      "journalKey": "NatPhys",
+      "journal": "Nature Physics",
+      "journalShort": "Nat Phys.",
+      "type": "published",
+      "title": "Hidden phase boundary reveals multicomponent superconductivity in UTe 2",
+      "authors": [],
+      "date": "2026-12-02T00:00:00+00:00",
+      "link": "https://www.nature.com/articles/s41567-026-03517-8",
+      "doi": "10.1038/s41567-026-03517-8",
+      "summary": "Nature Physics, Published online: 02 December 2026; doi:10.1038/s41567-026-03517-8 Multiple forms of superconducting order can in principle coexist within a single material, but demonstrating this coexistence has proved difficult. Now, multicomponent superconductivity has been demonstrated in UTe2 under the application of hydrostatic pressure, as well as under an applied magnetic field."
+    },
+    {
+      "journalKey": "NatPhys",
+      "journal": "Nature Physics",
+      "journalShort": "Nat Phys.",
+      "type": "published",
+      "title": "Anomalous diffusion and localization in a disorder-free atomic mixture",
+      "authors": [
+        "Stefano Finelli",
+        "Beatrice Restivo",
+        "Alessio Ciamei",
+        "Andreas Trenkwalder",
+        "Massimo Inguscio",
+        "Dmitry S. Petrov",
+        "Sergey E. Skipetrov",
+        "Matteo Zaccanti"
+      ],
+      "date": "2026-12-02T00:00:00+00:00",
+      "link": "https://www.nature.com/articles/s41567-026-03539-2",
+      "doi": "10.1038/s41567-026-03539-2",
+      "summary": "Nature Physics, Published online: 02 December 2026; doi:10.1038/s41567-026-03539-2 Whether quantum interference can disrupt diffusion without external disorder remains unclear. A temperature-driven crossover from diffusion to subdiffusion has now been observed in an ultracold mixture of heavy and light Fermi gases."
+    },
+    {
+      "journalKey": "NanoLett",
+      "journal": "Nano Letters",
+      "journalShort": "Nano Lett.",
+      "type": "published",
+      "title": "Issue Publication Information",
+      "authors": [],
+      "date": "2026-12-02T00:00:00+00:00",
+      "link": "https://pubs.acs.org/nalefd/article/doi/10.1021/nlv026i047_2163498/5479907/Issue-Publication-Information",
+      "doi": "10.1021/nlv026i047_2163498",
+      "summary": ""
+    },
+    {
+      "journalKey": "NanoLett",
+      "journal": "Nano Letters",
+      "journalShort": "Nano Lett.",
+      "type": "published",
+      "title": "Issue Editorial Masthead",
+      "authors": [],
+      "date": "2026-12-02T00:00:00+00:00",
+      "link": "https://pubs.acs.org/nalefd/article/doi/10.1021/nlv026i047_2163499/5479906/Issue-Editorial-Masthead",
+      "doi": "10.1021/nlv026i047_2163499",
+      "summary": ""
+    },
+    {
       "journalKey": "NatNano",
       "journal": "Nature Nanotechnology",
       "journalShort": "Nat Nano.",
@@ -14277,63 +14208,6 @@
       "link": "https://www.nature.com/articles/s41565-026-02304-z",
       "doi": "10.1038/s41565-026-02304-z",
       "summary": "Nature Nanotechnology, Published online: 02 December 2026; doi:10.1038/s41565-026-02304-z Short peptide derivatives self-assemble in tumour mitochondria through a GSH-responsive click reaction, triggering pyroptosis that elicits robust antitumour immunity and durable immune memory."
-    },
-    {
-      "journalKey": "NanoLett",
-      "journal": "Nano Letters",
-      "journalShort": "Nano Lett.",
-      "type": "published",
-      "title": "Issue Publication Information",
-      "authors": [],
-      "date": "2026-12-02T00:00:00+00:00",
-      "link": "https://pubs.acs.org/nalefd/article/doi/10.1021/nlv026i047_2163498/5479907/Issue-Publication-Information",
-      "doi": "10.1021/nlv026i047_2163498",
-      "summary": ""
-    },
-    {
-      "journalKey": "NanoLett",
-      "journal": "Nano Letters",
-      "journalShort": "Nano Lett.",
-      "type": "published",
-      "title": "Issue Editorial Masthead",
-      "authors": [],
-      "date": "2026-12-02T00:00:00+00:00",
-      "link": "https://pubs.acs.org/nalefd/article/doi/10.1021/nlv026i047_2163499/5479906/Issue-Editorial-Masthead",
-      "doi": "10.1021/nlv026i047_2163499",
-      "summary": ""
-    },
-    {
-      "journalKey": "NatPhys",
-      "journal": "Nature Physics",
-      "journalShort": "Nat Phys.",
-      "type": "published",
-      "title": "Hidden phase boundary reveals multicomponent superconductivity in UTe 2",
-      "authors": [],
-      "date": "2026-12-02T00:00:00+00:00",
-      "link": "https://www.nature.com/articles/s41567-026-03517-8",
-      "doi": "10.1038/s41567-026-03517-8",
-      "summary": "Nature Physics, Published online: 02 December 2026; doi:10.1038/s41567-026-03517-8 Multiple forms of superconducting order can in principle coexist within a single material, but demonstrating this coexistence has proved difficult. Now, multicomponent superconductivity has been demonstrated in UTe2 under the application of hydrostatic pressure, as well as under an applied magnetic field."
-    },
-    {
-      "journalKey": "NatPhys",
-      "journal": "Nature Physics",
-      "journalShort": "Nat Phys.",
-      "type": "published",
-      "title": "Anomalous diffusion and localization in a disorder-free atomic mixture",
-      "authors": [
-        "Stefano Finelli",
-        "Beatrice Restivo",
-        "Alessio Ciamei",
-        "Andreas Trenkwalder",
-        "Massimo Inguscio",
-        "Dmitry S. Petrov",
-        "Sergey E. Skipetrov",
-        "Matteo Zaccanti"
-      ],
-      "date": "2026-12-02T00:00:00+00:00",
-      "link": "https://www.nature.com/articles/s41567-026-03539-2",
-      "doi": "10.1038/s41567-026-03539-2",
-      "summary": "Nature Physics, Published online: 02 December 2026; doi:10.1038/s41567-026-03539-2 Whether quantum interference can disrupt diffusion without external disorder remains unclear. A temperature-driven crossover from diffusion to subdiffusion has now been observed in an ultracold mixture of heavy and light Fermi gases."
     },
     {
       "journalKey": "NJP",
@@ -25352,33 +25226,6 @@
       "citation": "PRX Quantum",
       "publisher": "American Physical Society",
       "arxiv": "https://arxiv.org/abs/2606.09722v1"
-    },
-    {
-      "journalKey": "PRResearch",
-      "journal": "Phys. Rev. Research",
-      "journalShort": "PRResearch",
-      "type": "accepted",
-      "title": "Transient relaxation speed and the multi-Mpemba effect in a trapped-ion system",
-      "authors": [
-        "Gang Xia",
-        "Yu-Jie Zheng",
-        "Jing Huang",
-        "Chun-Wang Wu",
-        "Yi Xie",
-        "Ting Chen",
-        "Wei Wu",
-        "Weibin Li",
-        "Hui Jing",
-        "Jie Zhang",
-        "Yan-Li Zhou",
-        "Ping-Xing Chen"
-      ],
-      "date": "2026-11-22T10:00:00+00:00",
-      "link": "https://journals.aps.org/prresearch/accepted/87078Y3eE042ba0ae27d9f302c0001d58b57e061a",
-      "doi": "10.1103/x26z-fd3j",
-      "summary": "The quantum Mpemba effect (ME) in Markovian systems is a counterintuitive phenomenon in which a system initially farther from the steady state relaxes to it faster than one that starts closer, so that their distance curves cross. It is conventionally explained by a smaller overlap of the farther ini…",
-      "citation": "Phys. Rev. Research",
-      "publisher": "American Physical Society"
     }
   ]
 }
