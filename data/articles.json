@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-17T13:11:00.606763+00:00",
+  "generatedAt": "2026-12-17T19:02:31.108336+00:00",
   "windowDays": 14,
   "coverage": {
-    "latest": "2026-12-17T05:00:00+00:00",
+    "latest": "2026-12-17T10:00:00+00:00",
     "earliest": "2026-12-04T00:00:00+00:00",
-    "count": 1202
+    "count": 1205
   },
   "sources": [
     {
@@ -163,7 +163,7 @@
     }
   ],
   "buildReport": {
-    "generatedAt": "2026-12-17T13:11:00.606763+00:00",
+    "generatedAt": "2026-12-17T19:02:31.108336+00:00",
     "windowDays": 14,
     "sources": [
       {
@@ -339,10 +339,10 @@
         "ok": true,
         "status": 200,
         "contentType": "application/xml",
-        "entries": 36,
+        "entries": 38,
         "bozo": false,
         "error": "",
-        "latestArticleAt": "2026-12-16T10:00:00+00:00",
+        "latestArticleAt": "2026-12-17T10:00:00+00:00",
         "key": "PRX",
         "journal": "Phys. Rev. X",
         "type": "accepted",
@@ -392,17 +392,18 @@
       },
       {
         "url": "https://www.nature.com/nphys.rss",
-        "ok": true,
+        "ok": false,
         "status": 200,
-        "contentType": "application/rss+xml; charset=utf-8",
-        "entries": 8,
-        "bozo": false,
-        "error": "",
-        "latestArticleAt": "2026-12-17T00:00:00+00:00",
+        "contentType": "text/html; charset=utf-8",
+        "entries": 0,
+        "bozo": true,
+        "error": "HTTP 200 response is not a recognized RSS/Atom feed",
+        "latestArticleAt": null,
         "key": "NatPhys",
         "journal": "Nature Physics",
         "type": "published",
-        "origin": "recent"
+        "origin": "recent",
+        "retainedItems": 8
       },
       {
         "url": "https://www.nature.com/ncomms.rss",
@@ -643,9 +644,73 @@
         "origin": "rss"
       }
     ],
-    "retainedItems": 0
+    "retainedItems": 8
   },
   "items": [
+    {
+      "journalKey": "PRX",
+      "journal": "Phys. Rev. X",
+      "journalShort": "PRX",
+      "type": "accepted",
+      "title": "Electric-field spectroscopy of triatomic Feshbach states",
+      "authors": [
+        "Mara Meyer zum Alten Borgloh",
+        "Jule Heier",
+        "Fritz von Gierke",
+        "Baraa Shammout",
+        "Eberhard Tiemann",
+        "Leon Karpa",
+        "Silke Ospelkaus"
+      ],
+      "date": "2026-12-17T10:00:00+00:00",
+      "link": "https://journals.aps.org/prx/accepted/6807dK82D7b13e15e0a918e475774e8069be62b62",
+      "doi": "10.1103/81wj-wfvr",
+      "summary": "Atom-molecule Feshbach states provide gateways to ultracold polyatomic molecules, but their internal structure is difficult to probe spectroscopically. Here we use a static electric field to investigate magnetic Feshbach resonances in mixtures of ground-state sodium-potassium molecules and potassium…",
+      "citation": "Phys. Rev. X",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRX",
+      "journal": "Phys. Rev. X",
+      "journalShort": "PRX",
+      "type": "accepted",
+      "title": "Simulation of topological superconductors and their competing orders using photon-mediated interactions",
+      "authors": [
+        "Anjun Chu",
+        "Joyce Kwan",
+        "Eric Yilun Song",
+        "Seth Hew Peng Chew",
+        "James K. Thompson",
+        "Ana Maria Rey"
+      ],
+      "date": "2026-12-17T10:00:00+00:00",
+      "link": "https://journals.aps.org/prx/accepted/1507bK23Z7819a1230bd11586791b0e76a857a634",
+      "doi": "10.1103/cbqq-pvny",
+      "summary": "Realizing and controlling the unconventional pairing featured by topological superconductors remains a central challenge. We introduce a cavity QED quantum simulator that engineers competing chiral ${p}_{x}+i{p}_{y}$ and ${d}_{{x}^{2}−{y}^{2}}+i{d}_{xy}$ orders by tailoring cavity-mediated couplings…",
+      "citation": "Phys. Rev. X",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2512.17889v2"
+    },
+    {
+      "journalKey": "PRX",
+      "journal": "Phys. Rev. X",
+      "journalShort": "PRX",
+      "type": "accepted",
+      "title": "Erratum: Fragmentation and entanglement limit vimentin intermediate filament assembly [Phys. Rev. X 13 , 011014 (2023)]",
+      "authors": [
+        "Quang D. Tran",
+        "Valerio Sorichetti",
+        "Gerard Pehau-Arnaudet",
+        "Martin Lenz",
+        "Cécile Leduc"
+      ],
+      "date": "2026-12-17T10:00:00+00:00",
+      "link": "https://journals.aps.org/prx/accepted/79070K9bM15Reb1bb00f0204094431e3386a82a1e",
+      "doi": "10.1103/p37r-3p77",
+      "summary": "",
+      "citation": "Phys. Rev. X",
+      "publisher": "American Physical Society"
+    },
     {
       "journalKey": "arXivCM",
       "journal": "arXiv: cond-mat",
@@ -1177,7 +1242,7 @@
       "date": "2026-12-17T00:00:00+00:00",
       "link": "https://www.nature.com/articles/d41586-026-04134-4",
       "doi": "10.1038/d41586-026-04134-4",
-      "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04134-4 Authors of animal study failed to mention that they gave the therapy to a girl in China who died."
+      "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04134-4 The researchers failed to mention that they had given the therapy to a girl in China, who subsequently died."
     },
     {
       "journalKey": "Nature",
@@ -1192,34 +1257,56 @@
       "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-03860-z Highlights from News & Views published in 2026."
     },
     {
-      "journalKey": "NatPhys",
-      "journal": "Nature Physics",
-      "journalShort": "Nat Phys.",
+      "journalKey": "Nature",
+      "journal": "Nature",
+      "journalShort": "Nature",
       "type": "published",
-      "title": "Fluctuation engineering in cavity quantum materials",
+      "title": "Descriptor-guided coordination engineering for perovskite–CIGS tandems",
       "authors": [
-        "Hope M. Bretscher",
-        "Lorenzo Graziotto",
-        "Marios H. Michael",
-        "Angela Montanaro",
-        "I-Te Lu",
-        "Andrey Grankin",
-        "James W. McIver",
-        "Jérôme Faist",
-        "Daniele Fausti",
-        "Martin Eckstein",
-        "Michael Ruggenthaler",
-        "Angel Rubio",
-        "D. N. Basov",
-        "Mohammad Hafezi",
-        "Martin Claassen",
-        "Dante M. Kennes",
-        "Michael A. Sentef"
+        "Zhongyang Zhang",
+        "Peng Sun",
+        "Jun Li",
+        "Hang Shang",
+        "Chongyan Lian",
+        "Tao Li",
+        "Zhenhuang Su",
+        "Fengtao Pei",
+        "Shiju Lin",
+        "Quanhong Han",
+        "Zhanshuo Wang",
+        "Kewei Su",
+        "Jing Wei",
+        "Qi Henry Chen",
+        "Yue Zhou",
+        "Dongxu Lin",
+        "Xinmeng Zhuang",
+        "Tinglu Song",
+        "Guilin Liu",
+        "Chunpeng Chai",
+        "Christoph Joseph Brabec",
+        "Huanping Zhou",
+        "Yan Jiang",
+        "Qi Chen"
       ],
       "date": "2026-12-17T00:00:00+00:00",
-      "link": "https://www.nature.com/articles/s41567-026-03526-7",
-      "doi": "10.1038/s41567-026-03526-7",
-      "summary": "Nature Physics, Published online: 17 December 2026; doi:10.1038/s41567-026-03526-7 Quantum fluctuations that are enhanced by a cavity can modify the properties of quantum materials, and even introduce new electronic phases. This Review describes how such cavities can be designed and outlines theoretical challenges."
+      "link": "https://www.nature.com/articles/s41586-026-11536-x",
+      "doi": "10.1038/s41586-026-11536-x",
+      "summary": "Nature, Published online: 17 December 2026; doi:10.1038/s41586-026-11536-x Descriptor-guided coordination engineering for perovskite–CIGS tandems"
+    },
+    {
+      "journalKey": "Nature",
+      "journal": "Nature",
+      "journalShort": "Nature",
+      "type": "published",
+      "title": "AI flags hundreds of papers with data seemingly created by random number generators",
+      "authors": [
+        "Miryam Naddaf",
+        "Dan Garisto"
+      ],
+      "date": "2026-12-17T00:00:00+00:00",
+      "link": "https://www.nature.com/articles/d41586-026-04116-6",
+      "doi": "10.1038/d41586-026-04116-6",
+      "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04116-6 Large-scale, AI-powered searches have raised concerns about both the integrity of research and the investigations themselves."
     },
     {
       "journalKey": "NatCommun",
@@ -1238,6 +1325,37 @@
       "link": "https://www.nature.com/articles/s41467-026-80061-2",
       "doi": "10.1038/s41467-026-80061-2",
       "summary": "Nature Communications, Published online: 17 December 2026; doi:10.1038/s41467-026-80061-2 This work develops a design approach that co-optimizes inverse-designed multiplexers with additional photonic elements to demonstrate higher performance devices. The design process is translatable to different material processes and spectral windows."
+    },
+    {
+      "journalKey": "NatCommun",
+      "journal": "Nature Communications",
+      "journalShort": "Nat Commun.",
+      "type": "published",
+      "title": "Zinc finger protein 469 (ZNF469) deletion attenuates inflammation and fibrosis in mice",
+      "authors": [
+        "Monika Janikova",
+        "Michal Pastorek",
+        "Eva Csizmadia",
+        "Lubica Janovicova",
+        "Ryosuke Ueda",
+        "Liam Geyer",
+        "Cherith Yoder",
+        "Emma Skybova",
+        "Filip Baran",
+        "Shun Fujinuma",
+        "Imad Nasser",
+        "Jonathan Hecht",
+        "Mariia Kumskova",
+        "Anil K. Chauhan",
+        "Yuho Ono",
+        "Joji Fujisaki",
+        "Peter Celec",
+        "Barbara Wegiel"
+      ],
+      "date": "2026-12-17T00:00:00+00:00",
+      "link": "https://www.nature.com/articles/s41467-026-80422-x",
+      "doi": "10.1038/s41467-026-80422-x",
+      "summary": "Nature Communications, Published online: 17 December 2026; doi:10.1038/s41467-026-80422-x Excessive inflammation and collagen production contribute to organ scarring. Here, the authors show that deleting ZNF469 reduces liver and kidney fibrosis in mice, with myeloid cells contributing to its effects on inflammatory cell recruitment and liver scarring."
     },
     {
       "journalKey": "NatCommun",
@@ -1387,43 +1505,19 @@
       "journal": "Nature Communications",
       "journalShort": "Nat Commun.",
       "type": "published",
-      "title": "Site-specific DNA replication origins and their organization for accelerated cell cycles in Xenopus laevis",
+      "title": "Structural basis for glutaminase-enabled function of Best3 as a Ca 2+ -activated anion channel",
       "authors": [
-        "Romain Charton",
-        "Slavica Stanojcic",
-        "Paulina Prorok",
-        "Bastien Cazaux",
-        "Yvon Sterkers",
-        "Vincenzo Costanzo",
-        "Éric Rivals",
-        "Marcel Méchali"
+        "Yan Wang",
+        "Alec Kittredge",
+        "Zhen Gong",
+        "Sihua Cheng",
+        "Yu Zhang",
+        "Tingting Yang"
       ],
       "date": "2026-12-17T00:00:00+00:00",
-      "link": "https://www.nature.com/articles/s41467-026-80367-1",
-      "doi": "10.1038/s41467-026-80367-1",
-      "summary": "Nature Communications, Published online: 17 December 2026; doi:10.1038/s41467-026-80367-1 In metazoans, only few replication origins fire each cell cycle with regulated timing. Here the authors show that the near simultaneously usage of site-specific origins at high frequency explains the accelerated cell division rate in early X. laevis embryos. These origins are topologically organized in absence of transcription."
-    },
-    {
-      "journalKey": "NatCommun",
-      "journal": "Nature Communications",
-      "journalShort": "Nat Commun.",
-      "type": "published",
-      "title": "Genetically encoded postsynaptic protein synthesis inhibitor demonstrates the essential role of local translation in synaptic plasticity and memory",
-      "authors": [
-        "Anna Gretzinger",
-        "Jeongyoon Choi",
-        "Coralie Berthoux",
-        "Zon Weng Lai",
-        "Bridget Bone",
-        "Aaron J. Baublis",
-        "Oluwademilade Nuga",
-        "Pablo E. Castillo",
-        "Joongkyu Park"
-      ],
-      "date": "2026-12-17T00:00:00+00:00",
-      "link": "https://www.nature.com/articles/s41467-026-80558-w",
-      "doi": "10.1038/s41467-026-80558-w",
-      "summary": "Nature Communications, Published online: 17 December 2026; doi:10.1038/s41467-026-80558-w The functional role of local translation in memory and plasticity is not fully understood. The authors developed a genetically encoded tool that selectively blocks postsynaptic protein synthesis, showing that local protein production is essential for strengthening connections between neurons and for forming and maintaining memories."
+      "link": "https://www.nature.com/articles/s41467-026-80352-8",
+      "doi": "10.1038/s41467-026-80352-8",
+      "summary": "Nature Communications, Published online: 17 December 2026; doi:10.1038/s41467-026-80352-8 Best3 is a poorly understood ion channel. Here, authors reveal that glutaminase, a mitochondrial enzyme, interacts with and activates Best3, enabling transport of its metabolic product, glutamate. This coupling provides a mechanism linking metabolic activity to membrane signaling."
     },
     {
       "journalKey": "NatMater",
@@ -1521,6 +1615,36 @@
       "link": "https://www.nature.com/articles/s41565-026-02363-2",
       "doi": "10.1038/s41565-026-02363-2",
       "summary": "Nature Nanotechnology, Published online: 17 December 2026; doi:10.1038/s41565-026-02363-2 Solid-state nanopores functionalized with molecularly imprinted polymers selectively detect multiple analytes, perform NAND, NOR and NOT ionic logic operations and enable controlled release, creating an integrated chemical computing system."
+    },
+    {
+      "journalKey": "NatPhys",
+      "journal": "Nature Physics",
+      "journalShort": "Nat Phys.",
+      "type": "published",
+      "title": "Fluctuation engineering in cavity quantum materials",
+      "authors": [
+        "Hope M. Bretscher",
+        "Lorenzo Graziotto",
+        "Marios H. Michael",
+        "Angela Montanaro",
+        "I-Te Lu",
+        "Andrey Grankin",
+        "James W. McIver",
+        "Jérôme Faist",
+        "Daniele Fausti",
+        "Martin Eckstein",
+        "Michael Ruggenthaler",
+        "Angel Rubio",
+        "D. N. Basov",
+        "Mohammad Hafezi",
+        "Martin Claassen",
+        "Dante M. Kennes",
+        "Michael A. Sentef"
+      ],
+      "date": "2026-12-17T00:00:00+00:00",
+      "link": "https://www.nature.com/articles/s41567-026-03526-7",
+      "doi": "10.1038/s41567-026-03526-7",
+      "summary": "Nature Physics, Published online: 17 December 2026; doi:10.1038/s41567-026-03526-7 Quantum fluctuations that are enhanced by a cavity can modify the properties of quantum materials, and even introduce new electronic phases. This Review describes how such cavities can be designed and outlines theoretical challenges."
     },
     {
       "journalKey": "arXivCM",
@@ -14227,53 +14351,6 @@
       "publisher": "American Physical Society"
     },
     {
-      "journalKey": "Nature",
-      "journal": "Nature",
-      "journalShort": "Nature",
-      "type": "published",
-      "title": "Author Correction: Mitochondrial origins of the pressure to sleep",
-      "authors": [
-        "Raffaele Sarnataro",
-        "Cecilia D. Velasco",
-        "Nicholas Monaco",
-        "Anissa Kempf",
-        "Gero Miesenböck"
-      ],
-      "date": "2026-12-14T00:00:00+00:00",
-      "link": "https://www.nature.com/articles/s41586-026-11527-y",
-      "doi": "10.1038/s41586-026-11527-y",
-      "summary": "Nature, Published online: 14 December 2026; doi:10.1038/s41586-026-11527-y Author Correction: Mitochondrial origins of the pressure to sleep"
-    },
-    {
-      "journalKey": "Nature",
-      "journal": "Nature",
-      "journalShort": "Nature",
-      "type": "published",
-      "title": "Retraction Note: Release of a ubiquitin brake activates OsCERK1-triggered immunity in rice",
-      "authors": [
-        "Gang Wang",
-        "Xi Chen",
-        "Chengzhi Yu",
-        "Xiaobao Shi",
-        "Wenxian Lan",
-        "Chaofeng Gao",
-        "Jun Yang",
-        "Huiling Dai",
-        "Xiaowei Zhang",
-        "Huili Zhang",
-        "Boyu Zhao",
-        "Qi Xie",
-        "Nan Yu",
-        "Zuhua He",
-        "Yu Zhang",
-        "Ertao Wang"
-      ],
-      "date": "2026-12-14T00:00:00+00:00",
-      "link": "https://www.nature.com/articles/s41586-026-11517-0",
-      "doi": "10.1038/s41586-026-11517-0",
-      "summary": "Nature, Published online: 14 December 2026; doi:10.1038/s41586-026-11517-0 Retraction Note: Release of a ubiquitin brake activates OsCERK1-triggered immunity in rice"
-    },
-    {
       "journalKey": "NatMater",
       "journal": "Nature Materials",
       "journalShort": "Nat Mater.",
@@ -18880,30 +18957,6 @@
       "summary": "Science, Volume 394, Issue 6829, Page 1205-1207, December 2026."
     },
     {
-      "journalKey": "NatPhys",
-      "journal": "Nature Physics",
-      "journalShort": "Nat Phys.",
-      "type": "published",
-      "title": "Early-career researchers have a place in peer review",
-      "authors": [],
-      "date": "2026-12-10T00:00:00+00:00",
-      "link": "https://www.nature.com/articles/s41567-026-03568-x",
-      "doi": "10.1038/s41567-026-03568-x",
-      "summary": "Nature Physics, Published online: 10 December 2026; doi:10.1038/s41567-026-03568-x As 2026 comes to an end, we highlight a Nature Portfolio initiative for early-career researcher recognition in peer review."
-    },
-    {
-      "journalKey": "NatPhys",
-      "journal": "Nature Physics",
-      "journalShort": "Nat Phys.",
-      "type": "published",
-      "title": "Quantum materials in a different light",
-      "authors": [],
-      "date": "2026-12-10T00:00:00+00:00",
-      "link": "https://www.nature.com/articles/s41567-026-03569-w",
-      "doi": "10.1038/s41567-026-03569-w",
-      "summary": "Nature Physics, Published online: 10 December 2026; doi:10.1038/s41567-026-03569-w This month we publish a Review that highlights recent progress in the control of quantum materials through vacuum fluctuations and outlines a set of tools that can aid in the design of bespoke cavities to tailor material properties."
-    },
-    {
       "journalKey": "Newton",
       "journal": "Newton",
       "journalShort": "Newton",
@@ -18930,6 +18983,30 @@
       "link": "https://www.cell.com/newton/fulltext/S2950-6360(26)00344-0?rss=yes",
       "doi": "10.1016/j.newton.2026.100742",
       "summary": "Nonreciprocal interactions violating Newton’s third law have been heavily researched in recent years. Yet the intrinsic connection between nonreciprocal force interactions and self-propelled active matter remains unclear. Huang et al. present a model that describes particles with nonreciprocal vision-cone-type interactions, which is used to predict the emergence of a variety of symmetry-breaking patterns and underlying mechanisms. The theory is applied to understand the intriguing pattern-forming phenomenon in phototactic microalgae and can be used to explore a broader range of artificial and biological nonreciprocal systems."
+    },
+    {
+      "journalKey": "NatPhys",
+      "journal": "Nature Physics",
+      "journalShort": "Nat Phys.",
+      "type": "published",
+      "title": "Early-career researchers have a place in peer review",
+      "authors": [],
+      "date": "2026-12-10T00:00:00+00:00",
+      "link": "https://www.nature.com/articles/s41567-026-03568-x",
+      "doi": "10.1038/s41567-026-03568-x",
+      "summary": "Nature Physics, Published online: 10 December 2026; doi:10.1038/s41567-026-03568-x As 2026 comes to an end, we highlight a Nature Portfolio initiative for early-career researcher recognition in peer review."
+    },
+    {
+      "journalKey": "NatPhys",
+      "journal": "Nature Physics",
+      "journalShort": "Nat Phys.",
+      "type": "published",
+      "title": "Quantum materials in a different light",
+      "authors": [],
+      "date": "2026-12-10T00:00:00+00:00",
+      "link": "https://www.nature.com/articles/s41567-026-03569-w",
+      "doi": "10.1038/s41567-026-03569-w",
+      "summary": "Nature Physics, Published online: 10 December 2026; doi:10.1038/s41567-026-03569-w This month we publish a Review that highlights recent progress in the control of quantum materials through vacuum fluctuations and outlines a set of tools that can aid in the design of bespoke cavities to tailor material properties."
     },
     {
       "journalKey": "PRL",
