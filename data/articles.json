@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-17T19:02:31.108336+00:00",
+  "generatedAt": "2026-12-17T23:39:05.145069+00:00",
   "windowDays": 14,
   "coverage": {
     "latest": "2026-12-17T10:00:00+00:00",
     "earliest": "2026-12-04T00:00:00+00:00",
-    "count": 1205
+    "count": 1218
   },
   "sources": [
     {
@@ -163,7 +163,7 @@
     }
   ],
   "buildReport": {
-    "generatedAt": "2026-12-17T19:02:31.108336+00:00",
+    "generatedAt": "2026-12-17T23:39:05.145069+00:00",
     "windowDays": 14,
     "sources": [
       {
@@ -188,7 +188,7 @@
         "entries": 100,
         "bozo": false,
         "error": "",
-        "latestArticleAt": "2026-12-16T10:00:00+00:00",
+        "latestArticleAt": "2026-12-17T10:00:00+00:00",
         "key": "PRL",
         "journal": "Phys. Rev. Lett.",
         "type": "accepted",
@@ -258,7 +258,7 @@
         "entries": 100,
         "bozo": false,
         "error": "",
-        "latestArticleAt": "2026-12-16T10:00:00+00:00",
+        "latestArticleAt": "2026-12-17T10:00:00+00:00",
         "key": "PRApplied",
         "journal": "Phys. Rev. Applied",
         "type": "published",
@@ -392,18 +392,17 @@
       },
       {
         "url": "https://www.nature.com/nphys.rss",
-        "ok": false,
+        "ok": true,
         "status": 200,
-        "contentType": "text/html; charset=utf-8",
-        "entries": 0,
-        "bozo": true,
-        "error": "HTTP 200 response is not a recognized RSS/Atom feed",
-        "latestArticleAt": null,
+        "contentType": "application/rss+xml; charset=utf-8",
+        "entries": 8,
+        "bozo": false,
+        "error": "",
+        "latestArticleAt": "2026-12-17T00:00:00+00:00",
         "key": "NatPhys",
         "journal": "Nature Physics",
         "type": "published",
-        "origin": "recent",
-        "retainedItems": 8
+        "origin": "recent"
       },
       {
         "url": "https://www.nature.com/ncomms.rss",
@@ -421,17 +420,18 @@
       },
       {
         "url": "https://www.nature.com/nmat.rss",
-        "ok": true,
+        "ok": false,
         "status": 200,
-        "contentType": "application/rss+xml; charset=utf-8",
-        "entries": 8,
-        "bozo": false,
-        "error": "",
-        "latestArticleAt": "2026-12-17T00:00:00+00:00",
+        "contentType": "text/html; charset=utf-8",
+        "entries": 0,
+        "bozo": true,
+        "error": "HTTP 200 response is not a recognized RSS/Atom feed",
+        "latestArticleAt": null,
         "key": "NatMater",
         "journal": "Nature Materials",
         "type": "published",
-        "origin": "recent"
+        "origin": "recent",
+        "retainedItems": 8
       },
       {
         "url": "https://www.nature.com/nnano.rss",
@@ -455,7 +455,7 @@
         "entries": 42,
         "bozo": false,
         "error": "",
-        "latestArticleAt": "2026-12-10T08:00:00+00:00",
+        "latestArticleAt": "2026-12-17T08:00:00+00:00",
         "key": "Science",
         "journal": "Science",
         "type": "published",
@@ -466,10 +466,10 @@
         "ok": true,
         "status": 200,
         "contentType": "application/xml;charset=UTF-8",
-        "entries": 47,
+        "entries": 48,
         "bozo": false,
         "error": "",
-        "latestArticleAt": "2026-12-16T08:00:00+00:00",
+        "latestArticleAt": "2026-12-17T08:00:00+00:00",
         "key": "SciAdv",
         "journal": "Science Advances",
         "type": "published",
@@ -648,6 +648,226 @@
   },
   "items": [
     {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
+      "title": "Subcycle doublon-holon dynamics in one-dimensional Mott insulators revealed by two-color high-harmonic spectroscopy",
+      "authors": [
+        "Lance Hatch",
+        "Aditya Verma",
+        "Eric Schultz",
+        "Hanjun Yang",
+        "Priscila Rosa",
+        "Genda Gu",
+        "Igor Zaliznyak",
+        "Giulio Vampa",
+        "Laimei Nie",
+        "Hanzhe Liu"
+      ],
+      "date": "2026-12-17T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/3807cYdfJ1f1d49042ea7ff234dab4a64ca68a242",
+      "doi": "10.1103/jydt-v662",
+      "summary": "Solid-state high-harmonic spectroscopy is becoming an emerging tool for probing nonequilibrium many-body dynamics. Yet, direct measurements of strongly driven, sub-optical-cycle dynamics in correlated materials during high-harmonic emission remain largely unexplored. Here, we measure high-harmonic e…",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
+      "title": "Direct imaging reveals nonvolatile magnetic control of ferroelasticity in an oxide heterostructure",
+      "authors": [
+        "Zhangzhang Cui",
+        "Kesen Zhao",
+        "Xingcan Zhou",
+        "Mo Zhu",
+        "Qiang Deng",
+        "Yechen Wang",
+        "Shuyu Dong",
+        "Jianlin Wang",
+        "Qiuping Huang",
+        "Zhengping Fu",
+        "Bin Xiang",
+        "Wenjie Meng",
+        "Qingyou Lu",
+        "Yalin Lu"
+      ],
+      "date": "2026-12-17T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/8807aYe6F62285042913110003ef43d15fa6a4b5b",
+      "doi": "10.1103/p7jg-twdd",
+      "summary": "Transition-metal oxides that host multiple competing electronic and structural orders offer fertile ground for magnetic control of ferroelasticity. Previous studies have focused on bulk materials, and in bulk ferromagnetic oxides the field-written ferroelastic state has so far been observed to recov…",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
+      "title": "Matching rules for a three-dimensional strongly aperiodic monotile",
+      "authors": [
+        "Felix Flicker"
+      ],
+      "date": "2026-12-17T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/e007cY48J8922f00f01a89c783b38cc4f5171fa48",
+      "doi": "10.1103/bzvv-ghyx",
+      "summary": "A recent pre-print proposed a three-dimensional (3D) strongly aperiodic monotile: a shape that tiles Euclidean space only non-periodically and which admits no symmetry of infinite order. The proof takes the 3D Chair tile identified previously by Lee and Moody, and adds geometric decorations to the f…",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2609.23783v2"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
+      "title": "Visualization of inertial and Kelvin waves on the quantum vortex lattice in superfluid helium",
+      "authors": [
+        "Florian Lorin",
+        "Charles Peretti",
+        "Corentin Bourjaillat",
+        "Patrik Švančara",
+        "Pierre-Philippe Cortet",
+        "Mathieu Gibert"
+      ],
+      "date": "2026-12-17T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/58073Ya2G4829b01c98941d5089f24288c546a513",
+      "doi": "10.1103/qr34-5j6g",
+      "summary": "Superfluid He subjected to steady rotation develops a regular lattice of quantum vortices aligned with the rotation axis. We prepare this lattice in a rotating cryostat, perturb it with a constant heat flux, and visualize vortex deformation waves that propagate in the lattice and grow in energy with…",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2607.00821v2"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
+      "title": "Load-induced reversal of the friction law in a charge-density-wave material",
+      "authors": [
+        "Yiming Song",
+        "Zhangke Lei",
+        "Yuanpeng Yao",
+        "Jennifer Konrad",
+        "Wengen Ouyang",
+        "Dirk Dietzel",
+        "André Schirmeisen"
+      ],
+      "date": "2026-12-17T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/c407fY14H9a2761622108cd6d540098687ef1abb5",
+      "doi": "10.1103/c7vc-wpwd",
+      "summary": "Charge-density-wave (CDW) materials exhibit strongly modulated electronic structures that are expected to influence energy dissipation at sliding interfaces, yet their effect on nanoscale friction remains largely unexplored. Here we report a load-controlled transition in the velocity dependence of f…",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
+      "title": "Nonequilibrium nucleation theory for nonconserved fields: From active matter to population dynamics",
+      "authors": [
+        "Michalis Chatzittofi",
+        "Noah Ziethen",
+        "Cesare Nardini",
+        "Michael E. Cates"
+      ],
+      "date": "2026-12-17T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/55076Y11Ha22b60866e842d690fe699d4ac3dcf66",
+      "doi": "10.1103/mmmn-x2zx",
+      "summary": "Classical nucleation theory (CNT) describes the formation of a stable phase from a metastable one. In equilibrium systems, it quantifies the free-energy competition between a favorable bulk gain and an unfavorable interfacial cost. For systems without detailed balance, the corresponding nonequilibri…",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2606.18911v1"
+    },
+    {
+      "journalKey": "PRApplied",
+      "journal": "Phys. Rev. Applied",
+      "journalShort": "PR Applied",
+      "type": "published",
+      "title": "Digitally enhanced multiwavelength stabilization using a passive fiber frequency reference",
+      "authors": [
+        "Hilma Karlsson",
+        "Vaishali Adya",
+        "Robert L. Ward",
+        "Chathura P. Bandutunga"
+      ],
+      "date": "2026-12-17T10:00:00+00:00",
+      "link": "https://link.aps.org/doi/10.1103/f7cg-hsw2",
+      "doi": "10.1103/f7cg-hsw2",
+      "summary": "High-stability frequency stabilization between lasers is essential for applications such as precision metrology, frequency dissemination, and quantum communications. We demonstrate the use of code-based multiplexing of a passive fiber-based interferometer for frequency stabilization and transfer bet…",
+      "volume": "26",
+      "pages": "064047",
+      "citation": "Phys. Rev. Applied 26, 064047",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRApplied",
+      "journal": "Phys. Rev. Applied",
+      "journalShort": "PR Applied",
+      "type": "published",
+      "title": "Feasibility-driven QAOA with penalty scheduling",
+      "authors": [
+        "Francesco Ferrari",
+        "Matteo Vandelli",
+        "Daniele Dragoni"
+      ],
+      "date": "2026-12-17T10:00:00+00:00",
+      "link": "https://link.aps.org/doi/10.1103/66pr-6j15",
+      "doi": "10.1103/66pr-6j15",
+      "summary": "Most available quantum algorithms address constrained optimization problems by treating constraints as soft penalty terms within a quadratic unconstrained binary optimization (QUBO) formulation. This approach requires careful adjustment of the penalty coefficients, which scales poorly with the numbe…",
+      "volume": "26",
+      "pages": "064048",
+      "citation": "Phys. Rev. Applied 26, 064048",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRApplied",
+      "journal": "Phys. Rev. Applied",
+      "journalShort": "PR Applied",
+      "type": "published",
+      "title": "Magnetophotonic crystals with antiferromagnetic order",
+      "authors": [
+        "Elina A. Kokurina",
+        "Aleksandra V. Otinova",
+        "Maxim Mazanov",
+        "Vladimir I. Belotelov",
+        "Maxim A. Gorlach"
+      ],
+      "date": "2026-12-17T10:00:00+00:00",
+      "link": "https://link.aps.org/doi/10.1103/tj28-2dn6",
+      "doi": "10.1103/tj28-2dn6",
+      "summary": "We investigate a magnetophotonic crystal formed by pairs of layers with opposite out-of-plane magnetization. Despite vanishing total magnetization, such an antiferromagnetic pattern opens a photonic band gap, gives rise to nontrivial topological phases, and enables strong cross-polarized light refle…",
+      "volume": "26",
+      "pages": "064049",
+      "citation": "Phys. Rev. Applied 26, 064049",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRApplied",
+      "journal": "Phys. Rev. Applied",
+      "journalShort": "PR Applied",
+      "type": "published",
+      "title": "Kirigami films for large space reflectors: Mechanical compliance and effective microwave surface impedance",
+      "authors": [
+        "Gulzhan Aldan",
+        "Henry Love",
+        "Matthew Campbell",
+        "Firooz Aflatouni",
+        "Igor Bargatin"
+      ],
+      "date": "2026-12-17T10:00:00+00:00",
+      "link": "https://link.aps.org/doi/10.1103/6cqk-4457",
+      "doi": "10.1103/6cqk-4457",
+      "summary": "Space reflector antennas consist of a microwave reflective surface and a deployable truss that supports and pretensions it. Traditional reflective surfaces are typically made of metallic meshes that require high pretension to maintain electrical connectivity. As a result, they demand heavier and bul…",
+      "volume": "26",
+      "pages": "064050",
+      "citation": "Phys. Rev. Applied 26, 064050",
+      "publisher": "American Physical Society"
+    },
+    {
       "journalKey": "PRX",
       "journal": "Phys. Rev. X",
       "journalShort": "PRX",
@@ -710,6 +930,606 @@
       "summary": "",
       "citation": "Phys. Rev. X",
       "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "Repeated evolution of sociality is associated with reduced mutation rates in spiders",
+      "authors": [
+        "Jilong Ma, Anne Aagaard, Jesper Bechsgaard, Anja Ebert, Peter Sørud Porsborg, Iva Kovacic, Sarah Mak, Joseph Nesme, M. Thomas P. Gilbert, Peter Andersen, Palle Villesen, Trine Bilde, Mikkel Heide Schierup"
+      ],
+      "date": "2026-12-17T08:00:00+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aeb4028?af=R",
+      "doi": "10.1126/science.aeb4028",
+      "summary": "Science, Volume 394, Issue 6830, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "Eating battery noodles for in-body power",
+      "authors": [
+        "Xinheng Yan, Peng Zhai, Sijia Yu, Chenglong Wang, Zhen Wang, Siyuan Wang, Shuxian Pang, Zhu He, Shuzhuang Wang, Sihui Yu, Yimeng Wang, Qin Tang, Jialin Li, Shurui Cong, Chumeng Jiang, Ziwei Liu, Wenjun Li, Pengzhou Li, Xiaocheng Gong, Wenna Wu, Haixin Yao, Xinyuan Yang, Mingzhuo Li, Wensi Zhu, Baojun Gu, Daosheng Deng, Luoran Shang, Xueying Chen, Lihua Zhang, Weichao Yu, Zhaoqing Tang, Ting Liu, Meng Liao, Chen Zhao, Songlin Zhang, Bingjie Wang, Peining Chen, Meifang Zhu, Xuemei Sun, Huisheng Peng"
+      ],
+      "date": "2026-12-17T08:00:00+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aec8672?af=R",
+      "doi": "10.1126/science.aec8672",
+      "summary": "Science, Volume 394, Issue 6830, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "Extracellular matrix regulates lineage plasticity in prostate cancer through YAP/TEAD",
+      "authors": [
+        "Teng Han, Zhen Sun, Matthew Lange, Y. Zoe Cho, Patrick Mcgillivray, Maren Büttner, Nathaniel R. Kastan, Subhiksha Nandakumar, Huiyong Zhao, Eralda Salataj, Sanyukta Oak, Linda Fong, Wenfei Kang, Ning Fan, Francesca Mazzoni, Radhika A. Patel, Jimmy Zhao, Nazifa Salsabeel, Harmanpreet Kaur, Ninghui Mao, Qing Chang, Eric Rosiek, Eric Chan, Murray Tipping, Nikolaus Schultz, Pierre-Jacques Hamard, Elisa DeStanchina, Zhenghao Chen, Michael C. Haffner, Dana Pe’er, Richard Koche, A. James Hudspeth, Charles L. Sawyers"
+      ],
+      "date": "2026-12-17T08:00:00+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aee0783?af=R",
+      "doi": "10.1126/science.aee0783",
+      "summary": "Science, Volume 394, Issue 6830, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "Tyrosine halogenation converts α-defensins into potent immunomodulators",
+      "authors": [
+        "Alessandro Foti, Robert Hurwitz, Kathrin Textoris-Taube, Miha Milek, Adam Pickrum, Ashley Castellaw, Hee Jin Kim, Ravishankar Chandrasekaran, Stefan Becker, Venus Singh Mithu, Renate Krueger, Horst von Bernuth, Michael Mülleder, Abin Biswas, Pauline Fahjen, Moritz Winkler, Ulrike Abu Abed, Daniel Humme, Stephanie Thee, Antje Prasse, Benjamin Seeliger, Thorben Pape, Vincent Casteleyn, Dario von Wedel, Gopinath Krishnamoorthy, Martin Witzenrath, Maike Willers, Dorothee Viemann, Dieter Beule, Christian Griesinger, Markus Ralser, Victor J. Torres, Arturo Zychlinsky"
+      ],
+      "date": "2026-12-17T08:00:00+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aee6948?af=R",
+      "doi": "10.1126/science.aee6948",
+      "summary": "Science, Volume 394, Issue 6830, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "mRNAs undergo 5′ nucleotide additions in response to UTP fluctuations",
+      "authors": [
+        "Jianheng Fox Liu, Luke S. Nicholson, Xizi Chen, Huiyong Cheng, Elias Harold, Wanjun Li, Xinxin Wang, Shino Murakami, Qiuying Chen, Michael G. Kharas, Yanhui Xu, Samie R. Jaffrey"
+      ],
+      "date": "2026-12-17T08:00:00+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aef0738?af=R",
+      "doi": "10.1126/science.aef0738",
+      "summary": "Science, Volume 394, Issue 6830, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "Polyamine dysregulation causes resistance to sodium channel–targeting antiseizure medications",
+      "authors": [
+        "Kunihiko Araki, Rouhollah Habibey, Alessia Piergentili, Simone Albani, Marion Schneider, Thoralf Opitz, Gabor Zsurka, Lea Adenauer, Bela Erlinghagen, Peter J. West, Daniel S. Galvis-Montes, Lukas Henning, Matthias Schneider, Despina Tsortouktzidis, Dirk Isbrandt, Albert J. Becker, Karen Wilcox, Julika Pitsch, Christa E. Müller, Volker Busskamp, Giulia Rossetti, Heinz Beck"
+      ],
+      "date": "2026-12-17T08:00:00+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aef6278?af=R",
+      "doi": "10.1126/science.aef6278",
+      "summary": "Science, Volume 394, Issue 6830, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "Erratum for the Research Article “A pair of chitosan receptors confer broad-spectrum fungal resistance”",
+      "authors": [],
+      "date": "2026-12-17T08:00:00+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aeo5063?af=R",
+      "doi": "10.1126/science.aeo5063",
+      "summary": "Science, Volume 394, Issue 6830, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "AI chatbots are surprisingly good at fighting misinformation. Will it last?",
+      "authors": [
+        "Matthew Hornsey"
+      ],
+      "date": "2026-12-17T08:00:00+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aen8496?af=R",
+      "doi": "10.1126/science.aen8496",
+      "summary": "Science, Volume 394, Issue 6830, December 2026."
+    },
+    {
+      "journalKey": "SciAdv",
+      "journal": "Science Advances",
+      "journalShort": "Sci Adv.",
+      "type": "published",
+      "title": "Rock diversity revealed by pinpoint landing: Japan’s first lunar lander uncovers mantle-crust evolution at Mare Nectaris",
+      "authors": [
+        "Kazuto Saiki, Makiko Ohtake, Yusuke Nakauchi, Masaki N. Nishino, Hiroshi Nagaoka, Yoshiaki Ishihara, Hiroyuki Sato, Chikatoshi Honda, Risa Miyazaki, Iori Kajitani, Ryusuke Nishitani, Yasuhiro Yokota, Chihiro Yamanaka, Takashi Mikouchi, Shinichiro Sakai, Shujiro Sawai, Seisuke Fukuda, Kenichi Kushiki"
+      ],
+      "date": "2026-12-17T08:00:00+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/sciadv.aef2247?af=R",
+      "doi": "10.1126/sciadv.aef2247",
+      "summary": "Science Advances, Volume 12, Issue 51, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "Rise of the AI zombies",
+      "authors": [
+        "Ned Block"
+      ],
+      "date": "2026-12-17T07:00:20+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aem6133?af=R",
+      "doi": "10.1126/science.aem6133",
+      "summary": "Science, Volume 394, Issue 6830, Page 1311-1312, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "Non-Landau quasiparticles in strain-tuned Sr2RuO4",
+      "authors": [
+        "A. Hunter, C. Putzke, F. B. Kugler, S. Beck, E. Cappelli, F. Margot, M. Straub, Y. Alexanian, J. Teyssier, A. de la Torre, K. W. Plumb, M. D. Watson, T. K. Kim, C. Cacho, N. C. Plumb, M. Shi, M. Radović, J. Osiecki, C. Polley, D. A. Sokolov, A. P. Mackenzie, E. Berg, A. Georges, P. J. W. Moll, A. Tamai, F. Baumberger"
+      ],
+      "date": "2026-12-17T07:00:20+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.adx4103?af=R",
+      "doi": "10.1126/science.adx4103",
+      "summary": "Science, Volume 394, Issue 6830, Page 1337-1341, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "Three-dimensional electron diffraction reveals gas adsorption evolution of flexible zeolites",
+      "authors": [
+        "Yuanhao Li, Chenyang Nie, Da Zheng, Nana Yan, Xiaohe Wang, Chao Ma, Xiaona Liu, Linlin Hao, Peng Guo, Zhongmin Liu"
+      ],
+      "date": "2026-12-17T07:00:20+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aec6639?af=R",
+      "doi": "10.1126/science.aec6639",
+      "summary": "Science, Volume 394, Issue 6830, Page 1351-1356, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "Supramolecular plastics from carbon dioxide",
+      "authors": [
+        "Yang Hong, Ying Feng, Zhenghong Chen, Kiyoshi Morishita, Yunlei Zhang, Motonobu Kuwayama, Takuzo Aida"
+      ],
+      "date": "2026-12-17T07:00:20+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aeg3072?af=R",
+      "doi": "10.1126/science.aeg3072",
+      "summary": "Science, Volume 394, Issue 6830, Page 1330-1336, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "RNA-guided type III-E CRISPR-Cas protease activates a pore-forming antiphage defense",
+      "authors": [
+        "Jiancheng An, Jiayan Zhang, Kotaro Chihara, Yukari Isayama, Satoshi Hiraoka, Maki Sugaya, Tomomi Sumida, Kotaro Kiga, Kazuki Kato"
+      ],
+      "date": "2026-12-17T07:00:20+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aej0732?af=R",
+      "doi": "10.1126/science.aej0732",
+      "summary": "Science, Volume 394, Issue 6830, Page 1324-1329, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "Strongly coupled ultracompressed self-cavity plasmon polaritons at millikelvin temperatures",
+      "authors": [
+        "Luojia Zhang, Andrew T. Pierce, Xuepeng Wang, Simon Reinhardt, Kenji Watanabe, Takashi Taniguchi, Kin Fai Mak, Jie Shan, Debanjan Chowdhury, Valla Fatemi"
+      ],
+      "date": "2026-12-17T07:00:20+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aej8867?af=R",
+      "doi": "10.1126/science.aej8867",
+      "summary": "Science, Volume 394, Issue 6830, Page 1367-1371, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "Phase locking nuclear spins in silicon with spin-orbit coupling",
+      "authors": [
+        "Habitamu Y. Walelign, Manas Ranjan Sahu, John M. Nichol"
+      ],
+      "date": "2026-12-17T07:00:20+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aek1747?af=R",
+      "doi": "10.1126/science.aek1747",
+      "summary": "Science, Volume 394, Issue 6830, Page 1363-1366, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "High-specific-power lead-free nonlinear pyroelectric generator",
+      "authors": [
+        "Moiz Khalil, Gaspard Taxil, Mathieu Gerard, Noureddine Bousri, Fan Ni, Sakyo Hirose, Youri Nouchokgwe, Emmanuel Defay"
+      ],
+      "date": "2026-12-17T07:00:20+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aek3450?af=R",
+      "doi": "10.1126/science.aek3450",
+      "summary": "Science, Volume 394, Issue 6830, Page 1342-1345, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "Alkylotrophic methanogenesis imparts a heavy carbon isotope signature on subsurface methane",
+      "authors": [
+        ", , , , , , , , , , , , , Gilles Colinet, Gunter Wegener, ,"
+      ],
+      "date": "2026-12-17T07:00:20+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.adz3871?af=R",
+      "doi": "10.1126/science.adz3871",
+      "summary": "Science, Volume 394, Issue 6830, Page 1346-1350, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "A stalled 100,000-year-old human expansion wave out of Africa",
+      "authors": [
+        "Jeffrey I. Rose, Roman Garba, Lee J. Arnold, Vitaly I. Usyk, Dominik Chlachula, Katarína Adameková, Osama Samawi, Rudolf W. Dellmour, Ali Al Mahrooqi, Ali Al Mahri, Jan Kameník, Nuno Bicho, Viktor Černý, Osman Khaleel, Amir Beshkani, Matthew Meredith-Williams, Alan Cooper, Anthony E. Marks"
+      ],
+      "date": "2026-12-17T07:00:20+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aeg9511?af=R",
+      "doi": "10.1126/science.aeg9511",
+      "summary": "Science, Volume 394, Issue 6830, Page 1357-1362, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "In Other Journals",
+      "authors": [
+        "Corinne Simonti, and Jesse Smith, Cheri Sirois, Sarah H. Ross, Michael A. Funk, Sacha Vignieri, Jake S. Yeston, Angela Hessler, and Sumin Jin"
+      ],
+      "date": "2026-12-17T07:00:20+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aep0513?af=R",
+      "doi": "10.1126/science.aep0513",
+      "summary": "Science, Volume 394, Issue 6830, Page 1316-1317, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "AI’s slippery slope",
+      "authors": [
+        "Jordan Kennedy"
+      ],
+      "date": "2026-12-17T07:00:20+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aep0514?af=R",
+      "doi": "10.1126/science.aep0514",
+      "summary": "Science, Volume 394, Issue 6830, Page 1374-1374, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "A division of labor in immune tolerance to food",
+      "authors": [
+        "Ranit Kedmi"
+      ],
+      "date": "2026-12-17T07:00:20+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aej6174?af=R",
+      "doi": "10.1126/science.aej6174",
+      "summary": "Science, Volume 394, Issue 6830, Page 1303-1305, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "Edible batteries replenish an implant",
+      "authors": [
+        "Zhe Cheng and Bozhi Tian"
+      ],
+      "date": "2026-12-17T07:00:20+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aen4267?af=R",
+      "doi": "10.1126/science.aen4267",
+      "summary": "Science, Volume 394, Issue 6830, Page 1300-1301, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "Unlocking drug resistance in epilepsy",
+      "authors": [
+        "David C. Henshall"
+      ],
+      "date": "2026-12-17T07:00:20+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aen8009?af=R",
+      "doi": "10.1126/science.aen8009",
+      "summary": "Science, Volume 394, Issue 6830, Page 1302-1302, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "Holding the shape-shifter",
+      "authors": [
+        "Mark A. Rubin"
+      ],
+      "date": "2026-12-17T07:00:20+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aen4659?af=R",
+      "doi": "10.1126/science.aen4659",
+      "summary": "Science, Volume 394, Issue 6830, Page 1305-1306, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "Cutting curators undermines herbaria",
+      "authors": [
+        "Kathleen M. Pryer"
+      ],
+      "date": "2026-12-17T07:00:20+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aem9341?af=R",
+      "doi": "10.1126/science.aem9341",
+      "summary": "Science, Volume 394, Issue 6830, Page 1314-1314, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "Integrate water safety into fire response",
+      "authors": [
+        "Yujia Zhai, Xintu Wang, Xiaoming Li, Baoshan Cui, Joan B. Rose, Andrew J. Whelton, and Gang Liu"
+      ],
+      "date": "2026-12-17T07:00:20+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aen1621?af=R",
+      "doi": "10.1126/science.aen1621",
+      "summary": "Science, Volume 394, Issue 6830, Page 1314-1314, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "Editor’s Note for the Report “Human De-Etiolated-1 Regulates c-Jun by Assembling a CUL4A Ubiquitin Ligase”",
+      "authors": [
+        "H. Holden Thorp"
+      ],
+      "date": "2026-12-17T07:00:20+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aeo8920?af=R",
+      "doi": "10.1126/science.aeo8920",
+      "summary": "Science, Volume 394, Issue 6830, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "Include sleep in global change assessments",
+      "authors": [
+        "Nitya Prakash Mohanty"
+      ],
+      "date": "2026-12-17T07:00:20+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.ael7441?af=R",
+      "doi": "10.1126/science.ael7441",
+      "summary": "Science, Volume 394, Issue 6830, Page 1313-1314, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "Math’s metamorphosis",
+      "authors": [
+        "Tom Howarth"
+      ],
+      "date": "2026-12-17T07:00:20+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aep0959?af=R",
+      "doi": "10.1126/science.aep0959",
+      "summary": "Science, Volume 394, Issue 6830, Page 1290-1291, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "2026 Runners-up",
+      "authors": [
+        "Jocelyn Kaiser, Jennie Erin Smith, Adrian Cho, Jon Cohen, Paul Voosen, Daniel Clery, and Ann Gibbons"
+      ],
+      "date": "2026-12-17T07:00:20+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aep0960?af=R",
+      "doi": "10.1126/science.aep0960",
+      "summary": "Science, Volume 394, Issue 6830, Page 1292-1297, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "Southern Ocean nears shell-dissolving threshold",
+      "authors": [
+        "Paul Voosen"
+      ],
+      "date": "2026-12-17T07:00:20+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aep1007?af=R",
+      "doi": "10.1126/science.aep1007",
+      "summary": "Science, Volume 394, Issue 6830, Page 1280-1281, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "In China, a neuroscientist is on a quest to spot dyslexia early",
+      "authors": [
+        "Richard Stone"
+      ],
+      "date": "2026-12-17T07:00:20+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aep1008?af=R",
+      "doi": "10.1126/science.aep1008",
+      "summary": "Science, Volume 394, Issue 6830, Page 1281-1282, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "Ancient Peruvians employed clever architecture to brace for El Niño—and capture the floodwaters",
+      "authors": [
+        "Lizzie Wade"
+      ],
+      "date": "2026-12-17T07:00:20+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aep1009?af=R",
+      "doi": "10.1126/science.aep1009",
+      "summary": "Science, Volume 394, Issue 6830, Page 1283-1284, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "Abrupt ‘spikes’ in human aging may be illusory",
+      "authors": [
+        "Sara Reardon"
+      ],
+      "date": "2026-12-17T07:00:20+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aep1010?af=R",
+      "doi": "10.1126/science.aep1010",
+      "summary": "Science, Volume 394, Issue 6830, Page 1284-1285, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "OpenAI Foundation emerges as major biomedical funder",
+      "authors": [
+        "Kai Kupferschmidt"
+      ],
+      "date": "2026-12-17T07:00:20+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aep1012?af=R",
+      "doi": "10.1126/science.aep1012",
+      "summary": "Science, Volume 394, Issue 6830, Page 1287-1288, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "Far-right win could shake up German research",
+      "authors": [
+        "Gretchen Vogel"
+      ],
+      "date": "2026-12-17T07:00:20+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aep1013?af=R",
+      "doi": "10.1126/science.aep1013",
+      "summary": "Science, Volume 394, Issue 6830, Page 1288-1289, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "AI finds hundreds of papers with purported ‘data’ from random number generators",
+      "authors": [
+        "Adrian Cho"
+      ],
+      "date": "2026-12-17T07:00:20+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aep1011?af=R",
+      "doi": "10.1126/science.aep1011",
+      "summary": "Science, Volume 394, Issue 6830, Page 1286-1287, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "2026 Breakdowns of the year",
+      "authors": [
+        "Kai Kupferschmidt, Jeffrey Mervis, Brendan Borrell"
+      ],
+      "date": "2026-12-17T07:00:20+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aep0961?af=R",
+      "doi": "10.1126/science.aep0961",
+      "summary": "Science, Volume 394, Issue 6830, Page 1298-1299, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "Science is more than the answer",
+      "authors": [
+        "H. Holden Thorp"
+      ],
+      "date": "2026-12-17T07:00:20+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aeo8932?af=R",
+      "doi": "10.1126/science.aeo8932",
+      "summary": "Science, Volume 394, Issue 6830, Page 1279-1279, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "Protecting patient privacy in clinical foundation models",
+      "authors": [
+        "Sana Tonekaboni, Lena Stempfle, Sasha Ronaghi, Corinna Coupette, I. Glenn Cohen, Emily Alsentzer, and Marzyeh Ghassemi"
+      ],
+      "date": "2026-12-17T07:00:20+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aeh8575?af=R",
+      "doi": "10.1126/science.aeh8575",
+      "summary": "Science, Volume 394, Issue 6830, Page 1307-1310, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "RETRACTION of Research Article “NUFIP1 is a ribosome receptor for starvation-induced ribophagy”",
+      "authors": [
+        "H. Holden Thorp"
+      ],
+      "date": "2026-12-17T07:00:20+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aeo7199?af=R",
+      "doi": "10.1126/science.aeo7199",
+      "summary": "Science, Volume 394, Issue 6830, December 2026."
+    },
+    {
+      "journalKey": "Science",
+      "journal": "Science",
+      "journalShort": "Science",
+      "type": "published",
+      "title": "In Science Journals",
+      "authors": [
+        "Michael Funk, and Thorsten B. H. Reusch, Di Jiang, Jelena Stajic, Jack Huang, Sacha Vignieri, Christiana N. Fogg, Michael A. Funk, Mattia Maroso, Sarah H. Ross, Priscilla N. Kelly, Corinne Simonti, Ian S. Osborne, Jake S. Yeston, Phil Szuromi, and John Foley"
+      ],
+      "date": "2026-12-17T07:00:20+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/science.aep0512?af=R",
+      "doi": "10.1126/science.aep0512",
+      "summary": "Science, Volume 394, Issue 6830, Page 1315-1317, December 2026."
     },
     {
       "journalKey": "arXivCM",
@@ -1207,6 +2027,32 @@
       "journal": "Nature",
       "journalShort": "Nature",
       "type": "published",
+      "title": "Naked mole rats can breathe through their skin",
+      "authors": [],
+      "date": "2026-12-17T00:00:00+00:00",
+      "link": "https://www.nature.com/articles/d41586-026-04132-6",
+      "doi": "10.1038/d41586-026-04132-6",
+      "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04132-6 A substantial amount of oxygen flows through the nearly hairless skin of newborn mole rats, which live in deep burrows where fresh air is scarce."
+    },
+    {
+      "journalKey": "Nature",
+      "journal": "Nature",
+      "journalShort": "Nature",
+      "type": "published",
+      "title": "No oxygen? No problem! Simplifying the synthesis of anaerobic proteins",
+      "authors": [
+        "Amber Dance"
+      ],
+      "date": "2026-12-17T00:00:00+00:00",
+      "link": "https://www.nature.com/articles/d41586-026-04022-x",
+      "doi": "10.1038/d41586-026-04022-x",
+      "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04022-x Researchers extend the cell-free protein-expression toolbox to encompass peptides that are sensitive to oxygen."
+    },
+    {
+      "journalKey": "Nature",
+      "journal": "Nature",
+      "journalShort": "Nature",
+      "type": "published",
       "title": "What does Jason Arday’s death mean for sociology?",
       "authors": [
         "Christine Ro"
@@ -1215,6 +2061,20 @@
       "link": "https://www.nature.com/articles/d41586-026-03873-8",
       "doi": "10.1038/d41586-026-03873-8",
       "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-03873-8 Sociologists and education researchers seek to draw lessons from a tragedy, and consider how academia should respond."
+    },
+    {
+      "journalKey": "Nature",
+      "journal": "Nature",
+      "journalShort": "Nature",
+      "type": "published",
+      "title": "Scientists vow to protect academic freedom after far-right win in Germany",
+      "authors": [
+        "Diana Kwon"
+      ],
+      "date": "2026-12-17T00:00:00+00:00",
+      "link": "https://www.nature.com/articles/d41586-026-04053-4",
+      "doi": "10.1038/d41586-026-04053-4",
+      "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04053-4 Researchers warn that the Alternative for Germany party’s plans for universities and research could threaten academic freedom, although it remains unclear which policies will be implemented."
     },
     {
       "journalKey": "Nature",
@@ -1249,12 +2109,40 @@
       "journal": "Nature",
       "journalShort": "Nature",
       "type": "published",
+      "title": "This Moon rock could be long-sought piece of lunar mantle",
+      "authors": [
+        "Jonathan O’Callaghan"
+      ],
+      "date": "2026-12-17T00:00:00+00:00",
+      "link": "https://www.nature.com/articles/d41586-026-04158-w",
+      "doi": "10.1038/d41586-026-04158-w",
+      "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04158-w The rock, observed by a Japanese lander, could help scientists to determine how the Moon formed."
+    },
+    {
+      "journalKey": "Nature",
+      "journal": "Nature",
+      "journalShort": "Nature",
+      "type": "published",
       "title": "Retinas, robots and rainforests: experts explain a year of remarkable science",
       "authors": [],
       "date": "2026-12-17T00:00:00+00:00",
       "link": "https://www.nature.com/articles/d41586-026-03860-z",
       "doi": "10.1038/d41586-026-03860-z",
       "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-03860-z Highlights from News & Views published in 2026."
+    },
+    {
+      "journalKey": "Nature",
+      "journal": "Nature",
+      "journalShort": "Nature",
+      "type": "published",
+      "title": "Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them",
+      "authors": [
+        "Elie Dolgin"
+      ],
+      "date": "2026-12-17T00:00:00+00:00",
+      "link": "https://www.nature.com/articles/d41586-026-04156-y",
+      "doi": "10.1038/d41586-026-04156-y",
+      "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04156-y Conjectures are AI-generated insights supported by computational evidence but not yet confirmed experimentally."
     },
     {
       "journalKey": "Nature",
@@ -1309,6 +2197,71 @@
       "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04116-6 Large-scale, AI-powered searches have raised concerns about both the integrity of research and the investigations themselves."
     },
     {
+      "journalKey": "NatPhys",
+      "journal": "Nature Physics",
+      "journalShort": "Nat Phys.",
+      "type": "published",
+      "title": "Fluctuation engineering in cavity quantum materials",
+      "authors": [
+        "Hope M. Bretscher",
+        "Lorenzo Graziotto",
+        "Marios H. Michael",
+        "Angela Montanaro",
+        "I-Te Lu",
+        "Andrey Grankin",
+        "James W. McIver",
+        "Jérôme Faist",
+        "Daniele Fausti",
+        "Martin Eckstein",
+        "Michael Ruggenthaler",
+        "Angel Rubio",
+        "D. N. Basov",
+        "Mohammad Hafezi",
+        "Martin Claassen",
+        "Dante M. Kennes",
+        "Michael A. Sentef"
+      ],
+      "date": "2026-12-17T00:00:00+00:00",
+      "link": "https://www.nature.com/articles/s41567-026-03526-7",
+      "doi": "10.1038/s41567-026-03526-7",
+      "summary": "Nature Physics, Published online: 17 December 2026; doi:10.1038/s41567-026-03526-7 Quantum fluctuations that are enhanced by a cavity can modify the properties of quantum materials, and even introduce new electronic phases. This Review describes how such cavities can be designed and outlines theoretical challenges."
+    },
+    {
+      "journalKey": "NatCommun",
+      "journal": "Nature Communications",
+      "journalShort": "Nat Commun.",
+      "type": "published",
+      "title": "Self-organized neural integrators in noisy spiking networks",
+      "authors": [
+        "Bolu Feng",
+        "Runbo Gao",
+        "Nuo Li",
+        "Harel Z. Shouval"
+      ],
+      "date": "2026-12-17T00:00:00+00:00",
+      "link": "https://www.nature.com/articles/s41467-026-79857-z",
+      "doi": "10.1038/s41467-026-79857-z",
+      "summary": "Nature Communications, Published online: 17 December 2026; doi:10.1038/s41467-026-79857-z Biological neural integrators accumulate inputs and sustain activity despite noise. The authors show how noisy spiking networks learn integration through biologically plausible plasticity and account for temporal scaling in cortical ramping activity."
+    },
+    {
+      "journalKey": "NatCommun",
+      "journal": "Nature Communications",
+      "journalShort": "Nat Commun.",
+      "type": "published",
+      "title": "Warhead verification with neutron beams and an analog information barrier",
+      "authors": [
+        "Nolan Kowitt",
+        "Michael Moore",
+        "Kevin Sanchez",
+        "Mital Zalavadia",
+        "Areg Danagoulian"
+      ],
+      "date": "2026-12-17T00:00:00+00:00",
+      "link": "https://www.nature.com/articles/s41467-026-80336-8",
+      "doi": "10.1038/s41467-026-80336-8",
+      "summary": "Nature Communications, Published online: 17 December 2026; doi:10.1038/s41467-026-80336-8 Neutron Resonance Transmission Analysis is an important tool that can enable arms control treaty verification methods. Here, authors present a concept which abandons digital electronics and only relies on analog components, amounting to a measurement tool which is secure and easily authenticated."
+    },
+    {
       "journalKey": "NatCommun",
       "journal": "Nature Communications",
       "journalShort": "Nat Commun.",
@@ -1325,6 +2278,26 @@
       "link": "https://www.nature.com/articles/s41467-026-80061-2",
       "doi": "10.1038/s41467-026-80061-2",
       "summary": "Nature Communications, Published online: 17 December 2026; doi:10.1038/s41467-026-80061-2 This work develops a design approach that co-optimizes inverse-designed multiplexers with additional photonic elements to demonstrate higher performance devices. The design process is translatable to different material processes and spectral windows."
+    },
+    {
+      "journalKey": "NatCommun",
+      "journal": "Nature Communications",
+      "journalShort": "Nat Commun.",
+      "type": "published",
+      "title": "Forest thinning and wildfire do not increase surface-water diversions in California",
+      "authors": [
+        "Min Gon Chung",
+        "Michael L. Goulden",
+        "Han Guo",
+        "Mohammad Safeeq",
+        "Guotao Cui",
+        "Kayleigh Ward",
+        "Roger C. Bales"
+      ],
+      "date": "2026-12-17T00:00:00+00:00",
+      "link": "https://www.nature.com/articles/s41467-026-80391-1",
+      "doi": "10.1038/s41467-026-80391-1",
+      "summary": "Nature Communications, Published online: 17 December 2026; doi:10.1038/s41467-026-80391-1 Forest thinning at observed extents did not increase streamflow in California, and wildfire did not increase diversions. In over-allocated semi-arid regions, nature-based solutions must align with allocation governance and infrastructure."
     },
     {
       "journalKey": "NatCommun",
@@ -1382,6 +2355,33 @@
       "journal": "Nature Communications",
       "journalShort": "Nat Commun.",
       "type": "published",
+      "title": "Metabolic plasticity of lipid storage and utilization governs fungal persister formation within macrophages",
+      "authors": [
+        "Yi Li",
+        "Yanyu Su",
+        "Xiao Chen",
+        "Tianshu Sun",
+        "Ying Zhao",
+        "Jingjing Tian",
+        "Yating Ning",
+        "Lina Guo",
+        "Shen You",
+        "Erika Shor",
+        "David S. Perlin",
+        "Meng Xiao",
+        "Yingchun Xu",
+        "Yingxing Li"
+      ],
+      "date": "2026-12-17T00:00:00+00:00",
+      "link": "https://www.nature.com/articles/s41467-026-80321-1",
+      "doi": "10.1038/s41467-026-80321-1",
+      "summary": "Nature Communications, Published online: 17 December 2026; doi:10.1038/s41467-026-80321-1 The fungal pathogen Candida glabrata evades antifungals inside host cells through metabolic versatility. Here, Li et al show that it survives by exploiting passive lipid storage for dormancy or active lipid oxidation for persistence."
+    },
+    {
+      "journalKey": "NatCommun",
+      "journal": "Nature Communications",
+      "journalShort": "Nat Commun.",
+      "type": "published",
       "title": "All-in-one dual-band crosstalk-free thermal meta-emitter for infrared anticounterfeiting and security",
       "authors": [
         "Xuyang Zhang",
@@ -1405,167 +2405,6 @@
       "link": "https://www.nature.com/articles/s41467-026-80660-z",
       "doi": "10.1038/s41467-026-80660-z",
       "summary": "Nature Communications, Published online: 17 December 2026; doi:10.1038/s41467-026-80660-z The study presents an ultrathin bismuth-based optical coating that independently controls visible color and infrared emission, enabling passive anticounterfeiting and security imaging."
-    },
-    {
-      "journalKey": "NatCommun",
-      "journal": "Nature Communications",
-      "journalShort": "Nat Commun.",
-      "type": "published",
-      "title": "Facet-associated bidirectional lattice-oxygen redox at Cu/CeO 2 interfaces",
-      "authors": [
-        "Xuze Guan",
-        "Yanqi Dai",
-        "Zhangyi Yao",
-        "Lu Chen",
-        "Matteo D’Andria",
-        "Daniel H.C. Wan",
-        "Qiming Wang",
-        "David G. Hopkinson",
-        "Christopher S. Allen",
-        "Matthijs A. van Spronsen",
-        "Burcu Karagoz",
-        "Nitya Ramanan",
-        "Shusaku Hayama",
-        "Hiroyuki Asakura",
-        "Lun Zhang",
-        "Xinlian Su",
-        "Xiangchao Meng",
-        "Andreas T. Güntner",
-        "Feng Ryan Wang"
-      ],
-      "date": "2026-12-17T00:00:00+00:00",
-      "link": "https://www.nature.com/articles/s41467-026-80967-x",
-      "doi": "10.1038/s41467-026-80967-x",
-      "summary": "Nature Communications, Published online: 17 December 2026; doi:10.1038/s41467-026-80967-x Lattice-oxygen redox underpins many oxidation and reduction reactions, yet catalysts that readily release lattice oxygen often struggle to replenish it, and vice versa. Here, the authors employ atomically dispersed Cu on shape-controlled CeO₂ to quantify lattice-oxygen donation and uptake and elucidate interfacial redox responses across different crystal facets."
-    },
-    {
-      "journalKey": "NatCommun",
-      "journal": "Nature Communications",
-      "journalShort": "Nat Commun.",
-      "type": "published",
-      "title": "Author Correction: Ultrahigh-power-density flexible piezoelectric energy harvester based on freestanding ferroelectric oxide thin films",
-      "authors": [
-        "Zhongqi Ren",
-        "Shiqing Deng",
-        "Junda Shao",
-        "Yangyang Si",
-        "Chao Zhou",
-        "Jingjing Luo",
-        "Tao Wang",
-        "Jinyang Li",
-        "Jingxuan Li",
-        "Haipeng Liu",
-        "Xue Qi",
-        "Peike Wang",
-        "Ao Yin",
-        "Lijun Wu",
-        "Suzhu Yu",
-        "Yimei Zhu",
-        "Jun Chen",
-        "Sujit Das",
-        "Jun Wei",
-        "Zuhuang Chen"
-      ],
-      "date": "2026-12-17T00:00:00+00:00",
-      "link": "https://www.nature.com/articles/s41467-026-79814-w",
-      "doi": "10.1038/s41467-026-79814-w",
-      "summary": "Nature Communications, Published online: 17 December 2026; doi:10.1038/s41467-026-79814-w Author Correction: Ultrahigh-power-density flexible piezoelectric energy harvester based on freestanding ferroelectric oxide thin films"
-    },
-    {
-      "journalKey": "NatCommun",
-      "journal": "Nature Communications",
-      "journalShort": "Nat Commun.",
-      "type": "published",
-      "title": "A lysosome–NLRP3 axis restrains cGAS–STING signaling under chemotherapy",
-      "authors": [
-        "Kai Huang",
-        "Zhaohui Tang",
-        "Wen Liu",
-        "Tiancong Wu",
-        "Jinbo Hu",
-        "Jianhua Gao",
-        "Chenyang Jiao",
-        "Tingyu Wang",
-        "Siyu Mao",
-        "Xiaoming Kao",
-        "Xi Zhu",
-        "Jian Cui",
-        "Lihong Hu",
-        "Yanhong Gu",
-        "Qiang Xu",
-        "Wenjie Guo"
-      ],
-      "date": "2026-12-17T00:00:00+00:00",
-      "link": "https://www.nature.com/articles/s41467-026-80715-1",
-      "doi": "10.1038/s41467-026-80715-1",
-      "summary": "Nature Communications, Published online: 17 December 2026; doi:10.1038/s41467-026-80715-1 Chemotherapy can promote antitumor immunity through cGAS–STING signaling, but tumor-intrinsic interferon responses are often constrained. This study identifies lysosome associated NLRP3 activity as a regulator of STING signaling and explores NLRP3 inhibition as a strategy to enhance chemotherapy responses."
-    },
-    {
-      "journalKey": "NatCommun",
-      "journal": "Nature Communications",
-      "journalShort": "Nat Commun.",
-      "type": "published",
-      "title": "Structural basis for glutaminase-enabled function of Best3 as a Ca 2+ -activated anion channel",
-      "authors": [
-        "Yan Wang",
-        "Alec Kittredge",
-        "Zhen Gong",
-        "Sihua Cheng",
-        "Yu Zhang",
-        "Tingting Yang"
-      ],
-      "date": "2026-12-17T00:00:00+00:00",
-      "link": "https://www.nature.com/articles/s41467-026-80352-8",
-      "doi": "10.1038/s41467-026-80352-8",
-      "summary": "Nature Communications, Published online: 17 December 2026; doi:10.1038/s41467-026-80352-8 Best3 is a poorly understood ion channel. Here, authors reveal that glutaminase, a mitochondrial enzyme, interacts with and activates Best3, enabling transport of its metabolic product, glutamate. This coupling provides a mechanism linking metabolic activity to membrane signaling."
-    },
-    {
-      "journalKey": "NatMater",
-      "journal": "Nature Materials",
-      "journalShort": "Nat Mater.",
-      "type": "published",
-      "title": "Scaling polymer photocatalysts",
-      "authors": [
-        "Stephen Shevlin"
-      ],
-      "date": "2026-12-17T00:00:00+00:00",
-      "link": "https://www.nature.com/articles/s41563-026-02844-8",
-      "doi": "10.1038/s41563-026-02844-8",
-      "summary": "Nature Materials, Published online: 17 December 2026; doi:10.1038/s41563-026-02844-8 Scaling polymer photocatalysts"
-    },
-    {
-      "journalKey": "NatMater",
-      "journal": "Nature Materials",
-      "journalShort": "Nat Mater.",
-      "type": "published",
-      "title": "Vacuum-processable organohydrogel for stretchable gold electronics with near-zero gauge factors",
-      "authors": [
-        "Byungkook Oh",
-        "Soomin Kim",
-        "Young-Soo Lim",
-        "Seok Hyun Hong",
-        "Yeonzu Son",
-        "Chaewon Gong",
-        "Congqi Yang",
-        "Dong Jun Kim",
-        "Minseo Kang",
-        "Simok Lee",
-        "Zihan Tang",
-        "Kum Seok Nam",
-        "Jae-Woong Jeong",
-        "Ying Li",
-        "Taek-Soo Kim",
-        "Sumin Kang",
-        "Seungbum Hong",
-        "Hyunwoo Yuk",
-        "Seongjun Park",
-        "Sung-Min Park",
-        "Steve Park"
-      ],
-      "date": "2026-12-17T00:00:00+00:00",
-      "link": "https://www.nature.com/articles/s41563-026-02828-8",
-      "doi": "10.1038/s41563-026-02828-8",
-      "summary": "Nature Materials, Published online: 17 December 2026; doi:10.1038/s41563-026-02828-8 Direct metal deposition on soft materials for bioelectronic applications remains challenging. An anti-swelling and vacuum-processable organohydrogel enables the direct vacuum deposition of metal onto soft, water-containing substrates, forming electrodes that can sustain strains up to 200%."
     },
     {
       "journalKey": "NatNano",
@@ -1617,34 +2456,52 @@
       "summary": "Nature Nanotechnology, Published online: 17 December 2026; doi:10.1038/s41565-026-02363-2 Solid-state nanopores functionalized with molecularly imprinted polymers selectively detect multiple analytes, perform NAND, NOR and NOT ionic logic operations and enable controlled release, creating an integrated chemical computing system."
     },
     {
-      "journalKey": "NatPhys",
-      "journal": "Nature Physics",
-      "journalShort": "Nat Phys.",
+      "journalKey": "NatMater",
+      "journal": "Nature Materials",
+      "journalShort": "Nat Mater.",
       "type": "published",
-      "title": "Fluctuation engineering in cavity quantum materials",
+      "title": "Scaling polymer photocatalysts",
       "authors": [
-        "Hope M. Bretscher",
-        "Lorenzo Graziotto",
-        "Marios H. Michael",
-        "Angela Montanaro",
-        "I-Te Lu",
-        "Andrey Grankin",
-        "James W. McIver",
-        "Jérôme Faist",
-        "Daniele Fausti",
-        "Martin Eckstein",
-        "Michael Ruggenthaler",
-        "Angel Rubio",
-        "D. N. Basov",
-        "Mohammad Hafezi",
-        "Martin Claassen",
-        "Dante M. Kennes",
-        "Michael A. Sentef"
+        "Stephen Shevlin"
       ],
       "date": "2026-12-17T00:00:00+00:00",
-      "link": "https://www.nature.com/articles/s41567-026-03526-7",
-      "doi": "10.1038/s41567-026-03526-7",
-      "summary": "Nature Physics, Published online: 17 December 2026; doi:10.1038/s41567-026-03526-7 Quantum fluctuations that are enhanced by a cavity can modify the properties of quantum materials, and even introduce new electronic phases. This Review describes how such cavities can be designed and outlines theoretical challenges."
+      "link": "https://www.nature.com/articles/s41563-026-02844-8",
+      "doi": "10.1038/s41563-026-02844-8",
+      "summary": "Nature Materials, Published online: 17 December 2026; doi:10.1038/s41563-026-02844-8 Scaling polymer photocatalysts"
+    },
+    {
+      "journalKey": "NatMater",
+      "journal": "Nature Materials",
+      "journalShort": "Nat Mater.",
+      "type": "published",
+      "title": "Vacuum-processable organohydrogel for stretchable gold electronics with near-zero gauge factors",
+      "authors": [
+        "Byungkook Oh",
+        "Soomin Kim",
+        "Young-Soo Lim",
+        "Seok Hyun Hong",
+        "Yeonzu Son",
+        "Chaewon Gong",
+        "Congqi Yang",
+        "Dong Jun Kim",
+        "Minseo Kang",
+        "Simok Lee",
+        "Zihan Tang",
+        "Kum Seok Nam",
+        "Jae-Woong Jeong",
+        "Ying Li",
+        "Taek-Soo Kim",
+        "Sumin Kang",
+        "Seungbum Hong",
+        "Hyunwoo Yuk",
+        "Seongjun Park",
+        "Sung-Min Park",
+        "Steve Park"
+      ],
+      "date": "2026-12-17T00:00:00+00:00",
+      "link": "https://www.nature.com/articles/s41563-026-02828-8",
+      "doi": "10.1038/s41563-026-02828-8",
+      "summary": "Nature Materials, Published online: 17 December 2026; doi:10.1038/s41563-026-02828-8 Direct metal deposition on soft materials for bioelectronic applications remains challenging. An anti-swelling and vacuum-processable organohydrogel enables the direct vacuum deposition of metal onto soft, water-containing substrates, forming electrodes that can sustain strains up to 200%."
     },
     {
       "journalKey": "arXivCM",
@@ -6019,20 +6876,6 @@
       "journal": "Science Advances",
       "journalShort": "Sci Adv.",
       "type": "published",
-      "title": "A conserved locus coeruleus fMRI signature of brain-state transitions across sleep, anesthesia, and wakefulness",
-      "authors": [
-        "Francesca Barcellini, Georgios Foustoukos, Daniel Wenz, Brandon R. Munn, James M. Shine, Laura M.J. Fernandez, Anita Lüthi, Valerio Zerbi"
-      ],
-      "date": "2026-12-16T08:00:00+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/sciadv.aef8321?af=R",
-      "doi": "10.1126/sciadv.aef8321",
-      "summary": "Science Advances, Volume 12, Issue 51, December 2026."
-    },
-    {
-      "journalKey": "SciAdv",
-      "journal": "Science Advances",
-      "journalShort": "Sci Adv.",
-      "type": "published",
       "title": "Cardiac amylase sustains glycolysis and protects the naked mole-rat heart in ischemia",
       "authors": [
         "Amanda Bundgaard, Maria Sol Jacome Burbano, Nini Wang, Iuliia Vyshkvorkina, Paulina López-Carrasco, Maksym Cherevatenko, Dimitrios Prymidis, Theodoros Georgomanolis, Frederik Dethloff, Patrick Giavalisco, Simon Grimm, Elena Wagner, Rebecca Fjord, Tina Myhre Pedersen, Daniel Méndez Aranda, Daniel W. Hart, Nigel C. Bennett, Georgies Mgode, Mungo K. Ngalameno, Jan-Wilm Lackmann, Rene Jüttner, Michael Gotthardt, Holger Winkels, Gary R. Lewin, Martin Mollenhauer, Christian Frezza, Jane Reznick"
@@ -6040,20 +6883,6 @@
       "date": "2026-12-16T08:00:00+00:00",
       "link": "https://www.science.org/doi/abs/10.1126/sciadv.aef8743?af=R",
       "doi": "10.1126/sciadv.aef8743",
-      "summary": "Science Advances, Volume 12, Issue 51, December 2026."
-    },
-    {
-      "journalKey": "SciAdv",
-      "journal": "Science Advances",
-      "journalShort": "Sci Adv.",
-      "type": "published",
-      "title": "Hierarchical community structure of the adult Drosophila connectome reveals conserved circuit archetypes",
-      "authors": [
-        "Richard Betzel, Osmar Del Rio, Nathan Labora, Sophie Dvali, Bart Larsen, Christopher W. Lynn, Bratislav Misic, Linden Parkes, Olaf Sporns, Brenden Tervo-Clemmens, Maria Grazia Puxeddu, Caio Seguin"
-      ],
-      "date": "2026-12-16T08:00:00+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/sciadv.aef8956?af=R",
-      "doi": "10.1126/sciadv.aef8956",
       "summary": "Science Advances, Volume 12, Issue 51, December 2026."
     },
     {
@@ -6180,20 +7009,6 @@
       "date": "2026-12-16T08:00:00+00:00",
       "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeh3375?af=R",
       "doi": "10.1126/sciadv.aeh3375",
-      "summary": "Science Advances, Volume 12, Issue 51, December 2026."
-    },
-    {
-      "journalKey": "SciAdv",
-      "journal": "Science Advances",
-      "journalShort": "Sci Adv.",
-      "type": "published",
-      "title": "Meat my friend? Neanderthal social complexity evidenced by differential treatment of hominin bodies and fauna at Les Pradelles (France)",
-      "authors": [
-        "Marie-Cécile Soulier, Emmanuel Discamps, Sandrine Costamagno, Arthur Gicqueau, Cédric Beauval, William Rendu, Alan Mann, Bruno Maureille"
-      ],
-      "date": "2026-12-16T08:00:00+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeh5455?af=R",
-      "doi": "10.1126/sciadv.aeh5455",
       "summary": "Science Advances, Volume 12, Issue 51, December 2026."
     },
     {
@@ -6495,6 +7310,48 @@
       "journal": "Science Advances",
       "journalShort": "Sci Adv.",
       "type": "published",
+      "title": "A conserved locus coeruleus fMRI signature of brain-state transitions across sleep, anesthesia, and wakefulness",
+      "authors": [
+        "Francesca Barcellini, Georgios Foustoukos, Daniel Wenz, Brandon R. Munn, James M. Shine, Laura M.J. Fernandez, Anita Lüthi, Valerio Zerbi"
+      ],
+      "date": "2026-12-16T08:00:00+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/sciadv.aef8321?af=R",
+      "doi": "10.1126/sciadv.aef8321",
+      "summary": "Science Advances, Volume 12, Issue 51, December 2026."
+    },
+    {
+      "journalKey": "SciAdv",
+      "journal": "Science Advances",
+      "journalShort": "Sci Adv.",
+      "type": "published",
+      "title": "Hierarchical community structure of the adult Drosophila connectome reveals conserved circuit archetypes",
+      "authors": [
+        "Richard Betzel, Osmar Del Rio, Nathan Labora, Sophie Dvali, Bart Larsen, Christopher W. Lynn, Bratislav Misic, Linden Parkes, Olaf Sporns, Brenden Tervo-Clemmens, Maria Grazia Puxeddu, Caio Seguin"
+      ],
+      "date": "2026-12-16T08:00:00+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/sciadv.aef8956?af=R",
+      "doi": "10.1126/sciadv.aef8956",
+      "summary": "Science Advances, Volume 12, Issue 51, December 2026."
+    },
+    {
+      "journalKey": "SciAdv",
+      "journal": "Science Advances",
+      "journalShort": "Sci Adv.",
+      "type": "published",
+      "title": "Meat my friend? Neanderthal social complexity evidenced by differential treatment of hominin bodies and fauna at Les Pradelles (France)",
+      "authors": [
+        "Marie-Cécile Soulier, Emmanuel Discamps, Sandrine Costamagno, Arthur Gicqueau, Cédric Beauval, William Rendu, Alan Mann, Bruno Maureille"
+      ],
+      "date": "2026-12-16T08:00:00+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeh5455?af=R",
+      "doi": "10.1126/sciadv.aeh5455",
+      "summary": "Science Advances, Volume 12, Issue 51, December 2026."
+    },
+    {
+      "journalKey": "SciAdv",
+      "journal": "Science Advances",
+      "journalShort": "Sci Adv.",
+      "type": "published",
       "title": "Connectomics turns 20",
       "authors": [
         "Alex Fornito, Martijn P. van den Heuvel, Michael Breakspear"
@@ -6565,20 +7422,6 @@
       "journal": "Science Advances",
       "journalShort": "Sci Adv.",
       "type": "published",
-      "title": "All in good time",
-      "authors": [
-        "I. Lorena Arancibia-Cárcamo and David Attwell"
-      ],
-      "date": "2026-12-16T08:00:00+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeo4339?af=R",
-      "doi": "10.1126/sciadv.aeo4339",
-      "summary": "Science Advances, Volume 12, Issue 51, December 2026."
-    },
-    {
-      "journalKey": "SciAdv",
-      "journal": "Science Advances",
-      "journalShort": "Sci Adv.",
-      "type": "published",
       "title": "Unlocking the heart’s emergency fuel: Lessons from the naked mole-rat",
       "authors": [
         "Andrew J. Murray and Ewan St. John Smith"
@@ -6586,6 +7429,20 @@
       "date": "2026-12-16T08:00:00+00:00",
       "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeo4373?af=R",
       "doi": "10.1126/sciadv.aeo4373",
+      "summary": "Science Advances, Volume 12, Issue 51, December 2026."
+    },
+    {
+      "journalKey": "SciAdv",
+      "journal": "Science Advances",
+      "journalShort": "Sci Adv.",
+      "type": "published",
+      "title": "All in good time",
+      "authors": [
+        "I. Lorena Arancibia-Cárcamo and David Attwell"
+      ],
+      "date": "2026-12-16T08:00:00+00:00",
+      "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeo4339?af=R",
+      "doi": "10.1126/sciadv.aeo4339",
       "summary": "Science Advances, Volume 12, Issue 51, December 2026."
     },
     {
@@ -9012,72 +9869,6 @@
       "summary": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11437-z The La–Sc–H system exhibits near-room-temperature superconductivity, with an onset temperature above 270 K and zero resistance near 236 K at pressures of 187–276 GPa."
     },
     {
-      "journalKey": "NatMater",
-      "journal": "Nature Materials",
-      "journalShort": "Nat Mater.",
-      "type": "published",
-      "title": "Printing a network of resilience across temperatures",
-      "authors": [
-        "Bharat Gwalani"
-      ],
-      "date": "2026-12-16T00:00:00+00:00",
-      "link": "https://www.nature.com/articles/s41563-026-02837-7",
-      "doi": "10.1038/s41563-026-02837-7",
-      "summary": "Nature Materials, Published online: 16 December 2026; doi:10.1038/s41563-026-02837-7 A multi-principal-element alloy reveals how rapid solidification in additive manufacturing can create interconnected precipitate networks that sustain strength and ductility from cryogenic to elevated temperatures."
-    },
-    {
-      "journalKey": "NatMater",
-      "journal": "Nature Materials",
-      "journalShort": "Nat Mater.",
-      "type": "published",
-      "title": "Cell membrane-coated lipid nanoparticles with enzymatic functionalization for management of acute respiratory distress syndrome",
-      "authors": [
-        "Lin Bao",
-        "Rui Wang",
-        "Emily Lam",
-        "Luke J. Kubiatowicz",
-        "Jiayuan Alex Zhang",
-        "Runhe Zhang",
-        "Zhongyuan Guo",
-        "Yuchen Jiang",
-        "Nima Pourafzal",
-        "Ronnie H. Fang",
-        "Weiwei Gao",
-        "Liangfang Zhang"
-      ],
-      "date": "2026-12-16T00:00:00+00:00",
-      "link": "https://www.nature.com/articles/s41563-026-02832-y",
-      "doi": "10.1038/s41563-026-02832-y",
-      "summary": "Nature Materials, Published online: 16 December 2026; doi:10.1038/s41563-026-02832-y Cell membrane-coated lipid nanoparticles that combine mucus degradation, antioxidant activity and messenger RNA delivery are shown to overcome barriers in inflamed lungs, reduce inflammation and improve survival in mice with acute lung injury."
-    },
-    {
-      "journalKey": "NatMater",
-      "journal": "Nature Materials",
-      "journalShort": "Nat Mater.",
-      "type": "published",
-      "title": "Electron-affinity difference distributions as an organizing principle for superconductivity and the discovery of PtPb 3 Bi",
-      "authors": [
-        "Omri Lesser",
-        "Yanjun Liu",
-        "Natalie Maus",
-        "Aaditya Panigrahi",
-        "Krishnanand Mallayya",
-        "Albert Gong",
-        "Anmol Kabra",
-        "Scott B. Lee",
-        "Sudipta Chatterjee",
-        "Amira Merino",
-        "Kilian Q. Weinberger",
-        "Leslie M. Schoop",
-        "Jacob R. Gardner",
-        "Eun-Ah Kim"
-      ],
-      "date": "2026-12-16T00:00:00+00:00",
-      "link": "https://www.nature.com/articles/s41563-026-02819-9",
-      "doi": "10.1038/s41563-026-02819-9",
-      "summary": "Nature Materials, Published online: 16 December 2026; doi:10.1038/s41563-026-02819-9 An interpretable Gaussian process model finds that the electron-affinity difference between neighbouring atoms is a key physical descriptor to account for superconducting transition temperatures. Superconducting PtPb3Bi is predicted and experimentally validated, and the model reproduces the range of superconducting transition temperatures in the infinite-layer nickelate Nd0.8Sr0.2NiO2."
-    },
-    {
       "journalKey": "NatNano",
       "journal": "Nature Nanotechnology",
       "journalShort": "Nat Nano.",
@@ -9193,6 +9984,72 @@
       "doi": "10.1093/nsr/nwag770",
       "summary": "Abstract Lanthanide‑based materials exhibit strong circularly polarized luminescence (CPL), while the structure‑property relationships governing f‑electron‑transition chiroptical activity still require further clarification. Benefiting from the well‑defined core‑shell architecture of metal clusters, we prepared a pair of CPL‑active double‑pyramidal [Eu 9 (OH) 10 ] clusters to probe f‑electron‑transition photophysics. This system enables us to examine whether the chiral coordination sphere acts as a key determinant for circularly‑polarized f–f luminescence. Our comparative experiments reveal that Eu 3+ ions bound to chiral shell ligands are not sufficient to generate measurable CPL in the absence of a chiral metal‑centered coordination environment. This study offers mechanistic insights into chiroptical behaviors of lanthanide clusters and advances knowledge toward designing lanthanide‑based chiroptical functional materials.",
       "citation": "Eu<sub>9</sub>(OH)<sub>10</sub>"
+    },
+    {
+      "journalKey": "NatMater",
+      "journal": "Nature Materials",
+      "journalShort": "Nat Mater.",
+      "type": "published",
+      "title": "Printing a network of resilience across temperatures",
+      "authors": [
+        "Bharat Gwalani"
+      ],
+      "date": "2026-12-16T00:00:00+00:00",
+      "link": "https://www.nature.com/articles/s41563-026-02837-7",
+      "doi": "10.1038/s41563-026-02837-7",
+      "summary": "Nature Materials, Published online: 16 December 2026; doi:10.1038/s41563-026-02837-7 A multi-principal-element alloy reveals how rapid solidification in additive manufacturing can create interconnected precipitate networks that sustain strength and ductility from cryogenic to elevated temperatures."
+    },
+    {
+      "journalKey": "NatMater",
+      "journal": "Nature Materials",
+      "journalShort": "Nat Mater.",
+      "type": "published",
+      "title": "Cell membrane-coated lipid nanoparticles with enzymatic functionalization for management of acute respiratory distress syndrome",
+      "authors": [
+        "Lin Bao",
+        "Rui Wang",
+        "Emily Lam",
+        "Luke J. Kubiatowicz",
+        "Jiayuan Alex Zhang",
+        "Runhe Zhang",
+        "Zhongyuan Guo",
+        "Yuchen Jiang",
+        "Nima Pourafzal",
+        "Ronnie H. Fang",
+        "Weiwei Gao",
+        "Liangfang Zhang"
+      ],
+      "date": "2026-12-16T00:00:00+00:00",
+      "link": "https://www.nature.com/articles/s41563-026-02832-y",
+      "doi": "10.1038/s41563-026-02832-y",
+      "summary": "Nature Materials, Published online: 16 December 2026; doi:10.1038/s41563-026-02832-y Cell membrane-coated lipid nanoparticles that combine mucus degradation, antioxidant activity and messenger RNA delivery are shown to overcome barriers in inflamed lungs, reduce inflammation and improve survival in mice with acute lung injury."
+    },
+    {
+      "journalKey": "NatMater",
+      "journal": "Nature Materials",
+      "journalShort": "Nat Mater.",
+      "type": "published",
+      "title": "Electron-affinity difference distributions as an organizing principle for superconductivity and the discovery of PtPb 3 Bi",
+      "authors": [
+        "Omri Lesser",
+        "Yanjun Liu",
+        "Natalie Maus",
+        "Aaditya Panigrahi",
+        "Krishnanand Mallayya",
+        "Albert Gong",
+        "Anmol Kabra",
+        "Scott B. Lee",
+        "Sudipta Chatterjee",
+        "Amira Merino",
+        "Kilian Q. Weinberger",
+        "Leslie M. Schoop",
+        "Jacob R. Gardner",
+        "Eun-Ah Kim"
+      ],
+      "date": "2026-12-16T00:00:00+00:00",
+      "link": "https://www.nature.com/articles/s41563-026-02819-9",
+      "doi": "10.1038/s41563-026-02819-9",
+      "summary": "Nature Materials, Published online: 16 December 2026; doi:10.1038/s41563-026-02819-9 An interpretable Gaussian process model finds that the electron-affinity difference between neighbouring atoms is a key physical descriptor to account for superconducting transition temperatures. Superconducting PtPb3Bi is predicted and experimentally validated, and the model reproduces the range of superconducting transition temperatures in the infinite-layer nickelate Nd0.8Sr0.2NiO2."
     },
     {
       "journalKey": "arXivCM",
@@ -11563,82 +12420,42 @@
       "summary": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04131-7 Snail species are choosy with their shell adornments. Plus, the ‘alien genius’ of OpenAI’s latest maths claims and two new species of velociraptor."
     },
     {
-      "journalKey": "Nature",
-      "journal": "Nature",
-      "journalShort": "Nature",
+      "journalKey": "NSR",
+      "journal": "National Science Review",
+      "journalShort": "NSR",
       "type": "published",
-      "title": "Author Correction: Structures of Ostα/β reveal a unique fold and bile acid transport mechanism",
-      "authors": [
-        "Xuemei Yang",
-        "Nana Cui",
-        "Tianyu Li",
-        "Xinheng He",
-        "Heng Zhang",
-        "Canrong Wu",
-        "Yang Li",
-        "Xiong Ma",
-        "H. Eric Xu"
-      ],
-      "date": "2026-12-15T00:00:00+00:00",
-      "link": "https://www.nature.com/articles/s41586-026-11514-3",
-      "doi": "10.1038/s41586-026-11514-3",
-      "summary": "Nature, Published online: 15 December 2026; doi:10.1038/s41586-026-11514-3 Author Correction: Structures of Ostα/β reveal a unique fold and bile acid transport mechanism"
-    },
-    {
-      "journalKey": "Nature",
-      "journal": "Nature",
-      "journalShort": "Nature",
-      "type": "published",
-      "title": "What will AI do in 2027? Model collapse, cybersecurity hacks and physics revolution",
-      "authors": [
-        "Elizabeth Gibney",
-        "Mohana Basu",
-        "Rachel Fieldhouse"
-      ],
-      "date": "2026-12-15T00:00:00+00:00",
-      "link": "https://www.nature.com/articles/d41586-026-04069-w",
-      "doi": "10.1038/d41586-026-04069-w",
-      "summary": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04069-w We asked scientists at the world’s biggest AI research conference for their predictions."
-    },
-    {
-      "journalKey": "Nature",
-      "journal": "Nature",
-      "journalShort": "Nature",
-      "type": "published",
-      "title": "How I’m using AI to help biologists reinvent discovery",
-      "authors": [
-        "Mihaela van der Schaar"
-      ],
-      "date": "2026-12-15T00:00:00+00:00",
-      "link": "https://www.nature.com/articles/d41586-026-04040-9",
-      "doi": "10.1038/d41586-026-04040-9",
-      "summary": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04040-9 A coherent set of artificial-intelligence tools can enable researchers to spot breakthroughs, create hypotheses and work across sub-disciplines."
-    },
-    {
-      "journalKey": "Nature",
-      "journal": "Nature",
-      "journalShort": "Nature",
-      "type": "published",
-      "title": "CRISPR was meant to transform medicine. What’s holding it back?",
-      "authors": [
-        "Liam Drew"
-      ],
-      "date": "2026-12-15T00:00:00+00:00",
-      "link": "https://www.nature.com/articles/d41586-026-04036-5",
-      "doi": "10.1038/d41586-026-04036-5",
-      "summary": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04036-5 Researchers are confident that a new era of gene-editing therapies is imminent, but several hurdles stand in the way."
-    },
-    {
-      "journalKey": "Nature",
-      "journal": "Nature",
-      "journalShort": "Nature",
-      "type": "published",
-      "title": "Is biology AI’s biggest challenge?",
+      "title": "Sensory cascade traps: odor-mediated pollutant transfer in darkened waters",
       "authors": [],
       "date": "2026-12-15T00:00:00+00:00",
-      "link": "https://www.nature.com/articles/d41586-026-03979-z",
-      "doi": "10.1038/d41586-026-03979-z",
-      "summary": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-03979-z Biomedical scientists are embracing AI. They need to determine where the tools add most value — and how to preserve the reasoning and knowledge that forges good scientists."
+      "link": "https://academic.oup.com/nsr/advance-article/doi/10.1093/nsr/nwag772/9244317?rss=1",
+      "doi": "10.1093/nsr/nwag772",
+      "summary": ""
+    },
+    {
+      "journalKey": "NSR",
+      "journal": "National Science Review",
+      "journalShort": "NSR",
+      "type": "published",
+      "title": "Meta-state electrolytes breaking thermodynamic solubility limits via nonequilibrium kinetic pathways for stable lithium metal batteries",
+      "authors": [],
+      "date": "2026-12-15T00:00:00+00:00",
+      "link": "https://academic.oup.com/nsr/advance-article/doi/10.1093/nsr/nwag775/9244314?rss=1",
+      "doi": "10.1093/nsr/nwag775",
+      "summary": ""
+    },
+    {
+      "journalKey": "Newton",
+      "journal": "Newton",
+      "journalShort": "Newton",
+      "type": "published",
+      "title": "Magnetoelectrochemically induced local pressure gradients for driving wireless actuation",
+      "authors": [
+        "Sara Grecchi, Gerardo Salinas, Serena Arnaboldi, Alexander Kuhn"
+      ],
+      "date": "2026-12-15T00:00:00+00:00",
+      "link": "https://www.cell.com/newton/fulltext/S2950-6360(26)00371-3?rss=yes",
+      "doi": "10.1016/j.newton.2026.100769",
+      "summary": "Grecchi et al. introduce a wireless actuation strategy for soft materials based on magnetoelectrochemically generated pressure gradients. By coupling electric and magnetic fields, freestanding conducting polymer films can convert local electrochemical reactions into controllable mechanical motion. The approach uses asymmetric magnetohydrodynamic convection to accumulate and release pressure in a periodic manner, enabling vertical oscillatory and linear lateral movement. The concept establishes localized pressure-driven motion as a new paradigm for designing adaptive, field-responsive soft robotic systems."
     },
     {
       "journalKey": "NatMater",
@@ -11685,44 +12502,6 @@
       "link": "https://www.nature.com/articles/s41563-026-02823-z",
       "doi": "10.1038/s41563-026-02823-z",
       "summary": "Nature Materials, Published online: 15 December 2026; doi:10.1038/s41563-026-02823-z A pathogen-responsive peptide material reshapes DNA traps released by immune cells, helping clear drug-resistant bacteria and promote lasting immune protection in mouse models of sepsis."
-    },
-    {
-      "journalKey": "NSR",
-      "journal": "National Science Review",
-      "journalShort": "NSR",
-      "type": "published",
-      "title": "Sensory cascade traps: odor-mediated pollutant transfer in darkened waters",
-      "authors": [],
-      "date": "2026-12-15T00:00:00+00:00",
-      "link": "https://academic.oup.com/nsr/advance-article/doi/10.1093/nsr/nwag772/9244317?rss=1",
-      "doi": "10.1093/nsr/nwag772",
-      "summary": ""
-    },
-    {
-      "journalKey": "NSR",
-      "journal": "National Science Review",
-      "journalShort": "NSR",
-      "type": "published",
-      "title": "Meta-state electrolytes breaking thermodynamic solubility limits via nonequilibrium kinetic pathways for stable lithium metal batteries",
-      "authors": [],
-      "date": "2026-12-15T00:00:00+00:00",
-      "link": "https://academic.oup.com/nsr/advance-article/doi/10.1093/nsr/nwag775/9244314?rss=1",
-      "doi": "10.1093/nsr/nwag775",
-      "summary": ""
-    },
-    {
-      "journalKey": "Newton",
-      "journal": "Newton",
-      "journalShort": "Newton",
-      "type": "published",
-      "title": "Magnetoelectrochemically induced local pressure gradients for driving wireless actuation",
-      "authors": [
-        "Sara Grecchi, Gerardo Salinas, Serena Arnaboldi, Alexander Kuhn"
-      ],
-      "date": "2026-12-15T00:00:00+00:00",
-      "link": "https://www.cell.com/newton/fulltext/S2950-6360(26)00371-3?rss=yes",
-      "doi": "10.1016/j.newton.2026.100769",
-      "summary": "Grecchi et al. introduce a wireless actuation strategy for soft materials based on magnetoelectrochemically generated pressure gradients. By coupling electric and magnetic fields, freestanding conducting polymer films can convert local electrochemical reactions into controllable mechanical motion. The approach uses asymmetric magnetohydrodynamic convection to accumulate and release pressure in a periodic manner, enabling vertical oscillatory and linear lateral movement. The concept establishes localized pressure-driven motion as a new paradigm for designing adaptive, field-responsive soft robotic systems."
     },
     {
       "journalKey": "PRL",
@@ -12277,6 +13056,68 @@
       "journal": "Phys. Rev. Lett.",
       "journalShort": "PRL",
       "type": "accepted",
+      "title": "Softening of a Fractional Quantum Hall Graviton by Tilted Magnetic Fields in Wide Quantum Wells",
+      "authors": [
+        "Yifan Wang",
+        "Xinyu Lu",
+        "Gaoheng Liu",
+        "Li Zhang",
+        "Kirk W. Baldwin",
+        "Ken W. West",
+        "Loren N. Pfeiffer",
+        "Lingjie Du"
+      ],
+      "date": "2026-12-14T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/ec074Yd6I8b1e792c36a4f89ddfeb5b65ce216e84",
+      "doi": "10.1103/hntg-4cc1",
+      "summary": "Emergent gravitons encoding fluctuations of the internal metric constitute a hallmark of the geometric description of fractional quantum Hall (FQH) liquids. Here, we use tilt-dependent circularly-polarized resonant inelastic light scattering to investigate the v = 1/3 graviton in wide quantum wells,…",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
+      "title": "Trotter scars: Trotter error suppression in quantum simulation",
+      "authors": [
+        "Bozhen Zhou",
+        "Qi Zhao",
+        "Pan Zhang"
+      ],
+      "date": "2026-12-14T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/bf077YffDa32d60749d29300c7907c94f0593e415",
+      "doi": "10.1103/n9pz-dxjt",
+      "summary": "Recent studies have shown that Trotter errors are highly initial-state dependent and that standard upper bounds often substantially overestimate them. However, the mechanism underlying anomalously small Trotter errors and a systematic route to identifying error-resilient states remain unclear. Using…",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2603.29857v2"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
+      "title": "Quantum criticality at strong randomness: A lesson from anomaly",
+      "authors": [
+        "Yasamin Panahi",
+        "Subhayan Sahu",
+        "Naren Manjunath",
+        "Chong Wang"
+      ],
+      "date": "2026-12-14T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/00072Y5bDb822604e4645316ce7986657b583dc84",
+      "doi": "10.1103/9lrj-jgxm",
+      "summary": "Quantum criticality in the presence of strong quenched randomness remains a challenging topic in modern condensed matter theory. We show that the topology and anomaly associated with can be used to predict certain nontrivial universal properties. Our focus is on systems subject to average Lieb–Schul…",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2602.02648v2"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
       "title": "Erratum: Transport and temperature: Exact spectrum and Drude weight for the one-dimensional infinite-$U$ Hubbard model [Phys. Rev. Lett. 137 , 166501 (2026)]",
       "authors": [
         "Shuo Liu",
@@ -12353,68 +13194,6 @@
       "journal": "Phys. Rev. Lett.",
       "journalShort": "PRL",
       "type": "accepted",
-      "title": "Softening of a Fractional Quantum Hall Graviton by Tilted Magnetic Fields in Wide Quantum Wells",
-      "authors": [
-        "Yifan Wang",
-        "Xinyu Lu",
-        "Gaoheng Liu",
-        "Li Zhang",
-        "Kirk W. Baldwin",
-        "Ken W. West",
-        "Loren N. Pfeiffer",
-        "Lingjie Du"
-      ],
-      "date": "2026-12-14T10:00:00+00:00",
-      "link": "https://journals.aps.org/prl/accepted/ec074Yd6I8b1e792c36a4f89ddfeb5b65ce216e84",
-      "doi": "10.1103/hntg-4cc1",
-      "summary": "Emergent gravitons encoding fluctuations of the internal metric constitute a hallmark of the geometric description of fractional quantum Hall (FQH) liquids. Here, we use tilt-dependent circularly-polarized resonant inelastic light scattering to investigate the v = 1/3 graviton in wide quantum wells,…",
-      "citation": "Phys. Rev. Lett.",
-      "publisher": "American Physical Society"
-    },
-    {
-      "journalKey": "PRL",
-      "journal": "Phys. Rev. Lett.",
-      "journalShort": "PRL",
-      "type": "accepted",
-      "title": "Trotter scars: Trotter error suppression in quantum simulation",
-      "authors": [
-        "Bozhen Zhou",
-        "Qi Zhao",
-        "Pan Zhang"
-      ],
-      "date": "2026-12-14T10:00:00+00:00",
-      "link": "https://journals.aps.org/prl/accepted/bf077YffDa32d60749d29300c7907c94f0593e415",
-      "doi": "10.1103/n9pz-dxjt",
-      "summary": "Recent studies have shown that Trotter errors are highly initial-state dependent and that standard upper bounds often substantially overestimate them. However, the mechanism underlying anomalously small Trotter errors and a systematic route to identifying error-resilient states remain unclear. Using…",
-      "citation": "Phys. Rev. Lett.",
-      "publisher": "American Physical Society",
-      "arxiv": "https://arxiv.org/abs/2603.29857v2"
-    },
-    {
-      "journalKey": "PRL",
-      "journal": "Phys. Rev. Lett.",
-      "journalShort": "PRL",
-      "type": "accepted",
-      "title": "Quantum criticality at strong randomness: a lesson from anomaly",
-      "authors": [
-        "Yasamin Panahi",
-        "Subhayan Sahu",
-        "Naren Manjunath",
-        "Chong Wang"
-      ],
-      "date": "2026-12-14T10:00:00+00:00",
-      "link": "https://journals.aps.org/prl/accepted/00072Y5bDb822604e4645316ce7986657b583dc84",
-      "doi": "10.1103/9lrj-jgxm",
-      "summary": "Quantum criticality in the presence of strong quenched randomness remains a challenging topic in modern condensed matter theory. We show that the topology and anomaly associated with can be used to predict certain nontrivial universal properties. Our focus is on systems subject to average Lieb–Schul…",
-      "citation": "Phys. Rev. Lett.",
-      "publisher": "American Physical Society",
-      "arxiv": "https://arxiv.org/abs/2602.02648v2"
-    },
-    {
-      "journalKey": "PRL",
-      "journal": "Phys. Rev. Lett.",
-      "journalShort": "PRL",
-      "type": "accepted",
       "title": "Erratum: Revealing actual viscoelastic relaxation times in capillary breakup [Phys. Rev. Lett. 135 , 048201 (2025)]",
       "authors": [
         "Nan Hu",
@@ -12434,22 +13213,6 @@
       "journal": "Phys. Rev. Lett.",
       "journalShort": "PRL",
       "type": "accepted",
-      "title": "Digital-analog-digital quantum advantage",
-      "authors": [
-        "Daniel A. Lidar"
-      ],
-      "date": "2026-12-14T10:00:00+00:00",
-      "link": "https://journals.aps.org/prl/accepted/65071Y4dZe518b99d351901587e5f38405530fee7",
-      "doi": "10.1103/fzc8-86yq",
-      "summary": "Quantum advantage has been explored extensively in gate-model settings. Here, building on Instantaneous Quantum Polynomial-time (IQP) sampling, we show that a hybrid digital-analog-digital quantum computing (DADQC) model admits a hardware-native realization of IQP-type sampling. We consider a device…",
-      "citation": "Phys. Rev. Lett.",
-      "publisher": "American Physical Society"
-    },
-    {
-      "journalKey": "PRL",
-      "journal": "Phys. Rev. Lett.",
-      "journalShort": "PRL",
-      "type": "accepted",
       "title": "Nuclear charge radii of aluminum isotopes at the proton drip line",
       "authors": [
         "A. J. Brinson et al."
@@ -12458,6 +13221,22 @@
       "link": "https://journals.aps.org/prl/accepted/1e074YafGaa29a06530939d75c8a3d37451740f0a",
       "doi": "10.1103/4ymh-jlgw",
       "summary": "We report the first laser-spectroscopy measurements of nuclear charge radii along the neutron-deficient aluminum isotopic chain, from ${}^{25}$Al to the proton-drip-line nucleus ${}^{22}$Al, using the Resonance Ionization Spectroscopy Experiment (RISE) at the Facility for Rare Isotope Beams (FRIB). …",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
+      "title": "Digital-analog-digital quantum advantage",
+      "authors": [
+        "Daniel A. Lidar"
+      ],
+      "date": "2026-12-14T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/65071Y4dZe518b99d351901587e5f38405530fee7",
+      "doi": "10.1103/fzc8-86yq",
+      "summary": "Quantum advantage has been explored extensively in gate-model settings. Here, building on Instantaneous Quantum Polynomial-time (IQP) sampling, we show that a hybrid digital-analog-digital quantum computing (DADQC) model admits a hardware-native realization of IQP-type sampling. We consider a device…",
       "citation": "Phys. Rev. Lett.",
       "publisher": "American Physical Society"
     },
@@ -12487,7 +13266,7 @@
       "journal": "Phys. Rev. Lett.",
       "journalShort": "PRL",
       "type": "accepted",
-      "title": "h/e flux quantization in metals due to Berry phase coherence",
+      "title": "${\\bf \\frac{h}{e}}$ flux quantization in metals due to Berry phase coherence",
       "authors": [
         "Chandra M. Varma"
       ],
@@ -14351,45 +15130,6 @@
       "publisher": "American Physical Society"
     },
     {
-      "journalKey": "NatMater",
-      "journal": "Nature Materials",
-      "journalShort": "Nat Mater.",
-      "type": "published",
-      "title": "Low-energy in-memory computing with high-resistance and low-current memristor arrays",
-      "authors": [
-        "Yichun Xu",
-        "Wenhao Song",
-        "Zixu Wang",
-        "Zihan Wang",
-        "Tong Wang",
-        "Byeongsoo Kang",
-        "Davide Rossetti",
-        "Murat Pamuk",
-        "Krishnamurthy Mahalingam",
-        "Cynthia Bowers",
-        "Chuqiao Shi",
-        "Seung Ju Kim",
-        "Ruoyu Zhao",
-        "Ye Zhuo",
-        "Han-Ting Liao",
-        "Jian Zhao",
-        "Cameron S. Jorgensen",
-        "Alon Ascoli",
-        "Fernando Corinto",
-        "Wei Wu",
-        "Qiangfei Xia",
-        "Ajit K. Roy",
-        "Yu-Tsun Shao",
-        "R. Stanley Williams",
-        "Sabyasachi Ganguli",
-        "J. Joshua Yang"
-      ],
-      "date": "2026-12-14T00:00:00+00:00",
-      "link": "https://www.nature.com/articles/s41563-026-02821-1",
-      "doi": "10.1038/s41563-026-02821-1",
-      "summary": "Nature Materials, Published online: 14 December 2026; doi:10.1038/s41563-026-02821-1 The absence of high-resistance memristors and arrays restricts the scalability of in-memory computing. Stably operated Ru:Pt/HfO2/Pt memristors are shown in high-resistance states and wafer-scale arrays are fabricated with uniformity and low energy consumption for neuromorphic computing."
-    },
-    {
       "journalKey": "NatNano",
       "journal": "Nature Nanotechnology",
       "journalShort": "Nat Nano.",
@@ -14462,6 +15202,45 @@
       "link": "https://www.cell.com/newton/fulltext/S2950-6360(26)00369-5?rss=yes",
       "doi": "10.1016/j.newton.2026.100767",
       "summary": "Superconductivity has recently been observed in graphene multilayers whose electrons appear to share the same spin and valley, a regime in which standard theories do not apply. Han et al. construct models of such flat-band systems whose superconducting ground states can be found exactly. The pairing is shaped by the quantum geometry of the electronic wavefunctions, can be chiral and topological, and comes in two partner forms that may explain the two superconducting domes seen in experiments."
+    },
+    {
+      "journalKey": "NatMater",
+      "journal": "Nature Materials",
+      "journalShort": "Nat Mater.",
+      "type": "published",
+      "title": "Low-energy in-memory computing with high-resistance and low-current memristor arrays",
+      "authors": [
+        "Yichun Xu",
+        "Wenhao Song",
+        "Zixu Wang",
+        "Zihan Wang",
+        "Tong Wang",
+        "Byeongsoo Kang",
+        "Davide Rossetti",
+        "Murat Pamuk",
+        "Krishnamurthy Mahalingam",
+        "Cynthia Bowers",
+        "Chuqiao Shi",
+        "Seung Ju Kim",
+        "Ruoyu Zhao",
+        "Ye Zhuo",
+        "Han-Ting Liao",
+        "Jian Zhao",
+        "Cameron S. Jorgensen",
+        "Alon Ascoli",
+        "Fernando Corinto",
+        "Wei Wu",
+        "Qiangfei Xia",
+        "Ajit K. Roy",
+        "Yu-Tsun Shao",
+        "R. Stanley Williams",
+        "Sabyasachi Ganguli",
+        "J. Joshua Yang"
+      ],
+      "date": "2026-12-14T00:00:00+00:00",
+      "link": "https://www.nature.com/articles/s41563-026-02821-1",
+      "doi": "10.1038/s41563-026-02821-1",
+      "summary": "Nature Materials, Published online: 14 December 2026; doi:10.1038/s41563-026-02821-1 The absence of high-resistance memristors and arrays restricts the scalability of in-memory computing. Stably operated Ru:Pt/HfO2/Pt memristors are shown in high-resistance states and wafer-scale arrays are fabricated with uniformity and low energy consumption for neuromorphic computing."
     },
     {
       "journalKey": "PRResearch",
@@ -14944,33 +15723,6 @@
       "journal": "Phys. Rev. Lett.",
       "journalShort": "PRL",
       "type": "accepted",
-      "title": "Experimental realization of all-optical terahertz attoclock",
-      "authors": [
-        "Yanjun Gao",
-        "Yizhu Zhang",
-        "Yulin Chen",
-        "Jingjing Zhao",
-        "Meng Li",
-        "Xiaokun Liu",
-        "Yange Chen",
-        "Jiahui Guo",
-        "Kiyoshi Ueda",
-        "Ahai Chen",
-        "Yuhai Jiang"
-      ],
-      "date": "2026-12-11T10:00:00+00:00",
-      "link": "https://journals.aps.org/prl/accepted/4c07dY43A181889920495949d61141ec868b06f44",
-      "doi": "10.1103/gfhj-fxnb",
-      "summary": "The attoclock is a powerful tool for probing ultrafast electron dynamics with attosecond precision. Here, we demonstrate an all-optical terahertz (THz) attoclock that reconstructs photoionization dynamics by detecting the THz radiation emitted from Ar atoms ionized by two-color (800 nm/400 nm) laser…",
-      "citation": "Phys. Rev. Lett.",
-      "publisher": "American Physical Society",
-      "arxiv": "https://arxiv.org/abs/2511.16477v2"
-    },
-    {
-      "journalKey": "PRL",
-      "journal": "Phys. Rev. Lett.",
-      "journalShort": "PRL",
-      "type": "accepted",
       "title": "Doping-controlled topological phase transition in superconducting Sn/Si(111)",
       "authors": [
         "Matthew Bunney",
@@ -15001,6 +15753,33 @@
       "summary": "A study of angular correlations inside jets sensitive to gluon polarization is performed using proton-proton collisions at a center-of-mass energy of $\\sqrt{s}$ = 13.6 TeV. The data correspond to an integrated luminosity of 34.7 fb${}^{−1}$, collected in 2022 with the CMS detector at the LHC. The de…",
       "citation": "Phys. Rev. Lett.",
       "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
+      "title": "Experimental realization of all-optical terahertz attoclock",
+      "authors": [
+        "Yanjun Gao",
+        "Yizhu Zhang",
+        "Yulin Chen",
+        "Jingjing Zhao",
+        "Meng Li",
+        "Xiaokun Liu",
+        "Yange Chen",
+        "Jiahui Guo",
+        "Kiyoshi Ueda",
+        "Ahai Chen",
+        "Yuhai Jiang"
+      ],
+      "date": "2026-12-11T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/4c07dY43A181889920495949d61141ec868b06f44",
+      "doi": "10.1103/gfhj-fxnb",
+      "summary": "The attoclock is a powerful tool for probing ultrafast electron dynamics with attosecond precision. Here, we demonstrate an all-optical terahertz (THz) attoclock that reconstructs photoionization dynamics by detecting the THz radiation emitted from Ar atoms ionized by two-color (800 nm/400 nm) laser…",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2511.16477v2"
     },
     {
       "journalKey": "PRL",
@@ -18401,560 +19180,28 @@
       "publisher": "American Physical Society"
     },
     {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
+      "journalKey": "NatPhys",
+      "journal": "Nature Physics",
+      "journalShort": "Nat Phys.",
       "type": "published",
-      "title": "A tumor-to-brainstem circuit drives sympathetic outflow and myelopoiesis in BAP1-deficient cancers",
-      "authors": [
-        "Xupeng Yang, Chen Yang, Yingcheng Wu, Wenying Xu, Haoyu Zhang, Bozhi Luo, Xifu Cheng, Jiaqiang Ma, Yanan Xu, Yuanzhou Zhang, Jingying Hu, Ningzhe Li, Dan Zhao, Zheng Gao, Jian Zhou, Rutao Cui, Daming Gao, Wenxin Qin, Wei Hua, Jia Fan, Cun Wang, Qiang Gao"
-      ],
-      "date": "2026-12-10T08:00:00+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aed1271?af=R",
-      "doi": "10.1126/science.aed1271",
-      "summary": "Science, Volume 394, Issue 6829, December 2026."
-    },
-    {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
-      "type": "published",
-      "title": "Cytoplasmic NLP7 nitrate sensor activates Ca2+-CPK-TOR circuitry to remodel shoot growth",
-      "authors": [
-        "Yongqi Yu, Ziwei Lin, Aping Guo, Zhuoran Lin, Di Liu, Ruiyuan Zhang, Jinwoo Shin, Lin Shi, Yue Wu, Matthew McCormack, Lei Li, Jen Sheen, Kun-hsiang Liu"
-      ],
-      "date": "2026-12-10T08:00:00+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aed2894?af=R",
-      "doi": "10.1126/science.aed2894",
-      "summary": "Science, Volume 394, Issue 6829, December 2026."
-    },
-    {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
-      "type": "published",
-      "title": "Uniformly strained stable phase-pure FAPbI3 perovskite photovoltaics",
-      "authors": [
-        "Mostafa Othman, Austin G. Kuba, Madhubanti Mukherjee, Victor Boureau, Deniz Türkay, Chiara Ongaro, Vladislav Slama, Anaël Jaffrès, Virginia Carnevali, Julian A. Steele, Eduardo Solano, Jonathan S. Austin, Pascal Schouwink, Andrea Vezzosi, Nikolaos Lempesis, Hugo James André Quest, Kerem Artuk, Jonas Lasse Diekmann, Hilal Aybike Can, Daniel A. Jacobs, Michele De Bastiani, Adriana Paracchino, Lisa Champault, Huygen J. Jöbsis, Maartje van der Meer, Mounir D. Mensi, Amit Kumar Sachan, Muzhi Li, Stefan Zeiske, Bin Chen, Sandra Jenatsch, Mark Khenkin, Steven Melendez, Marko Remec, Carolin Ulbrich, Wolfgang Tress, Sascha Feldmann, Nicholas Rolston, Fan Fu, Tom J. Savenije, Nicolas Blondiaux, Edward H. Sargent, Ursula Rothlisberger, Quentin Jeangros, Christophe Ballif, Aïcha Hessler-Wyser, Christian M. Wolff"
-      ],
-      "date": "2026-12-10T08:00:00+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aee1827?af=R",
-      "doi": "10.1126/science.aee1827",
-      "summary": "Science, Volume 394, Issue 6829, December 2026."
-    },
-    {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
-      "type": "published",
-      "title": "Coupling of electron-bifurcation modules powers aromatic ring reduction",
-      "authors": [
-        "Lena Appel, Anuj Kumar, Davide Tamborrini, Tomas C. Pascoa, Kanwal Kayastha, Ulrich Ermler, Tim Kettler, Stefan Bohn, Tristan Reif-Trauttmansdorff, Benjamin D. Engel, Jan M. Schuller, Matthias Boll"
-      ],
-      "date": "2026-12-10T08:00:00+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aei0873?af=R",
-      "doi": "10.1126/science.aei0873",
-      "summary": "Science, Volume 394, Issue 6829, December 2026."
-    },
-    {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
-      "type": "published",
-      "title": "Androgen deprivation induces prostate epithelial ferroptosis",
-      "authors": [
-        "Weiping Li, Jing-Bo Zhou, Zejian Wang, Fereshteh Zandkarimi, Sviatlana N. Samovich, Tal Hirschhorn, Teresa A. Milner, Shouhong Xuan, John R. Christin, Caroline J. Laplaca, Andrew S. Greenberg, John P. Chute, Hanina Hibshoosh, Hülya Bayir, Valerian E. Kagan, Brent R. Stockwell, Michael M. Shen"
-      ],
-      "date": "2026-12-10T08:00:00+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aei8587?af=R",
-      "doi": "10.1126/science.aei8587",
-      "summary": "Science, Volume 394, Issue 6829, December 2026."
-    },
-    {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
-      "type": "published",
-      "title": "Decoupling the molecular origins of epilepsy and cognitive dysfunction in mTORC1-mediated disease",
-      "authors": [
-        "James T. Okoh, Jacqunae L. Mays, Dasol Han, Emily Brumley, Jin Park, Sudha Janaki-Raman, Edward D. Kantz, Isabella Biscocho, Lingjie He, Ping J. Zhu, Jillian L. Waters, Sean W. Dooling, Hongyi Zhou, Nicolas A. DeBeaubien, Lynnette N. Jackson, Vasiliki Karalis, Santosh Kumar Kuncha, Yuwei Liu, Lucas C. Reineke, Advait Subramanian, Paymaan Jafar-Nejad, Peter Walter, Jeannie Chin, Mauro Costa-Mattioli"
-      ],
-      "date": "2026-12-10T08:00:00+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aej0828?af=R",
-      "doi": "10.1126/science.aej0828",
-      "summary": "Science, Volume 394, Issue 6829, December 2026."
-    },
-    {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
-      "type": "published",
-      "title": "Erratum for the Research Article “Height does not impair the hydraulic system of the tallest tropical Dipterocarp trees”",
+      "title": "Early-career researchers have a place in peer review",
       "authors": [],
-      "date": "2026-12-10T08:00:00+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aeo7235?af=R",
-      "doi": "10.1126/science.aeo7235",
-      "summary": "Science, Volume 394, Issue 6829, December 2026."
+      "date": "2026-12-10T00:00:00+00:00",
+      "link": "https://www.nature.com/articles/s41567-026-03568-x",
+      "doi": "10.1038/s41567-026-03568-x",
+      "summary": "Nature Physics, Published online: 10 December 2026; doi:10.1038/s41567-026-03568-x As 2026 comes to an end, we highlight a Nature Portfolio initiative for early-career researcher recognition in peer review."
     },
     {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
+      "journalKey": "NatPhys",
+      "journal": "Nature Physics",
+      "journalShort": "Nat Phys.",
       "type": "published",
-      "title": "Erratum for the Report “Lacking control increases illusory pattern perception”",
+      "title": "Quantum materials in a different light",
       "authors": [],
-      "date": "2026-12-10T08:00:00+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aeo7900?af=R",
-      "doi": "10.1126/science.aeo7900",
-      "summary": "Science, Volume 394, Issue 6829, December 2026."
-    },
-    {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
-      "type": "published",
-      "title": "Answering biology’s biggest questions requires mesoscale exploration",
-      "authors": [
-        "Qionghai Dai"
-      ],
-      "date": "2026-12-10T08:00:00+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aen6220?af=R",
-      "doi": "10.1126/science.aen6220",
-      "summary": "Science, Volume 394, Issue 6829, December 2026."
-    },
-    {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
-      "type": "published",
-      "title": "Simulation theory goes to space",
-      "authors": [
-        "Matthew Kleban"
-      ],
-      "date": "2026-12-10T07:00:11+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.ael6226?af=R",
-      "doi": "10.1126/science.ael6226",
-      "summary": "Science, Volume 394, Issue 6829, Page 1194-1194, December 2026."
-    },
-    {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
-      "type": "published",
-      "title": "Animating Earth",
-      "authors": [
-        "Nathaniel Comfort"
-      ],
-      "date": "2026-12-10T07:00:11+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aej0110?af=R",
-      "doi": "10.1126/science.aej0110",
-      "summary": "Science, Volume 394, Issue 6829, Page 1193-1193, December 2026."
-    },
-    {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
-      "type": "published",
-      "title": "Early-life conditions shape lifetime reproductive outcomes in a wild mammal",
-      "authors": [
-        "Lauren Petrullo, David M. Delaney, Stan Boutin, Jeffrey E. Lane, Andrew G. McAdam, Ben Dantzer"
-      ],
-      "date": "2026-12-10T07:00:11+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aed6509?af=R",
-      "doi": "10.1126/science.aed6509",
-      "summary": "Science, Volume 394, Issue 6829, Page 1243-1247, December 2026."
-    },
-    {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
-      "type": "published",
-      "title": "Multidisciplinary approach reveals archaeological Indigenous breads in the Amazon",
-      "authors": [
-        "Laura Pereira Furquim, Kelly Brandão, Deepak Kumar Jha, Daniel Cangussu, Jennifer Watling, Sadie Weber, Ximena Villagran, André Strauss, Carlos Augusto da Silva, Valérie F. Schwab, Gerd Gleixner, Ricardo Fernandes, Gilton Mendes dos Santos, Eduardo Neves, Patrick Roberts"
-      ],
-      "date": "2026-12-10T07:00:11+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aee9865?af=R",
-      "doi": "10.1126/science.aee9865",
-      "summary": "Science, Volume 394, Issue 6829, Page 1220-1225, December 2026."
-    },
-    {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
-      "type": "published",
-      "title": "CO2-driven chemical recycling of dynamic polymers",
-      "authors": [
-        "Ru Qiao, Hongxi Luo, Zhi-Qiang Wang, Yuanxin Deng, Da-Hui Qu, He Tian, Ben L. Feringa, Qi Zhang"
-      ],
-      "date": "2026-12-10T07:00:11+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aef3421?af=R",
-      "doi": "10.1126/science.aef3421",
-      "summary": "Science, Volume 394, Issue 6829, Page 1248-1253, December 2026."
-    },
-    {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
-      "type": "published",
-      "title": "Neural correlates of combinatorial reasoning in the dorsolateral prefrontal cortex",
-      "authors": [
-        "Tao Hong and William R. Stauffer"
-      ],
-      "date": "2026-12-10T07:00:11+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aeh5125?af=R",
-      "doi": "10.1126/science.aeh5125",
-      "summary": "Science, Volume 394, Issue 6829, Page 1226-1231, December 2026."
-    },
-    {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
-      "type": "published",
-      "title": "Geometric-phase resonators",
-      "authors": [
-        "Daria Smirnova, Yuma Kawaguchi, Filipp Komissarenko, Daria Kafeeva, Dmitry Yasnov, Svetlana Kiriushechkina, Anton Vakulenko, Andrea Alù, Jeffery Allen, Monica Allen, Alexander B. Khanikaev"
-      ],
-      "date": "2026-12-10T07:00:11+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aej9101?af=R",
-      "doi": "10.1126/science.aej9101",
-      "summary": "Science, Volume 394, Issue 6829, Page 1254-1258, December 2026."
-    },
-    {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
-      "type": "published",
-      "title": "Meta–decision-making in hierarchical planning",
-      "authors": [
-        "Tianyuan Teng and Peter Dayan"
-      ],
-      "date": "2026-12-10T07:00:11+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aeg1460?af=R",
-      "doi": "10.1126/science.aeg1460",
-      "summary": "Science, Volume 394, Issue 6829, Page 1259-1264, December 2026."
-    },
-    {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
-      "type": "published",
-      "title": "Mechanically assisted symmetry reconstruction for extraordinary piezoelectricity",
-      "authors": [
-        "Jinhui Fan, Xiaoyan Lu, Chonghe Wang, Yunpeng Ma, Zijian Hong, Yuzhao Qi, Yanzhe Dong, Xiaoyue Zhang, Chuchu Yang, Yongchun Zou, Xu Zheng, Jiemei Yang, Xiaolong Li, Qian Li, Xiang Xu, Si-Young Choi, Jiyan Dai, Wenwu Cao, Dragan Damjanovic, Hui Li"
-      ],
-      "date": "2026-12-10T07:00:11+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aeg6262?af=R",
-      "doi": "10.1126/science.aeg6262",
-      "summary": "Science, Volume 394, Issue 6829, Page 1214-1219, December 2026."
-    },
-    {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
-      "type": "published",
-      "title": "Ancient evolution of human pathogens",
-      "authors": [
-        "Charlotte J. Houldcroft and Christina Warinner"
-      ],
-      "date": "2026-12-10T07:00:11+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aea1196?af=R",
-      "doi": "10.1126/science.aea1196",
-      "summary": "Science, Volume 394, Issue 6829, Page 1197-1204, December 2026."
-    },
-    {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
-      "type": "published",
-      "title": "In Other Journals",
-      "authors": [
-        "Corinne Simonti, and Jesse Smith, Mattia Maroso, Stella M. Hurtley, Marc S. Lavine, Madeleine Seale, Brad Wible, and Jesse Smith"
-      ],
-      "date": "2026-12-10T07:00:11+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aeo8539?af=R",
-      "doi": "10.1126/science.aeo8539",
-      "summary": "Science, Volume 394, Issue 6829, Page 1206-1207, December 2026."
-    },
-    {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
-      "type": "published",
-      "title": "Without a permission slip",
-      "authors": [
-        "Navid B. Saleh"
-      ],
-      "date": "2026-12-10T07:00:11+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aeo8540?af=R",
-      "doi": "10.1126/science.aeo8540",
-      "summary": "Science, Volume 394, Issue 6829, Page 1266-1266, December 2026."
-    },
-    {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
-      "type": "published",
-      "title": "The X-factor for breaking down carbon rings",
-      "authors": [
-        "John W. Peters and Nishya Mohamed-Raseek"
-      ],
-      "date": "2026-12-10T07:00:11+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aen2301?af=R",
-      "doi": "10.1126/science.aen2301",
-      "summary": "Science, Volume 394, Issue 6829, Page 1184-1185, December 2026."
-    },
-    {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
-      "type": "published",
-      "title": "GATOR aid to the rescue",
-      "authors": [
-        "David M. Feliciano"
-      ],
-      "date": "2026-12-10T07:00:11+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aen2719?af=R",
-      "doi": "10.1126/science.aen2719",
-      "summary": "Science, Volume 394, Issue 6829, Page 1183-1184, December 2026."
-    },
-    {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
-      "type": "published",
-      "title": "Prostate cancer death by ferroptosis",
-      "authors": [
-        "Sophia Manukian and Scott J. Dixon"
-      ],
-      "date": "2026-12-10T07:00:11+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aen3292?af=R",
-      "doi": "10.1126/science.aen3292",
-      "summary": "Science, Volume 394, Issue 6829, Page 1186-1187, December 2026."
-    },
-    {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
-      "type": "published",
-      "title": "How cancer recruits the brain",
-      "authors": [
-        "Frank Winkler"
-      ],
-      "date": "2026-12-10T07:00:11+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aen3852?af=R",
-      "doi": "10.1126/science.aen3852",
-      "summary": "Science, Volume 394, Issue 6829, Page 1187-1188, December 2026."
-    },
-    {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
-      "type": "published",
-      "title": "Add Arctic amphibians to conservation plans",
-      "authors": [
-        "Amaël Borzée and Irina V. Maslova"
-      ],
-      "date": "2026-12-10T07:00:11+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aem8406?af=R",
-      "doi": "10.1126/science.aem8406",
-      "summary": "Science, Volume 394, Issue 6829, Page 1196-1196, December 2026."
-    },
-    {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
-      "type": "published",
-      "title": "Closing the HBCU research capacity gap",
-      "authors": [
-        "M. C. Brown"
-      ],
-      "date": "2026-12-10T07:00:11+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aek8712?af=R",
-      "doi": "10.1126/science.aek8712",
-      "summary": "Science, Volume 394, Issue 6829, Page 1195-1196, December 2026."
-    },
-    {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
-      "type": "published",
-      "title": "Upgrade tiger corridors in India",
-      "authors": [
-        "Sandeep Sharma and Trishna Dutta"
-      ],
-      "date": "2026-12-10T07:00:11+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aem6771?af=R",
-      "doi": "10.1126/science.aem6771",
-      "summary": "Science, Volume 394, Issue 6829, Page 1195-1195, December 2026."
-    },
-    {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
-      "type": "published",
-      "title": "Power struggle",
-      "authors": [
-        "Catherine Offord"
-      ],
-      "date": "2026-12-10T07:00:11+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aeo8962?af=R",
-      "doi": "10.1126/science.aeo8962",
-      "summary": "Science, Volume 394, Issue 6829, Page 1178-1182, December 2026."
-    },
-    {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
-      "type": "published",
-      "title": "Researchers unlock new rules of blood-brain barrier",
-      "authors": [
-        "Jennie Erin Smith"
-      ],
-      "date": "2026-12-10T07:00:11+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aeo8976?af=R",
-      "doi": "10.1126/science.aeo8976",
-      "summary": "Science, Volume 394, Issue 6829, Page 1168-1169, December 2026."
-    },
-    {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
-      "type": "published",
-      "title": "A workhorse of quantum computing gets a long-overdue makeover",
-      "authors": [
-        "Zack Savitsky"
-      ],
-      "date": "2026-12-10T07:00:11+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aeo8977?af=R",
-      "doi": "10.1126/science.aeo8977",
-      "summary": "Science, Volume 394, Issue 6829, Page 1170-1171, December 2026."
-    },
-    {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
-      "type": "published",
-      "title": "HHS proposal would ease ethical oversight of some human studies",
-      "authors": [
-        "Sara Reardon"
-      ],
-      "date": "2026-12-10T07:00:11+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aeo8978?af=R",
-      "doi": "10.1126/science.aeo8978",
-      "summary": "Science, Volume 394, Issue 6829, Page 1171-1172, December 2026."
-    },
-    {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
-      "type": "published",
-      "title": "A 1977 pandemic killed 700,000 people, right? No, it didn’t",
-      "authors": [
-        "Kai Kupferschmidt"
-      ],
-      "date": "2026-12-10T07:00:11+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aeo8979?af=R",
-      "doi": "10.1126/science.aeo8979",
-      "summary": "Science, Volume 394, Issue 6829, Page 1172-1173, December 2026."
-    },
-    {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
-      "type": "published",
-      "title": "Sulfur may supercharge horses’ athletic prowess",
-      "authors": [
-        "Erik Stokstad"
-      ],
-      "date": "2026-12-10T07:00:11+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aeo8980?af=R",
-      "doi": "10.1126/science.aeo8980",
-      "summary": "Science, Volume 394, Issue 6829, Page 1173-1174, December 2026."
-    },
-    {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
-      "type": "published",
-      "title": "NIH plans mandate to post papers as preprints",
-      "authors": [
-        "Jeffrey Brainard"
-      ],
-      "date": "2026-12-10T07:00:11+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aeo8981?af=R",
-      "doi": "10.1126/science.aeo8981",
-      "summary": "Science, Volume 394, Issue 6829, Page 1174-1175, December 2026."
-    },
-    {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
-      "type": "published",
-      "title": "Human ancestors butchered an elephant 2.6 million years ago",
-      "authors": [
-        "Ann Gibbons"
-      ],
-      "date": "2026-12-10T07:00:11+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aeo8982?af=R",
-      "doi": "10.1126/science.aeo8982",
-      "summary": "Science, Volume 394, Issue 6829, Page 1176-1177, December 2026."
-    },
-    {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
-      "type": "published",
-      "title": "U.S. rollout of ultraprocessed food definition baffles researchers",
-      "authors": [
-        "Dan Charles"
-      ],
-      "date": "2026-12-10T07:00:11+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aeo9273?af=R",
-      "doi": "10.1126/science.aeo9273",
-      "summary": "Science, Volume 394, Issue 6829, Page 1177-1177, December 2026."
-    },
-    {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
-      "type": "published",
-      "title": "The science of social media in court",
-      "authors": [
-        "Jay J. Van Bavel"
-      ],
-      "date": "2026-12-10T07:00:11+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aen8879?af=R",
-      "doi": "10.1126/science.aen8879",
-      "summary": "Science, Volume 394, Issue 6829, Page 1163-1163, December 2026."
-    },
-    {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
-      "type": "published",
-      "title": "Research to improve the psychological well-being of dogs",
-      "authors": [
-        "Kafui Dzirasa, Margaret Gruen, Jean Mary Zarate, Ishmail Abdus-Saboor, Raag Airan, David Anderson, Sharon Campbell, David E. Carlson, Frances Chen, Tonya Cherukuri, Latasha Crawford, Gail C. Golab, C. Rory Goodwin, Anamarie Johnson, Shaniece Jones, Conor Liston, Hannes Lohi, Erica Kimmerling, Stephanie A. Montgomery, Louis J. Muglia, Natasha Olby, Sudip S. Parikh, Talmo D. Pereira, Matthias Stangl, Christofer Nelson, Hongkui Zeng, Lindsay Marshall, Kathleen Conlee, and Brian Hare"
-      ],
-      "date": "2026-12-10T07:00:11+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aej1866?af=R",
-      "doi": "10.1126/science.aej1866",
-      "summary": "Science, Volume 394, Issue 6829, Page 1189-1192, December 2026."
-    },
-    {
-      "journalKey": "Science",
-      "journal": "Science",
-      "journalShort": "Science",
-      "type": "published",
-      "title": "In Science Journals",
-      "authors": [
-        "Michael Funk, and Keith T. Smith, Phil Szuromi, Sacha Vignieri, Angela Hessler, Jake S. Yeston, Ian S. Osborne, John Foley, Mattia Maroso, Leoma Bere, Corinne Simonti, Michael A. Funk, Priscilla N. Kelly, Stella M. Hurtley, Unnati Sonawala, and Madeleine Seale"
-      ],
-      "date": "2026-12-10T07:00:11+00:00",
-      "link": "https://www.science.org/doi/abs/10.1126/science.aeo8538?af=R",
-      "doi": "10.1126/science.aeo8538",
-      "summary": "Science, Volume 394, Issue 6829, Page 1205-1207, December 2026."
+      "date": "2026-12-10T00:00:00+00:00",
+      "link": "https://www.nature.com/articles/s41567-026-03569-w",
+      "doi": "10.1038/s41567-026-03569-w",
+      "summary": "Nature Physics, Published online: 10 December 2026; doi:10.1038/s41567-026-03569-w This month we publish a Review that highlights recent progress in the control of quantum materials through vacuum fluctuations and outlines a set of tools that can aid in the design of bespoke cavities to tailor material properties."
     },
     {
       "journalKey": "Newton",
@@ -18983,30 +19230,6 @@
       "link": "https://www.cell.com/newton/fulltext/S2950-6360(26)00344-0?rss=yes",
       "doi": "10.1016/j.newton.2026.100742",
       "summary": "Nonreciprocal interactions violating Newton’s third law have been heavily researched in recent years. Yet the intrinsic connection between nonreciprocal force interactions and self-propelled active matter remains unclear. Huang et al. present a model that describes particles with nonreciprocal vision-cone-type interactions, which is used to predict the emergence of a variety of symmetry-breaking patterns and underlying mechanisms. The theory is applied to understand the intriguing pattern-forming phenomenon in phototactic microalgae and can be used to explore a broader range of artificial and biological nonreciprocal systems."
-    },
-    {
-      "journalKey": "NatPhys",
-      "journal": "Nature Physics",
-      "journalShort": "Nat Phys.",
-      "type": "published",
-      "title": "Early-career researchers have a place in peer review",
-      "authors": [],
-      "date": "2026-12-10T00:00:00+00:00",
-      "link": "https://www.nature.com/articles/s41567-026-03568-x",
-      "doi": "10.1038/s41567-026-03568-x",
-      "summary": "Nature Physics, Published online: 10 December 2026; doi:10.1038/s41567-026-03568-x As 2026 comes to an end, we highlight a Nature Portfolio initiative for early-career researcher recognition in peer review."
-    },
-    {
-      "journalKey": "NatPhys",
-      "journal": "Nature Physics",
-      "journalShort": "Nat Phys.",
-      "type": "published",
-      "title": "Quantum materials in a different light",
-      "authors": [],
-      "date": "2026-12-10T00:00:00+00:00",
-      "link": "https://www.nature.com/articles/s41567-026-03569-w",
-      "doi": "10.1038/s41567-026-03569-w",
-      "summary": "Nature Physics, Published online: 10 December 2026; doi:10.1038/s41567-026-03569-w This month we publish a Review that highlights recent progress in the control of quantum materials through vacuum fluctuations and outlines a set of tools that can aid in the design of bespoke cavities to tailor material properties."
     },
     {
       "journalKey": "PRL",
@@ -19270,69 +19493,6 @@
       "journal": "Phys. Rev. Lett.",
       "journalShort": "PRL",
       "type": "accepted",
-      "title": "Relaxation-Time-Independent Second-Order Geometric Nonlinear Magnetization",
-      "authors": [
-        "Xiao-Bin Qiang",
-        "Zhi-Hao Wei",
-        "Zi-Xuan Gao",
-        "Shangjian Jin",
-        "Fang Qin",
-        "Guoqing Chang",
-        "Hai-Zhou Lu",
-        "X. C. Xie"
-      ],
-      "date": "2026-12-09T10:00:00+00:00",
-      "link": "https://journals.aps.org/prl/accepted/69071Y08E4523e0fd4a11218cbcd0f57c8de6fe01",
-      "doi": "10.1103/xwhk-tfhd",
-      "summary": "Quantum geometry characterizes the geometric structure of quantum states. Recent advances have highlighted its relevance to various aspects of physics. Here, we theoretically reveal a mechanism for nonlinear orbital magnetization that is independent of the relaxation time and entirely determined by …",
-      "citation": "Phys. Rev. Lett.",
-      "publisher": "American Physical Society"
-    },
-    {
-      "journalKey": "PRL",
-      "journal": "Phys. Rev. Lett.",
-      "journalShort": "PRL",
-      "type": "accepted",
-      "title": "Stray-field-free large anomalous Nernst effect through Berry curvature engineering",
-      "authors": [
-        "Zhaowei Zhang",
-        "Yuexin Huang",
-        "Lulu Xiong",
-        "Qian Zhang",
-        "Xiufang Lu",
-        "Ning Cao",
-        "Aifeng Wang",
-        "Xiaoyuan Zhou",
-        "Chusheng Zhang",
-        "Hanxiang Zhang",
-        "Feifei Zhou",
-        "Jin Cao",
-        "Bo Liang",
-        "Yu Zhou",
-        "Yaofang Zhang",
-        "Cunquan Li",
-        "Yazhou Deng",
-        "Bo Fu",
-        "Hao Wu",
-        "Kenji Watanabe",
-        "Takashi Taniguchi",
-        "Shengyuan A. Yang",
-        "Cong Xiao",
-        "Naizhou Wang",
-        "Weibo Gao"
-      ],
-      "date": "2026-12-09T10:00:00+00:00",
-      "link": "https://journals.aps.org/prl/accepted/7307eY87Hab2a71835ef7ff009e35741cb1f6c47e",
-      "doi": "10.1103/92bz-71g3",
-      "summary": "Naizhou Wang, and Weibo Gao The anomalous Nernst effect (ANE) offers a promising route toward compact transverse thermoelectric devices. A long-standing challenge is to achieve a large Nernst coefficient in fully compensated antiferromagnets, whose absence of stray magnetic fields makes them especially attractive for magnetica…",
-      "citation": "Phys. Rev. Lett.",
-      "publisher": "American Physical Society"
-    },
-    {
-      "journalKey": "PRL",
-      "journal": "Phys. Rev. Lett.",
-      "journalShort": "PRL",
-      "type": "accepted",
       "title": "Extended single-atom tweezer arrays in high-cooperativity cavity QED",
       "authors": [
         "Thomas Picot",
@@ -19385,6 +19545,69 @@
       "journal": "Phys. Rev. Lett.",
       "journalShort": "PRL",
       "type": "accepted",
+      "title": "Relaxation-Time-Independent Second-Order Geometric Nonlinear Magnetization",
+      "authors": [
+        "Xiao-Bin Qiang",
+        "Zhi-Hao Wei",
+        "Zi-Xuan Gao",
+        "Shangjian Jin",
+        "Fang Qin",
+        "Guoqing Chang",
+        "Hai-Zhou Lu",
+        "X. C. Xie"
+      ],
+      "date": "2026-12-09T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/69071Y08E4523e0fd4a11218cbcd0f57c8de6fe01",
+      "doi": "10.1103/xwhk-tfhd",
+      "summary": "Quantum geometry characterizes the geometric structure of quantum states. Recent advances have highlighted its relevance to various aspects of physics. Here, we theoretically reveal a mechanism for nonlinear orbital magnetization that is independent of the relaxation time and entirely determined by …",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
+      "title": "Stray-field-free large anomalous Nernst effect through Berry curvature engineering",
+      "authors": [
+        "Zhaowei Zhang",
+        "Yue-Xin Huang",
+        "Lulu Xiong",
+        "Qian Zhang",
+        "Xiufang Lu",
+        "Ning Cao",
+        "Aifeng Wang",
+        "Xiaoyuan Zhou",
+        "Chusheng Zhang",
+        "Hanxiang Zhang",
+        "Feifei Zhou",
+        "Jin Cao",
+        "Bo Liang",
+        "Yu Zhou",
+        "Yaofang Zhang",
+        "Cunquan Li",
+        "Yazhou Deng",
+        "Bo Fu",
+        "Hao Wu",
+        "Kenji Watanabe",
+        "Takashi Taniguchi",
+        "Shengyuan A. Yang",
+        "Cong Xiao",
+        "Naizhou Wang",
+        "Weibo Gao"
+      ],
+      "date": "2026-12-09T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/7307eY87Hab2a71835ef7ff009e35741cb1f6c47e",
+      "doi": "10.1103/92bz-71g3",
+      "summary": "Naizhou Wang, and Weibo Gao The anomalous Nernst effect (ANE) offers a promising route toward compact transverse thermoelectric devices. A long-standing challenge is to achieve a large Nernst coefficient in fully compensated antiferromagnets, whose absence of stray magnetic fields makes them especially attractive for magnetica…",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
       "title": "Polaron self-trapping rates from first principles",
       "authors": [
         "Mark E. Turiansky",
@@ -19405,6 +19628,24 @@
       "journal": "Phys. Rev. Lett.",
       "journalShort": "PRL",
       "type": "accepted",
+      "title": "Noninvertible symmetries and selection rules for renormalization group flows of coset models",
+      "authors": [
+        "Valentin Benedetti",
+        "Paul Fendley",
+        "Javier M. Magan"
+      ],
+      "date": "2026-12-09T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/ff073Yf6D922ac0cc35a8a89f66dc053016b7db2f",
+      "doi": "10.1103/tpsl-3k9p",
+      "summary": "We analyze superselection sectors, non-invertible symmetries and selection rules for renormalization group flows triggered via perturbations of a two-dimensional conformal field theory (CFT${}_{2}$). To this end we describe a method whose input is the local data, and whose output is the set of submo…",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
       "title": "Excursion-set structure factor of the auroral electric field",
       "authors": [
         "Magnus F Ivarsen",
@@ -19419,24 +19660,6 @@
       "citation": "Phys. Rev. Lett.",
       "publisher": "American Physical Society",
       "arxiv": "https://arxiv.org/abs/2606.26854v3"
-    },
-    {
-      "journalKey": "PRL",
-      "journal": "Phys. Rev. Lett.",
-      "journalShort": "PRL",
-      "type": "accepted",
-      "title": "Noninvertible symmetries and selection rules for renormalization group flows of coset models",
-      "authors": [
-        "Valentin Benedetti",
-        "Paul Fendley",
-        "Javier M. Magan"
-      ],
-      "date": "2026-12-09T10:00:00+00:00",
-      "link": "https://journals.aps.org/prl/accepted/ff073Yf6D922ac0cc35a8a89f66dc053016b7db2f",
-      "doi": "10.1103/tpsl-3k9p",
-      "summary": "We analyze superselection sectors, non-invertible symmetries and selection rules for renormalization group flows triggered via perturbations of a two-dimensional conformal field theory (CFT${}_{2}$). To this end we describe a method whose input is the local data, and whose output is the set of submo…",
-      "citation": "Phys. Rev. Lett.",
-      "publisher": "American Physical Society"
     },
     {
       "journalKey": "PRE",
@@ -20458,6 +20681,44 @@
       "journal": "Phys. Rev. Lett.",
       "journalShort": "PRL",
       "type": "accepted",
+      "title": "Anomalous lattice softening driven by hidden criticality in high-pressure bcc ice",
+      "authors": [
+        "Yifeng Yao",
+        "Kenji Mochizuki"
+      ],
+      "date": "2026-12-08T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/b5070Ye7Dfc29c0718a05ce8838a363e407535050",
+      "doi": "10.1103/v77m-ktrn",
+      "summary": "Anomalous lattice softening precedes hydrogen-bond symmetrization in compressed bcc ice, yet its origin remains elusive. Utilizing path-integral molecular dynamics (PIMD) simulations with a machine-learning potential, we propose that this softening is a macroscopic manifestation of a classical-to-qu…",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
+      "title": "Geometric phase as a diagnostic for driven-dissipative oscillators",
+      "authors": [
+        "Zeen Sun",
+        "Yuan Shen",
+        "Hai-Tao Ding",
+        "Yuancheng Zhan",
+        "Leong-Chuan Kwek"
+      ],
+      "date": "2026-12-08T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/07070Y5dIa51be99901e4ff0e5dc1bbbaca057488",
+      "doi": "10.1103/cr8h-jgjp",
+      "summary": "Driven-dissipative quantum oscillators lock their phase, deform their limit cycles, and undergo dissipative phase transitions, yet these behaviors are read from unrelated quantities defined on the same steady-state density matrix. We show that a single geometric quantity organizes these behaviors an…",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2608.25742v1"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
       "title": "Excited-state band unfolding reveals mechanism of light-induced phase transition in WS${}_{2}$",
       "authors": [
         "Zhenhui Li",
@@ -20541,44 +20802,6 @@
       "summary": "Magnetic materials with zero net magnetization and unconventional spin splitting are promising for spintronics, but multidomain structures can obscure their intrinsic properties. Here, we use helicity-resolved second-harmonic generation (SHG) microscopy to image chiral magnetic domains in the odd-pa…",
       "citation": "Phys. Rev. Lett.",
       "publisher": "American Physical Society"
-    },
-    {
-      "journalKey": "PRL",
-      "journal": "Phys. Rev. Lett.",
-      "journalShort": "PRL",
-      "type": "accepted",
-      "title": "Anomalous lattice softening driven by hidden criticality in high-pressure bcc ice",
-      "authors": [
-        "Yifeng Yao",
-        "Kenji Mochizuki"
-      ],
-      "date": "2026-12-08T10:00:00+00:00",
-      "link": "https://journals.aps.org/prl/accepted/b5070Ye7Dfc29c0718a05ce8838a363e407535050",
-      "doi": "10.1103/v77m-ktrn",
-      "summary": "Anomalous lattice softening precedes hydrogen-bond symmetrization in compressed bcc ice, yet its origin remains elusive. Utilizing path-integral molecular dynamics (PIMD) simulations with a machine-learning potential, we propose that this softening is a macroscopic manifestation of a classical-to-qu…",
-      "citation": "Phys. Rev. Lett.",
-      "publisher": "American Physical Society"
-    },
-    {
-      "journalKey": "PRL",
-      "journal": "Phys. Rev. Lett.",
-      "journalShort": "PRL",
-      "type": "accepted",
-      "title": "Geometric phase as a diagnostic for driven-dissipative oscillators",
-      "authors": [
-        "Zeen Sun",
-        "Yuan Shen",
-        "Hai-Tao Ding",
-        "Yuancheng Zhan",
-        "Leong-Chuan Kwek"
-      ],
-      "date": "2026-12-08T10:00:00+00:00",
-      "link": "https://journals.aps.org/prl/accepted/07070Y5dIa51be99901e4ff0e5dc1bbbaca057488",
-      "doi": "10.1103/cr8h-jgjp",
-      "summary": "Driven-dissipative quantum oscillators lock their phase, deform their limit cycles, and undergo dissipative phase transitions, yet these behaviors are read from unrelated quantities defined on the same steady-state density matrix. We show that a single geometric quantity organizes these behaviors an…",
-      "citation": "Phys. Rev. Lett.",
-      "publisher": "American Physical Society",
-      "arxiv": "https://arxiv.org/abs/2608.25742v1"
     },
     {
       "journalKey": "PRL",
@@ -21924,44 +22147,6 @@
       "journal": "Phys. Rev. Lett.",
       "journalShort": "PRL",
       "type": "accepted",
-      "title": "Correlation versus causation in quantum criticality",
-      "authors": [
-        "Conrad Wichmann",
-        "Ryan Thorngren",
-        "Ruben Verresen"
-      ],
-      "date": "2026-12-07T10:00:00+00:00",
-      "link": "https://journals.aps.org/prl/accepted/ee070Yc7J5c16c9700983d919843c897fae99e570",
-      "doi": "10.1103/bwrj-7j4h",
-      "summary": "Correlation functions $⟨{O}_{1}(x)\\phantom{\\rule{0.167em}{0ex}}{O}_{2}(0)⟩$ reveal scaling dimensions through spatial decay. We instead consider static susceptibility, the change in $⟨{O}_{1}(x)⟩$ from perturbing the Hamiltonian by ${O}_{2}(0)$, which we term causation for short. In a conformal fiel…",
-      "citation": "Phys. Rev. Lett.",
-      "publisher": "American Physical Society",
-      "arxiv": "https://arxiv.org/abs/2608.12770v1"
-    },
-    {
-      "journalKey": "PRL",
-      "journal": "Phys. Rev. Lett.",
-      "journalShort": "PRL",
-      "type": "accepted",
-      "title": "Quasi-bound rings in the continuum with photonic time crystals",
-      "authors": [
-        "Haoyu Qin",
-        "Weixuan Zhang",
-        "Lei Huang",
-        "Xiangdong Zhang"
-      ],
-      "date": "2026-12-07T10:00:00+00:00",
-      "link": "https://journals.aps.org/prl/accepted/5707eY07G0223509506b21a85a1c1f86d5f09b1ca",
-      "doi": "10.1103/vfnr-8rh4",
-      "summary": "Trapping electromagnetic waves in open systems plays an important role in photonic science and applications. Bound states in the continuum (BICs) provide a powerful route towards this goal. To date, optical implementations have largely relied on elaborately engineered spatial structures, such as pho…",
-      "citation": "Phys. Rev. Lett.",
-      "publisher": "American Physical Society"
-    },
-    {
-      "journalKey": "PRL",
-      "journal": "Phys. Rev. Lett.",
-      "journalShort": "PRL",
-      "type": "accepted",
       "title": "Direct measurement of the energy spectrum of a quantum dot qubit",
       "authors": [
         "J. Reily",
@@ -22003,6 +22188,44 @@
       "citation": "Phys. Rev. Lett.",
       "publisher": "American Physical Society",
       "arxiv": "https://arxiv.org/abs/2607.24905v1"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
+      "title": "Correlation versus causation in quantum criticality",
+      "authors": [
+        "Conrad Wichmann",
+        "Ryan Thorngren",
+        "Ruben Verresen"
+      ],
+      "date": "2026-12-07T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/ee070Yc7J5c16c9700983d919843c897fae99e570",
+      "doi": "10.1103/bwrj-7j4h",
+      "summary": "Correlation functions $⟨{O}_{1}(x)\\phantom{\\rule{0.167em}{0ex}}{O}_{2}(0)⟩$ reveal scaling dimensions through spatial decay. We instead consider static susceptibility, the change in $⟨{O}_{1}(x)⟩$ from perturbing the Hamiltonian by ${O}_{2}(0)$, which we term causation for short. In a conformal fiel…",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2608.12770v1"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
+      "title": "Quasi-bound rings in the continuum with photonic time crystals",
+      "authors": [
+        "Haoyu Qin",
+        "Weixuan Zhang",
+        "Lei Huang",
+        "Xiangdong Zhang"
+      ],
+      "date": "2026-12-07T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/5707eY07G0223509506b21a85a1c1f86d5f09b1ca",
+      "doi": "10.1103/vfnr-8rh4",
+      "summary": "Trapping electromagnetic waves in open systems plays an important role in photonic science and applications. Bound states in the continuum (BICs) provide a powerful route towards this goal. To date, optical implementations have largely relied on elaborately engineered spatial structures, such as pho…",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society"
     },
     {
       "journalKey": "PRL",
@@ -23598,6 +23821,29 @@
       "journal": "Phys. Rev. Lett.",
       "journalShort": "PRL",
       "type": "accepted",
+      "title": "Imperceptible measurement deviations can fake high-dimensional entanglement",
+      "authors": [
+        "Jaime Moreno",
+        "Elna Svegborn",
+        "Simon Morelli",
+        "Markus Hiekkamäki",
+        "Lea Kopf",
+        "Robert Fickler",
+        "Armin Tavakoli"
+      ],
+      "date": "2026-12-04T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/80073Y9fHab2b817b10d6ba2ca1cc5318cae1e5ca",
+      "doi": "10.1103/3r23-py17",
+      "summary": "Quantum entanglement is a central resource for emerging quantum technologies, but its experimental certification usually assumes that prescribed quantum measurements can be realized exactly. This assumption becomes increasingly restrictive in high-dimensional systems, where accurate measurement cont…",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2606.20396v2"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
       "title": "Quantum interference between spectral bandwidth mismatched photons",
       "authors": [
         "Jan Krzyżanowski",
@@ -23638,29 +23884,6 @@
       "citation": "Phys. Rev. Lett.",
       "publisher": "American Physical Society",
       "arxiv": "https://arxiv.org/abs/2611.17096v1"
-    },
-    {
-      "journalKey": "PRL",
-      "journal": "Phys. Rev. Lett.",
-      "journalShort": "PRL",
-      "type": "accepted",
-      "title": "Imperceptible measurement deviations can fake high-dimensional entanglement",
-      "authors": [
-        "Jaime Moreno",
-        "Elna Svegborn",
-        "Simon Morelli",
-        "Markus Hiekkamäki",
-        "Lea Kopf",
-        "Robert Fickler",
-        "Armin Tavakoli"
-      ],
-      "date": "2026-12-04T10:00:00+00:00",
-      "link": "https://journals.aps.org/prl/accepted/80073Y9fHab2b817b10d6ba2ca1cc5318cae1e5ca",
-      "doi": "10.1103/3r23-py17",
-      "summary": "Quantum entanglement is a central resource for emerging quantum technologies, but its experimental certification usually assumes that prescribed quantum measurements can be realized exactly. This assumption becomes increasingly restrictive in high-dimensional systems, where accurate measurement cont…",
-      "citation": "Phys. Rev. Lett.",
-      "publisher": "American Physical Society",
-      "arxiv": "https://arxiv.org/abs/2606.20396v2"
     },
     {
       "journalKey": "PRE",
