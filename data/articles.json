@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-19T21:22:37.238474+00:00",
+  "generatedAt": "2026-12-20T01:00:13.852555+00:00",
   "windowDays": 14,
   "coverage": {
     "latest": "2026-12-19T00:00:00+00:00",
-    "earliest": "2026-12-06T00:00:00+00:00",
-    "count": 1279
+    "earliest": "2026-12-06T10:00:00+00:00",
+    "count": 1278
   },
   "sources": [
     {
@@ -163,7 +163,7 @@
     }
   ],
   "buildReport": {
-    "generatedAt": "2026-12-19T21:22:37.238474+00:00",
+    "generatedAt": "2026-12-20T01:00:13.852555+00:00",
     "windowDays": 14,
     "sources": [
       {
@@ -616,17 +616,18 @@
       },
       {
         "url": "https://export.arxiv.org/api/query?search_query=cat:cond-mat*&sortBy=lastUpdatedDate&sortOrder=descending&start=0&max_results=200",
-        "ok": true,
-        "status": 200,
-        "contentType": "application/atom+xml; charset=utf-8",
-        "entries": 200,
-        "bozo": false,
-        "error": "",
-        "latestArticleAt": "2026-12-17T18:59:45+00:00",
+        "ok": false,
+        "status": 429,
+        "contentType": "text/html",
+        "entries": 0,
+        "bozo": true,
+        "error": "HTTP 429",
+        "latestArticleAt": null,
         "key": "arXivCM",
         "journal": "arXiv: cond-mat",
         "type": "preprint",
-        "origin": "api"
+        "origin": "api",
+        "retainedItems": 198
       },
       {
         "url": "https://rss.arxiv.org/rss/cond-mat",
@@ -640,10 +641,11 @@
         "key": "arXivCM",
         "journal": "arXiv: cond-mat",
         "type": "preprint",
-        "origin": "rss"
+        "origin": "rss",
+        "retainedItems": 198
       }
     ],
-    "retainedItems": 0
+    "retainedItems": 198
   },
   "items": [
     {
@@ -775,6 +777,24 @@
       "journal": "Nature Communications",
       "journalShort": "Nat Commun.",
       "type": "published",
+      "title": "Scalable and cost-effective crystal violet lactam mechanophores with tunable mechanochromism and reversibility",
+      "authors": [
+        "Xin Cheng",
+        "Wenjie Liu",
+        "Yiqing Niu",
+        "Deao Xu",
+        "Hai Qian"
+      ],
+      "date": "2026-12-19T00:00:00+00:00",
+      "link": "https://www.nature.com/articles/s41467-026-80814-z",
+      "doi": "10.1038/s41467-026-80814-z",
+      "summary": "Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-80814-z Mechanochromic mechanophores provide a powerful means to visualize and interrogate the mechanical history of polymers, yet their broader application is limited by synthetic complexity, poor scalability, and sensitivity to non-mechanical perturbations. Here, the authors report a family of structurally simple and scalable crystal violet lactam mechanophores."
+    },
+    {
+      "journalKey": "NatCommun",
+      "journal": "Nature Communications",
+      "journalShort": "Nat Commun.",
+      "type": "published",
       "title": "Rapid Clearance of Carbapenem-Resistant Acinetobacter baumannii Guided by Epidemiology-Based Virtual PhageBank Susceptibility Testing in a Bronchopleural Fistula Patient",
       "authors": [
         "Beidi Zhu",
@@ -813,22 +833,6 @@
       "link": "https://www.nature.com/articles/s41467-026-80989-5",
       "doi": "10.1038/s41467-026-80989-5",
       "summary": "Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-80989-5 Selective monomethylamine synthesis is challenging in methanol amination. Here, the authors achieve 99% monomethylamine selectivity over H-LTA zeolites, linked to a shift towards a hydrocarbon pool pathway as the Si/Al ratio increases."
-    },
-    {
-      "journalKey": "NatCommun",
-      "journal": "Nature Communications",
-      "journalShort": "Nat Commun.",
-      "type": "published",
-      "title": "Exposure to untrustworthy and AI-generated untrustworthy websites in the 2024 U.S. election",
-      "authors": [
-        "Ross Dahlke",
-        "Ryan C. Moore",
-        "Jeffrey T. Hancock"
-      ],
-      "date": "2026-12-19T00:00:00+00:00",
-      "link": "https://www.nature.com/articles/s41467-026-80223-2",
-      "doi": "10.1038/s41467-026-80223-2",
-      "summary": "Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-80223-2 Web-browsing data from a national sample of Americans show that fewer people visited untrustworthy websites in the 2024 election than in 2020 or 2016, while those who did visited more often. AI-generated sites reached more people but remained rare."
     },
     {
       "journalKey": "NanoLett",
@@ -1145,87 +1149,6 @@
       "journal": "Phys. Rev. Lett.",
       "journalShort": "PRL",
       "type": "accepted",
-      "title": "Energetic constraint for qubit-qubit entanglement",
-      "authors": [
-        "Kiarn T. Laverick",
-        "Samyak P. Prasad",
-        "Pascale Senellart",
-        "Maria Maffei",
-        "Alexia Auffèves"
-      ],
-      "date": "2026-12-18T10:00:00+00:00",
-      "link": "https://journals.aps.org/prl/accepted/55077Y71E7b1fd9b946d8025d0a86bdcb220d00b9",
-      "doi": "10.1103/5k3v-hfsp",
-      "summary": "We uncover a fundamental energetic constraint governing qubit-qubit entanglement. By decomposing a qubit’s internal energy into coherent and incoherent components, we define a coherent-energy deficit as the loss of coherent energy relative to the pure state with the same mean energy. We show that, f…",
-      "citation": "Phys. Rev. Lett.",
-      "publisher": "American Physical Society",
-      "arxiv": "https://arxiv.org/abs/2603.16225v4"
-    },
-    {
-      "journalKey": "PRL",
-      "journal": "Phys. Rev. Lett.",
-      "journalShort": "PRL",
-      "type": "accepted",
-      "title": "Dynamic breathing kagome lattice enabled by photoexcitation",
-      "authors": [
-        "Lan-Lin Du",
-        "Hui Zhou",
-        "Daqiang Chen",
-        "Haijun Cao",
-        "Yaxian Wang",
-        "Chao Lian",
-        "Sheng Meng"
-      ],
-      "date": "2026-12-18T10:00:00+00:00",
-      "link": "https://journals.aps.org/prl/accepted/cf076KfbU871b71200f66c7603cadcb9fd93b2f80",
-      "doi": "10.1103/jmb3-19cm",
-      "summary": "The breathing strength of Kagome lattice has emerged as an important tuning degree of freedom, yet practical routes to control it remain limited. Here We predict the realization of a dynamic breathing Kagome lattice with laser-tunable breathing strength in the two-dimensional flat-band insulator Nb$…",
-      "citation": "Phys. Rev. Lett.",
-      "publisher": "American Physical Society"
-    },
-    {
-      "journalKey": "PRL",
-      "journal": "Phys. Rev. Lett.",
-      "journalShort": "PRL",
-      "type": "accepted",
-      "title": "Revealing quantum geometry of solids through vacuum fluctuations",
-      "authors": [
-        "Yugo Onishi",
-        "Liang Fu"
-      ],
-      "date": "2026-12-18T10:00:00+00:00",
-      "link": "https://journals.aps.org/prl/accepted/71070Y2eD121cd9378762bd64f2ff1ad0b5e4bdb6",
-      "doi": "10.1103/jl3f-ytv5",
-      "summary": "We show that quantum fluctuations of electromagnetic fields induce an extensive zero-point energy in insulators. The zero-point energy density is proportional to the quantum fluctuation of electric polarization in the many-body ground state, a fundamental quantum geometric property of solids known a…",
-      "citation": "Phys. Rev. Lett.",
-      "publisher": "American Physical Society",
-      "arxiv": "https://arxiv.org/abs/2602.07116v2"
-    },
-    {
-      "journalKey": "PRL",
-      "journal": "Phys. Rev. Lett.",
-      "journalShort": "PRL",
-      "type": "accepted",
-      "title": "Nonergodic extended phase for waves in three dimensions",
-      "authors": [
-        "Marcus Prado",
-        "Romain Bachelard",
-        "Robin Kaiser",
-        "Felipe A. Pinheiro"
-      ],
-      "date": "2026-12-18T10:00:00+00:00",
-      "link": "https://journals.aps.org/prl/accepted/5507eY21X701b89348034308d7bd8a3811ec8ffda",
-      "doi": "10.1103/9117-jnh4",
-      "summary": "Wave transport in complex media is determined by the nature of quasimodes at the microscopic level. In three dimensional disordered media, waves generally undergo a phase transition from diffusion to Anderson localization, characterized by exponentially localized modes. A remarkable exception are el…",
-      "citation": "Phys. Rev. Lett.",
-      "publisher": "American Physical Society",
-      "arxiv": "https://arxiv.org/abs/2510.20346v1"
-    },
-    {
-      "journalKey": "PRL",
-      "journal": "Phys. Rev. Lett.",
-      "journalShort": "PRL",
-      "type": "accepted",
       "title": "Photonic time crystal analogs in Bose-Einstein condensates",
       "authors": [
         "Karthik Subramaniam Eswaran",
@@ -1237,27 +1160,6 @@
       "summary": "We demonstrate that the elementary excitations of a spatially homogeneous Bose-Einstein condensate of ultracold atoms with periodically modulated contact interactions bear a close analogy to light waves in photonic time crystals. In this framework, the condensate serves as a self-consistent time-var…",
       "citation": "Phys. Rev. Lett.",
       "publisher": "American Physical Society"
-    },
-    {
-      "journalKey": "PRL",
-      "journal": "Phys. Rev. Lett.",
-      "journalShort": "PRL",
-      "type": "accepted",
-      "title": "Quantum mechanics with a ghost: Counterexamples to spectral denseness",
-      "authors": [
-        "Cédric Deffayet",
-        "Atabak Fathe Jalali",
-        "Aaron Held",
-        "Shinji Mukohyama",
-        "Alexander Vikman"
-      ],
-      "date": "2026-12-18T10:00:00+00:00",
-      "link": "https://journals.aps.org/prl/accepted/76071Y44E6b2a208e32c7461a090a7a544d99b794",
-      "doi": "10.1103/w4vg-sv1l",
-      "summary": "We quantise integrable point-particle systems with opposite-sign kinetic terms and nontrivial interactions. Using methods from separability theory, we show that previously determined classical stability conditions also imply discrete separated eigenvalue spectra. The resulting energy spectrum is unb…",
-      "citation": "Phys. Rev. Lett.",
-      "publisher": "American Physical Society",
-      "arxiv": "https://arxiv.org/abs/2604.21826v1"
     },
     {
       "journalKey": "PRL",
@@ -1283,6 +1185,27 @@
       "citation": "Phys. Rev. Lett.",
       "publisher": "American Physical Society",
       "arxiv": "https://arxiv.org/abs/2606.31659v1"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
+      "title": "Quantum mechanics with a ghost: Counterexamples to spectral denseness",
+      "authors": [
+        "Cédric Deffayet",
+        "Atabak Fathe Jalali",
+        "Aaron Held",
+        "Shinji Mukohyama",
+        "Alexander Vikman"
+      ],
+      "date": "2026-12-18T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/76071Y44E6b2a208e32c7461a090a7a544d99b794",
+      "doi": "10.1103/w4vg-sv1l",
+      "summary": "We quantise integrable point-particle systems with opposite-sign kinetic terms and nontrivial interactions. Using methods from separability theory, we show that previously determined classical stability conditions also imply discrete separated eigenvalue spectra. The resulting energy spectrum is unb…",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2604.21826v1"
     },
     {
       "journalKey": "PRL",
@@ -1412,6 +1335,87 @@
       "journal": "Phys. Rev. Lett.",
       "journalShort": "PRL",
       "type": "accepted",
+      "title": "Energetic constraint for qubit-qubit entanglement",
+      "authors": [
+        "Kiarn T. Laverick",
+        "Samyak P. Prasad",
+        "Pascale Senellart",
+        "Maria Maffei",
+        "Alexia Auffèves"
+      ],
+      "date": "2026-12-18T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/55077Y71E7b1fd9b946d8025d0a86bdcb220d00b9",
+      "doi": "10.1103/5k3v-hfsp",
+      "summary": "We uncover a fundamental energetic constraint governing qubit-qubit entanglement. By decomposing a qubit’s internal energy into coherent and incoherent components, we define a coherent-energy deficit as the loss of coherent energy relative to the pure state with the same mean energy. We show that, f…",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2603.16225v4"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
+      "title": "Dynamic breathing kagome lattice enabled by photoexcitation",
+      "authors": [
+        "Lan-Lin Du",
+        "Hui Zhou",
+        "Daqiang Chen",
+        "Haijun Cao",
+        "Yaxian Wang",
+        "Chao Lian",
+        "Sheng Meng"
+      ],
+      "date": "2026-12-18T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/cf076KfbU871b71200f66c7603cadcb9fd93b2f80",
+      "doi": "10.1103/jmb3-19cm",
+      "summary": "The breathing strength of Kagome lattice has emerged as an important tuning degree of freedom, yet practical routes to control it remain limited. Here We predict the realization of a dynamic breathing Kagome lattice with laser-tunable breathing strength in the two-dimensional flat-band insulator Nb$…",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
+      "title": "Revealing quantum geometry of solids through vacuum fluctuations",
+      "authors": [
+        "Yugo Onishi",
+        "Liang Fu"
+      ],
+      "date": "2026-12-18T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/71070Y2eD121cd9378762bd64f2ff1ad0b5e4bdb6",
+      "doi": "10.1103/jl3f-ytv5",
+      "summary": "We show that quantum fluctuations of electromagnetic fields induce an extensive zero-point energy in insulators. The zero-point energy density is proportional to the quantum fluctuation of electric polarization in the many-body ground state, a fundamental quantum geometric property of solids known a…",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2602.07116v2"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
+      "title": "Nonergodic extended phase for waves in three dimensions",
+      "authors": [
+        "Marcus Prado",
+        "Romain Bachelard",
+        "Robin Kaiser",
+        "Felipe A. Pinheiro"
+      ],
+      "date": "2026-12-18T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/5507eY21X701b89348034308d7bd8a3811ec8ffda",
+      "doi": "10.1103/9117-jnh4",
+      "summary": "Wave transport in complex media is determined by the nature of quasimodes at the microscopic level. In three dimensional disordered media, waves generally undergo a phase transition from diffusion to Anderson localization, characterized by exponentially localized modes. A remarkable exception are el…",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2510.20346v1"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
       "title": "Almost-iid information theory",
       "authors": [
         "Giulia Mazzola",
@@ -1425,30 +1429,6 @@
       "citation": "Phys. Rev. Lett.",
       "publisher": "American Physical Society",
       "arxiv": "https://arxiv.org/abs/2603.15792v1"
-    },
-    {
-      "journalKey": "PRL",
-      "journal": "Phys. Rev. Lett.",
-      "journalShort": "PRL",
-      "type": "accepted",
-      "title": "Charge-transfer energy governed by f-d Coulomb interaction in rare-earth systems",
-      "authors": [
-        "Norimasa Sasabe",
-        "Shinji Watanabe",
-        "Akira Yasui",
-        "Naomi Kawamura",
-        "Kojiro Mimura",
-        "Takayuki Uozumi",
-        "Masaichiro Mizumaki",
-        "Hitoshi Sato"
-      ],
-      "date": "2026-12-18T10:00:00+00:00",
-      "link": "https://journals.aps.org/prl/accepted/d107fYf4Id019b91780a2e807ab0e055e11ba6da6",
-      "doi": "10.1103/6wrr-qx9x",
-      "summary": "The $f$–$d$ Coulomb interaction ( $U_{\\rm fd}$ ) plays a central role in low-energy theories describing valence fluctuations and quantum valence criticality in rare-earth systems. In contrast, core-level spectroscopies have conventionally been analyzed using the phenomenological charge-transfer energy…",
-      "citation": "Phys. Rev. Lett.",
-      "publisher": "American Physical Society",
-      "arxiv": "https://arxiv.org/abs/2611.19781v1"
     },
     {
       "journalKey": "PRL",
@@ -1475,6 +1455,30 @@
       "summary": "Many proposed extensions to the Standard Model of particle physics introduce new bosons that can mediate forces which couple to particle spin. Here we describe a search for such forces coupling spin-polarized neutrons and protons in our magnetometer to spin-polarized electrons within Earth. We measu…",
       "citation": "Phys. Rev. Lett.",
       "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
+      "title": "Charge-transfer energy governed by f-d Coulomb interaction in rare-earth systems",
+      "authors": [
+        "Norimasa Sasabe",
+        "Shinji Watanabe",
+        "Akira Yasui",
+        "Naomi Kawamura",
+        "Kojiro Mimura",
+        "Takayuki Uozumi",
+        "Masaichiro Mizumaki",
+        "Hitoshi Sato"
+      ],
+      "date": "2026-12-18T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/d107fYf4Id019b91780a2e807ab0e055e11ba6da6",
+      "doi": "10.1103/6wrr-qx9x",
+      "summary": "The $f$–$d$ Coulomb interaction ( $U_{\\rm fd}$ ) plays a central role in low-energy theories describing valence fluctuations and quantum valence criticality in rare-earth systems. In contrast, core-level spectroscopies have conventionally been analyzed using the phenomenological charge-transfer energy…",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2611.19781v1"
     },
     {
       "journalKey": "PRL",
@@ -2277,156 +2281,6 @@
       "journal": "Phys. Rev. B",
       "journalShort": "PRB",
       "type": "accepted",
-      "title": "Extraction of different electronic contributions to transport properties of transition metals from first principles",
-      "authors": [
-        "I. S. Galtsov",
-        "D. V. Minakov",
-        "P. R. Levashov"
-      ],
-      "date": "2026-12-18T10:00:00+00:00",
-      "link": "https://journals.aps.org/prb/accepted/05077OcaKcf1cb57b03c10086fffb0f91aa53b39d",
-      "doi": "10.1103/msdm-h4h3",
-      "summary": "Accurate transport properties calculations in transition metals require treating inter-orbital hybridization, which is often poorly captured by simplified single-band models. We propose an ab initio approach combining maximally localized Wannier functions and the Allen’s method to account for this m…",
-      "citation": "Phys. Rev. B",
-      "publisher": "American Physical Society",
-      "arxiv": "https://arxiv.org/abs/2610.08249v2"
-    },
-    {
-      "journalKey": "PRB",
-      "journal": "Phys. Rev. B",
-      "journalShort": "PRB",
-      "type": "accepted",
-      "title": "Electron spin resonance driven microwave-induced photogalvanic effect in graphene-based structures",
-      "authors": [
-        "C. Bray",
-        "I. Yahniuk",
-        "L. E. Golub",
-        "M. Marocko",
-        "C. Consejo",
-        "B. Benhamou-Bui",
-        "Ziyang Gan",
-        "A. George",
-        "A. Turchanin",
-        "P. Sadovyi",
-        "K. Watanabe",
-        "T. Taniguchi",
-        "J. Eroms",
-        "J. Fabian",
-        "F. Teppe",
-        "S. D. Ganichev"
-      ],
-      "date": "2026-12-18T10:00:00+00:00",
-      "link": "https://journals.aps.org/prb/accepted/5d076O6bI5c12e5f34700f7804bb2763e459ac0ee",
-      "doi": "10.1103/3yl3-b4xd",
-      "summary": "We report an electron-spin-resonance-driven linear microwave-induced photogalvanic effect (LPGE) in unbiased monolayer graphene and WSe2/graphene heterostructures. Under linearly polarized 45–75 GHz radiation, the photovoltage exhibits pronounced resonant features in both Faraday and Voigt geometrie…",
-      "citation": "Phys. Rev. B",
-      "publisher": "American Physical Society"
-    },
-    {
-      "journalKey": "PRB",
-      "journal": "Phys. Rev. B",
-      "journalShort": "PRB",
-      "type": "accepted",
-      "title": "Dynamic disentanglement of photoflexoelectricity and flexophotovoltage",
-      "authors": [
-        "Zhiguo Wang",
-        "Yuanyang Guo",
-        "Zhenggang Rao",
-        "Zhibin Wen",
-        "Massimiliano Stengel",
-        "Longlong Shu",
-        "Gustau Catalan"
-      ],
-      "date": "2026-12-18T10:00:00+00:00",
-      "link": "https://journals.aps.org/prb/accepted/9c07fY5dF3516c9fd6ac63c0daf62c8a04f1bcb78",
-      "doi": "10.1103/7z4c-l826",
-      "summary": "The coupling between light and strain gradients shows two kinds of effects: light-enhanced flexoelectricity (photo-flexoelectricity) and gradient-enhanced photovoltage (flexophotovoltage). Although these effects originate from fundamentally different physical mechanisms (one is light-enhanced electr…",
-      "citation": "Phys. Rev. B",
-      "publisher": "American Physical Society",
-      "arxiv": "https://arxiv.org/abs/2604.26720v1"
-    },
-    {
-      "journalKey": "PRB",
-      "journal": "Phys. Rev. B",
-      "journalShort": "PRB",
-      "type": "accepted",
-      "title": "Correlated $𝒫𝒯$-symmetric antiferromagnetic topological insulators with giant nonlinear anomalous thermoelectrics",
-      "authors": [
-        "Heng-Yu Di",
-        "Zhen-Gang Zhu",
-        "Gang Su"
-      ],
-      "date": "2026-12-18T10:00:00+00:00",
-      "link": "https://journals.aps.org/prb/accepted/dd075Yc8G6114090d7579d0377b33fd87552a6f8a",
-      "doi": "10.1103/1wcd-hf76",
-      "summary": "Topological states in antiferromagnets (AFMs) offer a promising platform for exploring novel physical phenomena and advancing the applications of AFM spintronics. The AFM topological insulator (TI) state stands out as one of the most representative and prominent cases. Unlike the previously proposed…",
-      "citation": "Phys. Rev. B",
-      "publisher": "American Physical Society"
-    },
-    {
-      "journalKey": "PRB",
-      "journal": "Phys. Rev. B",
-      "journalShort": "PRB",
-      "type": "accepted",
-      "title": "Effect of superconductivity on nonuniform magnetization in dirty superconductor-ferromagnet junctions",
-      "authors": [
-        "A. V. Levin",
-        "P. M. Ostrovsky"
-      ],
-      "date": "2026-12-18T10:00:00+00:00",
-      "link": "https://journals.aps.org/prb/accepted/8407aOa8Z7c1564819f99f1541f434e84dc4d1553",
-      "doi": "10.1103/2hnj-mqlr",
-      "summary": "We study proximity effect in a tunnel junction between a bulk superconductor and a thin disordered ferromagnetic layer on its surface. Cooper pairs penetrating from the superconductor into the ferromagnet tend to destabilize its uniform magnetic order. The competition of this effect and the intrinsi…",
-      "citation": "Phys. Rev. B",
-      "publisher": "American Physical Society"
-    },
-    {
-      "journalKey": "PRB",
-      "journal": "Phys. Rev. B",
-      "journalShort": "PRB",
-      "type": "accepted",
-      "title": "Fate of the non-Abelian Moore-Read manifold under the non-Hermitian skin effect",
-      "authors": [
-        "Jiaxuan Guo",
-        "Simin Nie",
-        "Xiting Zhang",
-        "Fritz B. Prinz"
-      ],
-      "date": "2026-12-18T10:00:00+00:00",
-      "link": "https://journals.aps.org/prb/accepted/2507eO48Jff13c48f8b84c42755156ba184457f6a",
-      "doi": "10.1103/f3gs-2knk",
-      "summary": "Nonreciprocal hopping, which produces the non-Hermitian skin effect, can arise when loss acts coherently on neighboring lattice sites. We add uniform nonreciprocal hopping to a Moore–Read fractional Chern insulator, formed by fermions at half filling of a flattened kagome Chern band and stabilized b…",
-      "citation": "Phys. Rev. B",
-      "publisher": "American Physical Society",
-      "arxiv": "https://arxiv.org/abs/2608.25816v1"
-    },
-    {
-      "journalKey": "PRB",
-      "journal": "Phys. Rev. B",
-      "journalShort": "PRB",
-      "type": "accepted",
-      "title": "Exact theory of chirality-dependent $p$-wave magnetism and Edelstein effect in spin spirals",
-      "authors": [
-        "Börge Göbel",
-        "Tom G. Saunderson",
-        "Freia Opfermann",
-        "Lennart Schimpf",
-        "Ersoy Şaşoğlu",
-        "Samir Lounis"
-      ],
-      "date": "2026-12-18T10:00:00+00:00",
-      "link": "https://journals.aps.org/prb/accepted/8e070Y61Iee14d83f9919c2532d97614e76935d50",
-      "doi": "10.1103/ty7c-zpn1",
-      "summary": "Spin-momentum locking is widely regarded as a hallmark of relativistic spin-orbit coupling. Here we demonstrate analytically that it can instead emerge solely from magnetic chirality. Solving the minimal tight-binding model of electrons coupled to a spin spiral using a generalized Bloch theorem, we …",
-      "citation": "Phys. Rev. B",
-      "publisher": "American Physical Society",
-      "arxiv": "https://arxiv.org/abs/2607.20094v1"
-    },
-    {
-      "journalKey": "PRB",
-      "journal": "Phys. Rev. B",
-      "journalShort": "PRB",
-      "type": "accepted",
       "title": "Fast Fourier transform–accelerated determinant quantum Monte Carlo for composite lattices: Superfluid ground state of the attractive kagome Hubbard model",
       "authors": [
         "Jie Zhang",
@@ -2973,6 +2827,156 @@
       "journal": "Phys. Rev. B",
       "journalShort": "PRB",
       "type": "accepted",
+      "title": "Extraction of different electronic contributions to transport properties of transition metals from first principles",
+      "authors": [
+        "I. S. Galtsov",
+        "D. V. Minakov",
+        "P. R. Levashov"
+      ],
+      "date": "2026-12-18T10:00:00+00:00",
+      "link": "https://journals.aps.org/prb/accepted/05077OcaKcf1cb57b03c10086fffb0f91aa53b39d",
+      "doi": "10.1103/msdm-h4h3",
+      "summary": "Accurate transport properties calculations in transition metals require treating inter-orbital hybridization, which is often poorly captured by simplified single-band models. We propose an ab initio approach combining maximally localized Wannier functions and the Allen’s method to account for this m…",
+      "citation": "Phys. Rev. B",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2610.08249v2"
+    },
+    {
+      "journalKey": "PRB",
+      "journal": "Phys. Rev. B",
+      "journalShort": "PRB",
+      "type": "accepted",
+      "title": "Electron spin resonance driven microwave-induced photogalvanic effect in graphene-based structures",
+      "authors": [
+        "C. Bray",
+        "I. Yahniuk",
+        "L. E. Golub",
+        "M. Marocko",
+        "C. Consejo",
+        "B. Benhamou-Bui",
+        "Ziyang Gan",
+        "A. George",
+        "A. Turchanin",
+        "P. Sadovyi",
+        "K. Watanabe",
+        "T. Taniguchi",
+        "J. Eroms",
+        "J. Fabian",
+        "F. Teppe",
+        "S. D. Ganichev"
+      ],
+      "date": "2026-12-18T10:00:00+00:00",
+      "link": "https://journals.aps.org/prb/accepted/5d076O6bI5c12e5f34700f7804bb2763e459ac0ee",
+      "doi": "10.1103/3yl3-b4xd",
+      "summary": "We report an electron-spin-resonance-driven linear microwave-induced photogalvanic effect (LPGE) in unbiased monolayer graphene and WSe2/graphene heterostructures. Under linearly polarized 45–75 GHz radiation, the photovoltage exhibits pronounced resonant features in both Faraday and Voigt geometrie…",
+      "citation": "Phys. Rev. B",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRB",
+      "journal": "Phys. Rev. B",
+      "journalShort": "PRB",
+      "type": "accepted",
+      "title": "Dynamic disentanglement of photoflexoelectricity and flexophotovoltage",
+      "authors": [
+        "Zhiguo Wang",
+        "Yuanyang Guo",
+        "Zhenggang Rao",
+        "Zhibin Wen",
+        "Massimiliano Stengel",
+        "Longlong Shu",
+        "Gustau Catalan"
+      ],
+      "date": "2026-12-18T10:00:00+00:00",
+      "link": "https://journals.aps.org/prb/accepted/9c07fY5dF3516c9fd6ac63c0daf62c8a04f1bcb78",
+      "doi": "10.1103/7z4c-l826",
+      "summary": "The coupling between light and strain gradients shows two kinds of effects: light-enhanced flexoelectricity (photo-flexoelectricity) and gradient-enhanced photovoltage (flexophotovoltage). Although these effects originate from fundamentally different physical mechanisms (one is light-enhanced electr…",
+      "citation": "Phys. Rev. B",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2604.26720v1"
+    },
+    {
+      "journalKey": "PRB",
+      "journal": "Phys. Rev. B",
+      "journalShort": "PRB",
+      "type": "accepted",
+      "title": "Correlated $𝒫𝒯$-symmetric antiferromagnetic topological insulators with giant nonlinear anomalous thermoelectrics",
+      "authors": [
+        "Heng-Yu Di",
+        "Zhen-Gang Zhu",
+        "Gang Su"
+      ],
+      "date": "2026-12-18T10:00:00+00:00",
+      "link": "https://journals.aps.org/prb/accepted/dd075Yc8G6114090d7579d0377b33fd87552a6f8a",
+      "doi": "10.1103/1wcd-hf76",
+      "summary": "Topological states in antiferromagnets (AFMs) offer a promising platform for exploring novel physical phenomena and advancing the applications of AFM spintronics. The AFM topological insulator (TI) state stands out as one of the most representative and prominent cases. Unlike the previously proposed…",
+      "citation": "Phys. Rev. B",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRB",
+      "journal": "Phys. Rev. B",
+      "journalShort": "PRB",
+      "type": "accepted",
+      "title": "Effect of superconductivity on nonuniform magnetization in dirty superconductor-ferromagnet junctions",
+      "authors": [
+        "A. V. Levin",
+        "P. M. Ostrovsky"
+      ],
+      "date": "2026-12-18T10:00:00+00:00",
+      "link": "https://journals.aps.org/prb/accepted/8407aOa8Z7c1564819f99f1541f434e84dc4d1553",
+      "doi": "10.1103/2hnj-mqlr",
+      "summary": "We study proximity effect in a tunnel junction between a bulk superconductor and a thin disordered ferromagnetic layer on its surface. Cooper pairs penetrating from the superconductor into the ferromagnet tend to destabilize its uniform magnetic order. The competition of this effect and the intrinsi…",
+      "citation": "Phys. Rev. B",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRB",
+      "journal": "Phys. Rev. B",
+      "journalShort": "PRB",
+      "type": "accepted",
+      "title": "Fate of the non-Abelian Moore-Read manifold under the non-Hermitian skin effect",
+      "authors": [
+        "Jiaxuan Guo",
+        "Simin Nie",
+        "Xiting Zhang",
+        "Fritz B. Prinz"
+      ],
+      "date": "2026-12-18T10:00:00+00:00",
+      "link": "https://journals.aps.org/prb/accepted/2507eO48Jff13c48f8b84c42755156ba184457f6a",
+      "doi": "10.1103/f3gs-2knk",
+      "summary": "Nonreciprocal hopping, which produces the non-Hermitian skin effect, can arise when loss acts coherently on neighboring lattice sites. We add uniform nonreciprocal hopping to a Moore–Read fractional Chern insulator, formed by fermions at half filling of a flattened kagome Chern band and stabilized b…",
+      "citation": "Phys. Rev. B",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2608.25816v1"
+    },
+    {
+      "journalKey": "PRB",
+      "journal": "Phys. Rev. B",
+      "journalShort": "PRB",
+      "type": "accepted",
+      "title": "Exact theory of chirality-dependent $p$-wave magnetism and Edelstein effect in spin spirals",
+      "authors": [
+        "Börge Göbel",
+        "Tom G. Saunderson",
+        "Freia Opfermann",
+        "Lennart Schimpf",
+        "Ersoy Şaşoğlu",
+        "Samir Lounis"
+      ],
+      "date": "2026-12-18T10:00:00+00:00",
+      "link": "https://journals.aps.org/prb/accepted/8e070Y61Iee14d83f9919c2532d97614e76935d50",
+      "doi": "10.1103/ty7c-zpn1",
+      "summary": "Spin-momentum locking is widely regarded as a hallmark of relativistic spin-orbit coupling. Here we demonstrate analytically that it can instead emerge solely from magnetic chirality. Solving the minimal tight-binding model of electrons coupled to a spin spiral using a generalized Bloch theorem, we …",
+      "citation": "Phys. Rev. B",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2607.20094v1"
+    },
+    {
+      "journalKey": "PRB",
+      "journal": "Phys. Rev. B",
+      "journalShort": "PRB",
+      "type": "accepted",
       "title": "Charge transport and tunable magnetoconductance in disordered nanorod networks",
       "authors": [
         "Nitin Chaudhary",
@@ -3420,22 +3424,6 @@
       "journal": "Phys. Rev. E",
       "journalShort": "PRE",
       "type": "accepted",
-      "title": "Third-order scaling and exact energy budget in the discrete poor man’s magnetohydrodynamic model",
-      "authors": [
-        "Tommaso Alberti"
-      ],
-      "date": "2026-12-18T10:00:00+00:00",
-      "link": "https://journals.aps.org/pre/accepted/8e07dRb6J4b1e923966e58201e4ea44cc61a4e27d",
-      "doi": "10.1103/tvwn-46g5",
-      "summary": "Reduced-order and discrete models are increasingly used to generate turbulence statistics at low cost, and third-order increment statistics inspired by the Yaglom–Politano–Pouquet (YPP) law are routinely computed from their time series, but what these statistics measure in such models has not been e…",
-      "citation": "Phys. Rev. E",
-      "publisher": "American Physical Society"
-    },
-    {
-      "journalKey": "PRE",
-      "journal": "Phys. Rev. E",
-      "journalShort": "PRE",
-      "type": "accepted",
       "title": "Collective action through adaptive awareness",
       "authors": [
         "Afolabi Ariwayo",
@@ -3455,6 +3443,22 @@
       "journal": "Phys. Rev. E",
       "journalShort": "PRE",
       "type": "accepted",
+      "title": "Third-order scaling and exact energy budget in the discrete poor man’s magnetohydrodynamic model",
+      "authors": [
+        "Tommaso Alberti"
+      ],
+      "date": "2026-12-18T10:00:00+00:00",
+      "link": "https://journals.aps.org/pre/accepted/8e07dRb6J4b1e923966e58201e4ea44cc61a4e27d",
+      "doi": "10.1103/tvwn-46g5",
+      "summary": "Reduced-order and discrete models are increasingly used to generate turbulence statistics at low cost, and third-order increment statistics inspired by the Yaglom–Politano–Pouquet (YPP) law are routinely computed from their time series, but what these statistics measure in such models has not been e…",
+      "citation": "Phys. Rev. E",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRE",
+      "journal": "Phys. Rev. E",
+      "journalShort": "PRE",
+      "type": "accepted",
       "title": "Thermal equilibrium and its breakdown in a digitally driven RLC mode",
       "authors": [
         "Linus Lingstaedt",
@@ -3464,6 +3468,78 @@
       "link": "https://journals.aps.org/pre/accepted/03077YdaE7a10896431b7c52ee528ba9a95648086",
       "doi": "10.1103/cbc6-355k",
       "summary": "We place the charge–flux mode of a room-temperature RLC circuit, driven by fast two-valued digital noise, in thermal equilibrium at 1.1 × 10^15 K. The temperature is predicted from the circuit parameters alone. The mode coexists with its 300 K host, to which it leaks heat at only 0.13 mW, despite th…",
+      "citation": "Phys. Rev. E",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRE",
+      "journal": "Phys. Rev. E",
+      "journalShort": "PRE",
+      "type": "accepted",
+      "title": "Ruling out Turing bifurcation: Local band-pass filtering eliminates symmetry-breaking transition and revives oscillations",
+      "authors": [
+        "Anjan Ballav",
+        "Tanmoy Banerjee"
+      ],
+      "date": "2026-12-18T10:00:00+00:00",
+      "link": "https://journals.aps.org/pre/accepted/3607bRacK9414225751578b2614b506b52390b903",
+      "doi": "10.1103/f3kr-7zgq",
+      "summary": "The transition from a homogeneous steady state to an inhomogeneous steady state through a Turing-type symmetry-breaking bifurcation establishes an important connection between pattern formation in spatially extended systems and the dynamics of discrete networks of coupled nonlinear oscillators. In t…",
+      "citation": "Phys. Rev. E",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRE",
+      "journal": "Phys. Rev. E",
+      "journalShort": "PRE",
+      "type": "accepted",
+      "title": "Three-point static structure function and quadratic density response of the classical one-component plasma",
+      "authors": [
+        "Zoltán Donkó"
+      ],
+      "date": "2026-12-18T10:00:00+00:00",
+      "link": "https://journals.aps.org/pre/accepted/99078R3fKb91d822261a261558dff0b7388838ba1",
+      "doi": "10.1103/x4vh-tsh1",
+      "summary": "The static three-point structure function, S (3) , of the 3-dimensional classical onecomponent plasma (OCP) in the strongly-coupled liquid phase is computed via equilibrium Molecular Dynamics (MD) simulation. For low wave numbers, negative values of S[(3)] are found, implying that the properties of th…",
+      "citation": "(3)",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRE",
+      "journal": "Phys. Rev. E",
+      "journalShort": "PRE",
+      "type": "accepted",
+      "title": "Dirac monopole potentials with high charges underlying nonlinear waves",
+      "authors": [
+        "Yan-Hong Qin",
+        "Jin-Peng Yang",
+        "Li-Chen Zhao"
+      ],
+      "date": "2026-12-18T10:00:00+00:00",
+      "link": "https://journals.aps.org/pre/accepted/95071Rd8F9312d2b854c22d7607d15a5068d33f99",
+      "doi": "10.1103/zfvy-83mc",
+      "summary": "We investigate topological vector potentials underlying the phases of nonlinear waves by performing Dirac’s magnetic monopole theory in an extended complex plane, taking into account self-steepening effects while ignoring the usual cubic nonlinearities. We uncover that the simple poles and third-ord…",
+      "citation": "Phys. Rev. E",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2604.26431v2"
+    },
+    {
+      "journalKey": "PRE",
+      "journal": "Phys. Rev. E",
+      "journalShort": "PRE",
+      "type": "accepted",
+      "title": "Rounded and smeared decohesion thresholds in disordered adhesion and fracture processes",
+      "authors": [
+        "Claudia Binetti",
+        "Giuseppe Florio",
+        "Giuseppe Puglisi",
+        "Nicola M. Pugno",
+        "Stefano Giordano"
+      ],
+      "date": "2026-12-18T10:00:00+00:00",
+      "link": "https://journals.aps.org/pre/accepted/01073Rc5H5e1cc2e09640ff8d7f4a13506fc6c3a7",
+      "doi": "10.1103/x4nv-dqps",
+      "summary": "Phase transitions in condensed matter are fundamentally altered by the presence of quenched disorder, which often transforms sharp critical points into rounded or smeared transitions. While well-documented in metallic alloys and ferroelectrics, the impact of such heterogeneity on mechanical decohesi…",
       "citation": "Phys. Rev. E",
       "publisher": "American Physical Society"
     },
@@ -3537,78 +3613,6 @@
       "link": "https://journals.aps.org/pre/accepted/26070Re0Hc017832f0fd07b76fd7c7703cc18887e",
       "doi": "10.1103/1kt5-2ppk",
       "summary": "We present an exact solution of the bond-distorted Cairo pentagonal Ising model with two inequivalent corner-decorator couplings and one decorator-decorator coupling. By tracing over the two three-coordinated spins in an elementary decorated plaquette, the model is mapped at the level of local Boltz…",
-      "citation": "Phys. Rev. E",
-      "publisher": "American Physical Society"
-    },
-    {
-      "journalKey": "PRE",
-      "journal": "Phys. Rev. E",
-      "journalShort": "PRE",
-      "type": "accepted",
-      "title": "Ruling out Turing bifurcation: Local band-pass filtering eliminates symmetry-breaking transition and revives oscillations",
-      "authors": [
-        "Anjan Ballav",
-        "Tanmoy Banerjee"
-      ],
-      "date": "2026-12-18T10:00:00+00:00",
-      "link": "https://journals.aps.org/pre/accepted/3607bRacK9414225751578b2614b506b52390b903",
-      "doi": "10.1103/f3kr-7zgq",
-      "summary": "The transition from a homogeneous steady state to an inhomogeneous steady state through a Turing-type symmetry-breaking bifurcation establishes an important connection between pattern formation in spatially extended systems and the dynamics of discrete networks of coupled nonlinear oscillators. In t…",
-      "citation": "Phys. Rev. E",
-      "publisher": "American Physical Society"
-    },
-    {
-      "journalKey": "PRE",
-      "journal": "Phys. Rev. E",
-      "journalShort": "PRE",
-      "type": "accepted",
-      "title": "Three-point static structure function and quadratic density response of the classical one-component plasma",
-      "authors": [
-        "Zoltán Donkó"
-      ],
-      "date": "2026-12-18T10:00:00+00:00",
-      "link": "https://journals.aps.org/pre/accepted/99078R3fKb91d822261a261558dff0b7388838ba1",
-      "doi": "10.1103/x4vh-tsh1",
-      "summary": "The static three-point structure function, S (3) , of the 3-dimensional classical onecomponent plasma (OCP) in the strongly-coupled liquid phase is computed via equilibrium Molecular Dynamics (MD) simulation. For low wave numbers, negative values of S[(3)] are found, implying that the properties of th…",
-      "citation": "(3)",
-      "publisher": "American Physical Society"
-    },
-    {
-      "journalKey": "PRE",
-      "journal": "Phys. Rev. E",
-      "journalShort": "PRE",
-      "type": "accepted",
-      "title": "Dirac monopole potentials with high charges underlying nonlinear waves",
-      "authors": [
-        "Yan-Hong Qin",
-        "Jin-Peng Yang",
-        "Li-Chen Zhao"
-      ],
-      "date": "2026-12-18T10:00:00+00:00",
-      "link": "https://journals.aps.org/pre/accepted/95071Rd8F9312d2b854c22d7607d15a5068d33f99",
-      "doi": "10.1103/zfvy-83mc",
-      "summary": "We investigate topological vector potentials underlying the phases of nonlinear waves by performing Dirac’s magnetic monopole theory in an extended complex plane, taking into account self-steepening effects while ignoring the usual cubic nonlinearities. We uncover that the simple poles and third-ord…",
-      "citation": "Phys. Rev. E",
-      "publisher": "American Physical Society",
-      "arxiv": "https://arxiv.org/abs/2604.26431v2"
-    },
-    {
-      "journalKey": "PRE",
-      "journal": "Phys. Rev. E",
-      "journalShort": "PRE",
-      "type": "accepted",
-      "title": "Rounded and smeared decohesion thresholds in disordered adhesion and fracture processes",
-      "authors": [
-        "Claudia Binetti",
-        "Giuseppe Florio",
-        "Giuseppe Puglisi",
-        "Nicola M. Pugno",
-        "Stefano Giordano"
-      ],
-      "date": "2026-12-18T10:00:00+00:00",
-      "link": "https://journals.aps.org/pre/accepted/01073Rc5H5e1cc2e09640ff8d7f4a13506fc6c3a7",
-      "doi": "10.1103/x4nv-dqps",
-      "summary": "Phase transitions in condensed matter are fundamentally altered by the presence of quenched disorder, which often transforms sharp critical points into rounded or smeared transitions. While well-documented in metallic alloys and ferroelectrics, the impact of such heterogeneity on mechanical decohesi…",
       "citation": "Phys. Rev. E",
       "publisher": "American Physical Society"
     },
@@ -7721,50 +7725,6 @@
       "journal": "Phys. Rev. Lett.",
       "journalShort": "PRL",
       "type": "accepted",
-      "title": "Visualization of inertial and Kelvin waves on the quantum vortex lattice in superfluid helium",
-      "authors": [
-        "Florian Lorin",
-        "Charles Peretti",
-        "Corentin Bourjaillat",
-        "Patrik Švančara",
-        "Pierre-Philippe Cortet",
-        "Mathieu Gibert"
-      ],
-      "date": "2026-12-17T10:00:00+00:00",
-      "link": "https://journals.aps.org/prl/accepted/58073Ya2G4829b01c98941d5089f24288c546a513",
-      "doi": "10.1103/qr34-5j6g",
-      "summary": "Superfluid He subjected to steady rotation develops a regular lattice of quantum vortices aligned with the rotation axis. We prepare this lattice in a rotating cryostat, perturb it with a constant heat flux, and visualize vortex deformation waves that propagate in the lattice and grow in energy with…",
-      "citation": "Phys. Rev. Lett.",
-      "publisher": "American Physical Society",
-      "arxiv": "https://arxiv.org/abs/2607.00821v2"
-    },
-    {
-      "journalKey": "PRL",
-      "journal": "Phys. Rev. Lett.",
-      "journalShort": "PRL",
-      "type": "accepted",
-      "title": "Load-induced reversal of the friction law in a charge-density-wave material",
-      "authors": [
-        "Yiming Song",
-        "Zhangke Lei",
-        "Yuanpeng Yao",
-        "Jennifer Konrad",
-        "Wengen Ouyang",
-        "Dirk Dietzel",
-        "André Schirmeisen"
-      ],
-      "date": "2026-12-17T10:00:00+00:00",
-      "link": "https://journals.aps.org/prl/accepted/c407fY14H9a2761622108cd6d540098687ef1abb5",
-      "doi": "10.1103/c7vc-wpwd",
-      "summary": "Charge-density-wave (CDW) materials exhibit strongly modulated electronic structures that are expected to influence energy dissipation at sliding interfaces, yet their effect on nanoscale friction remains largely unexplored. Here we report a load-controlled transition in the velocity dependence of f…",
-      "citation": "Phys. Rev. Lett.",
-      "publisher": "American Physical Society"
-    },
-    {
-      "journalKey": "PRL",
-      "journal": "Phys. Rev. Lett.",
-      "journalShort": "PRL",
-      "type": "accepted",
       "title": "Subcycle doublon-holon dynamics in one-dimensional Mott insulators revealed by two-color high-harmonic spectroscopy",
       "authors": [
         "Lance Hatch",
@@ -7865,6 +7825,50 @@
       "citation": "Phys. Rev. Lett.",
       "publisher": "American Physical Society",
       "arxiv": "https://arxiv.org/abs/2609.13380v1"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
+      "title": "Visualization of inertial and Kelvin waves on the quantum vortex lattice in superfluid helium",
+      "authors": [
+        "Florian Lorin",
+        "Charles Peretti",
+        "Corentin Bourjaillat",
+        "Patrik Švančara",
+        "Pierre-Philippe Cortet",
+        "Mathieu Gibert"
+      ],
+      "date": "2026-12-17T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/58073Ya2G4829b01c98941d5089f24288c546a513",
+      "doi": "10.1103/qr34-5j6g",
+      "summary": "Superfluid He subjected to steady rotation develops a regular lattice of quantum vortices aligned with the rotation axis. We prepare this lattice in a rotating cryostat, perturb it with a constant heat flux, and visualize vortex deformation waves that propagate in the lattice and grow in energy with…",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2607.00821v2"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
+      "title": "Load-induced reversal of the friction law in a charge-density-wave material",
+      "authors": [
+        "Yiming Song",
+        "Zhangke Lei",
+        "Yuanpeng Yao",
+        "Jennifer Konrad",
+        "Wengen Ouyang",
+        "Dirk Dietzel",
+        "André Schirmeisen"
+      ],
+      "date": "2026-12-17T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/c407fY14H9a2761622108cd6d540098687ef1abb5",
+      "doi": "10.1103/c7vc-wpwd",
+      "summary": "Charge-density-wave (CDW) materials exhibit strongly modulated electronic structures that are expected to influence energy dissipation at sliding interfaces, yet their effect on nanoscale friction remains largely unexplored. Here we report a load-controlled transition in the velocity dependence of f…",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society"
     },
     {
       "journalKey": "PRL",
@@ -8625,60 +8629,6 @@
       "journal": "Phys. Rev. B",
       "journalShort": "PRB",
       "type": "accepted",
-      "title": "Magnetic field control of Fermi polaron fine structure and polarization in strained monolayer semiconductors",
-      "authors": [
-        "Zakhar A. Iakovlev"
-      ],
-      "date": "2026-12-17T10:00:00+00:00",
-      "link": "https://journals.aps.org/prb/accepted/28077O65I681a54a9930459781bd395df5efd2a5b",
-      "doi": "10.1103/zd5m-rqch",
-      "summary": "The theory of attractive Fermi polaron energy spectrum fine structure and polarization in doped two-dimensional semiconductors in external magnetic field is developed. Fermi polaron $g$ factor renormalization due to correlations with the valley-polarized Fermi sea of resident charge carriers is calc…",
-      "citation": "Phys. Rev. B",
-      "publisher": "American Physical Society",
-      "arxiv": "https://arxiv.org/abs/2608.03853v1"
-    },
-    {
-      "journalKey": "PRB",
-      "journal": "Phys. Rev. B",
-      "journalShort": "PRB",
-      "type": "accepted",
-      "title": "Majorana zero modes from finite-size-coupled chiral hinge states",
-      "authors": [
-        "Wenhao Liang",
-        "Xun-Jiang Luo"
-      ],
-      "date": "2026-12-17T10:00:00+00:00",
-      "link": "https://journals.aps.org/prb/accepted/c9075O3aH721b652c59671367e860deddbb0f3888",
-      "doi": "10.1103/m8f6-54ly",
-      "summary": "Majorana zero modes (MZMs) in topological superconductors have attracted broad research interest for their potential applications in topological quantum computation. In this work, we propose a quasi-two-dimensional route to realize spatially separated MZMs in a chiral higher-order topological insula…",
-      "citation": "Phys. Rev. B",
-      "publisher": "American Physical Society",
-      "arxiv": "https://arxiv.org/abs/2607.04358v1"
-    },
-    {
-      "journalKey": "PRB",
-      "journal": "Phys. Rev. B",
-      "journalShort": "PRB",
-      "type": "accepted",
-      "title": "Interedge backscattering in quantum spin Hall–based NS and SNS junctions",
-      "authors": [
-        "Cajetan Heinz",
-        "Patrik Recher",
-        "Fernando Dominguez"
-      ],
-      "date": "2026-12-17T10:00:00+00:00",
-      "link": "https://journals.aps.org/prb/accepted/0207dOdaI2c1505bf401475154289b8aa479f2367",
-      "doi": "10.1103/2p3y-3tth",
-      "summary": "We investigate the microscopic conditions that allow for the coupling between opposite quantum spin Hall (QSH) edges in hybrid junctions with superconductors. Using a microscopic Bernevig–Hughes–Zhang model and the Bogoliubov–de Gennes formalism, we model a potential barrier along the NS interface a…",
-      "citation": "Phys. Rev. B",
-      "publisher": "American Physical Society",
-      "arxiv": "https://arxiv.org/abs/2608.20939v2"
-    },
-    {
-      "journalKey": "PRB",
-      "journal": "Phys. Rev. B",
-      "journalShort": "PRB",
-      "type": "accepted",
       "title": "Tomographic flow regime versus even-odd effect for magnetotransport in the Corbino geometry",
       "authors": [
         "Grigory A. Starkov"
@@ -8990,6 +8940,60 @@
       "summary": "The low-temperature evolution of shallow donor optical transitions in lightly-doped silicon was investigated using crystals with an isotopically enriched lattice, co-doped with monoisotopic donors. The observed temperature dependences reveal complex behavior of the transition energies, peak intensit…",
       "citation": "Phys. Rev. B",
       "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRB",
+      "journal": "Phys. Rev. B",
+      "journalShort": "PRB",
+      "type": "accepted",
+      "title": "Magnetic field control of Fermi polaron fine structure and polarization in strained monolayer semiconductors",
+      "authors": [
+        "Zakhar A. Iakovlev"
+      ],
+      "date": "2026-12-17T10:00:00+00:00",
+      "link": "https://journals.aps.org/prb/accepted/28077O65I681a54a9930459781bd395df5efd2a5b",
+      "doi": "10.1103/zd5m-rqch",
+      "summary": "The theory of attractive Fermi polaron energy spectrum fine structure and polarization in doped two-dimensional semiconductors in external magnetic field is developed. Fermi polaron $g$ factor renormalization due to correlations with the valley-polarized Fermi sea of resident charge carriers is calc…",
+      "citation": "Phys. Rev. B",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2608.03853v1"
+    },
+    {
+      "journalKey": "PRB",
+      "journal": "Phys. Rev. B",
+      "journalShort": "PRB",
+      "type": "accepted",
+      "title": "Majorana zero modes from finite-size-coupled chiral hinge states",
+      "authors": [
+        "Wenhao Liang",
+        "Xun-Jiang Luo"
+      ],
+      "date": "2026-12-17T10:00:00+00:00",
+      "link": "https://journals.aps.org/prb/accepted/c9075O3aH721b652c59671367e860deddbb0f3888",
+      "doi": "10.1103/m8f6-54ly",
+      "summary": "Majorana zero modes (MZMs) in topological superconductors have attracted broad research interest for their potential applications in topological quantum computation. In this work, we propose a quasi-two-dimensional route to realize spatially separated MZMs in a chiral higher-order topological insula…",
+      "citation": "Phys. Rev. B",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2607.04358v1"
+    },
+    {
+      "journalKey": "PRB",
+      "journal": "Phys. Rev. B",
+      "journalShort": "PRB",
+      "type": "accepted",
+      "title": "Interedge backscattering in quantum spin Hall–based NS and SNS junctions",
+      "authors": [
+        "Cajetan Heinz",
+        "Patrik Recher",
+        "Fernando Dominguez"
+      ],
+      "date": "2026-12-17T10:00:00+00:00",
+      "link": "https://journals.aps.org/prb/accepted/0207dOdaI2c1505bf401475154289b8aa479f2367",
+      "doi": "10.1103/2p3y-3tth",
+      "summary": "We investigate the microscopic conditions that allow for the coupling between opposite quantum spin Hall (QSH) edges in hybrid junctions with superconductors. Using a microscopic Bernevig–Hughes–Zhang model and the Bogoliubov–de Gennes formalism, we model a potential barrier along the NS interface a…",
+      "citation": "Phys. Rev. B",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2608.20939v2"
     },
     {
       "journalKey": "PRB",
@@ -9316,46 +9320,6 @@
       "journal": "Phys. Rev. E",
       "journalShort": "PRE",
       "type": "accepted",
-      "title": "Information and fitness in two-state systems: Self-replicating individuals in a fluctuating environment",
-      "authors": [
-        "César Nieto",
-        "Poulami Chatterjee",
-        "Juan Manuel Pedraza",
-        "Abhyudai Singh"
-      ],
-      "date": "2026-12-17T10:00:00+00:00",
-      "link": "https://journals.aps.org/pre/accepted/0d075R90Uf415227b54028653bfb75530f3640709",
-      "doi": "10.1103/q1cf-wskr",
-      "summary": "Genetically identical populations often exhibit heterogeneous phenotypes, a phenomenon frequently explained as a bet-hedging strategy to improve population fitness in fluctuating environments. This phenotypic distribution is shaped by different factors across two scales. At the individual level, the…",
-      "citation": "Phys. Rev. E",
-      "publisher": "American Physical Society",
-      "arxiv": "https://arxiv.org/abs/2508.00150v1"
-    },
-    {
-      "journalKey": "PRE",
-      "journal": "Phys. Rev. E",
-      "journalShort": "PRE",
-      "type": "accepted",
-      "title": "Stochastic thermodynamics of associative memory",
-      "authors": [
-        "Spencer Rooke",
-        "Dmitry Krotov",
-        "Vijay Balasubramanian",
-        "David Wolpert"
-      ],
-      "date": "2026-12-17T10:00:00+00:00",
-      "link": "https://journals.aps.org/pre/accepted/ef072K85E1f1a203395b5dd242ddb4ef519fd816e",
-      "doi": "10.1103/46rq-xx3b",
-      "summary": "Dense Associative Memory networks (DenseAMs) unify several popular paradigms in Artificial Intelligence (AI), such as Hopfield Networks, transformers, and diffusion models, while casting their computational properties into the language of dynamical systems and energy landscapes. This formulation pro…",
-      "citation": "Phys. Rev. E",
-      "publisher": "American Physical Society",
-      "arxiv": "https://arxiv.org/abs/2601.01253v3"
-    },
-    {
-      "journalKey": "PRE",
-      "journal": "Phys. Rev. E",
-      "journalShort": "PRE",
-      "type": "accepted",
       "title": "Particle breakage and cohesion degradation in cohesive granular ensembles",
       "authors": [
         "Manasa Bhat K I",
@@ -9406,6 +9370,46 @@
       "citation": "Phys. Rev. E",
       "publisher": "American Physical Society",
       "arxiv": "https://arxiv.org/abs/2607.17234v2"
+    },
+    {
+      "journalKey": "PRE",
+      "journal": "Phys. Rev. E",
+      "journalShort": "PRE",
+      "type": "accepted",
+      "title": "Information and fitness in two-state systems: Self-replicating individuals in a fluctuating environment",
+      "authors": [
+        "César Nieto",
+        "Poulami Chatterjee",
+        "Juan Manuel Pedraza",
+        "Abhyudai Singh"
+      ],
+      "date": "2026-12-17T10:00:00+00:00",
+      "link": "https://journals.aps.org/pre/accepted/0d075R90Uf415227b54028653bfb75530f3640709",
+      "doi": "10.1103/q1cf-wskr",
+      "summary": "Genetically identical populations often exhibit heterogeneous phenotypes, a phenomenon frequently explained as a bet-hedging strategy to improve population fitness in fluctuating environments. This phenotypic distribution is shaped by different factors across two scales. At the individual level, the…",
+      "citation": "Phys. Rev. E",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2508.00150v1"
+    },
+    {
+      "journalKey": "PRE",
+      "journal": "Phys. Rev. E",
+      "journalShort": "PRE",
+      "type": "accepted",
+      "title": "Stochastic thermodynamics of associative memory",
+      "authors": [
+        "Spencer Rooke",
+        "Dmitry Krotov",
+        "Vijay Balasubramanian",
+        "David Wolpert"
+      ],
+      "date": "2026-12-17T10:00:00+00:00",
+      "link": "https://journals.aps.org/pre/accepted/ef072K85E1f1a203395b5dd242ddb4ef519fd816e",
+      "doi": "10.1103/46rq-xx3b",
+      "summary": "Dense Associative Memory networks (DenseAMs) unify several popular paradigms in Artificial Intelligence (AI), such as Hopfield Networks, transformers, and diffusion models, while casting their computational properties into the language of dynamical systems and energy landscapes. This formulation pro…",
+      "citation": "Phys. Rev. E",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2601.01253v3"
     },
     {
       "journalKey": "PRE",
@@ -9849,24 +9853,6 @@
       "journal": "Phys. Rev. Research",
       "journalShort": "PRResearch",
       "type": "accepted",
-      "title": "Finite-response complementarity in fluctuation constraints on climate sensitivity",
-      "authors": [
-        "Zaibo Zhao",
-        "Yongwen Zhang"
-      ],
-      "date": "2026-12-17T10:00:00+00:00",
-      "link": "https://journals.aps.org/prresearch/accepted/6d07eYc5G9627506074d06f3ef9adf1ca62a90c13",
-      "doi": "10.1103/nz6w-ysd5",
-      "summary": "Equilibrium climate sensitivity (ECS) is proportional to a zero-frequency temperature susceptibility, whereas historical temperature variability is measured over a finite, externally forced record. We test whether an estimated finite CO${}_{2}$ response contains ECS information beyond the variabilit…",
-      "citation": "Phys. Rev. Research",
-      "publisher": "American Physical Society",
-      "arxiv": "https://arxiv.org/abs/2608.07356v2"
-    },
-    {
-      "journalKey": "PRResearch",
-      "journal": "Phys. Rev. Research",
-      "journalShort": "PRResearch",
-      "type": "accepted",
       "title": "Complex network analysis of magnetic fluctuations in amorphous Fe-Ge",
       "authors": [
         "Ahmad Us Saleheen",
@@ -9888,6 +9874,24 @@
       "summary": "Complex network analysis of time series deciphers the underlying dynamics of multi-scale physical systems. However, mapping the localized, intermittent thermal fluctuations that govern phase transitions in disordered magnetic materials remains challenging. Here, we employ a time-domain network appro…",
       "citation": "Phys. Rev. Research",
       "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRResearch",
+      "journal": "Phys. Rev. Research",
+      "journalShort": "PRResearch",
+      "type": "accepted",
+      "title": "Finite-response complementarity in fluctuation constraints on climate sensitivity",
+      "authors": [
+        "Zaibo Zhao",
+        "Yongwen Zhang"
+      ],
+      "date": "2026-12-17T10:00:00+00:00",
+      "link": "https://journals.aps.org/prresearch/accepted/6d07eYc5G9627506074d06f3ef9adf1ca62a90c13",
+      "doi": "10.1103/nz6w-ysd5",
+      "summary": "Equilibrium climate sensitivity (ECS) is proportional to a zero-frequency temperature susceptibility, whereas historical temperature variability is measured over a finite, externally forced record. We test whether an estimated finite CO${}_{2}$ response contains ECS information beyond the variabilit…",
+      "citation": "Phys. Rev. Research",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2608.07356v2"
     },
     {
       "journalKey": "PRResearch",
@@ -17487,6 +17491,30 @@
       "journal": "Phys. Rev. Research",
       "journalShort": "PRResearch",
       "type": "accepted",
+      "title": "Non-Littrow-induced distortion of optical vortices from fork gratings in pulse compression",
+      "authors": [
+        "Yubo Wu",
+        "Yuxing Han",
+        "Hongchao Cao",
+        "Fanyu Kong",
+        "Yibin Zhang",
+        "Xinliang Wang",
+        "Yunxia Jin",
+        "Yuxin Leng",
+        "Jianda Shao"
+      ],
+      "date": "2026-12-15T10:00:00+00:00",
+      "link": "https://journals.aps.org/prresearch/accepted/5e071JcfHef1380a51e23795f96a163627c99faea",
+      "doi": "10.1103/3tbm-g86k",
+      "summary": "Petawatt ultrafast lasers rely almost universally on Treacy pulse compressors, yet this architecture is not naturally compatible with the generation of diffraction-limited optical vortices. When the final grating of a Treacy compressor is replaced by a fork grating, the beam acquires orbital angular…",
+      "citation": "Phys. Rev. Research",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRResearch",
+      "journal": "Phys. Rev. Research",
+      "journalShort": "PRResearch",
+      "type": "accepted",
       "title": "Time-varying dark energy impacts the local determination of ${H}_{0}$",
       "authors": [
         "Michael S. Turner",
@@ -17543,26 +17571,6 @@
       "journal": "Phys. Rev. Research",
       "journalShort": "PRResearch",
       "type": "accepted",
-      "title": "Minimal model for long runout landslides",
-      "authors": [
-        "Ludovic Brivady",
-        "Rory T. Cerbus",
-        "Thierry Faug",
-        "Pierre-Yves Lagrée",
-        "Hamid Kellay"
-      ],
-      "date": "2026-12-15T10:00:00+00:00",
-      "link": "https://journals.aps.org/prresearch/accepted/dd072Y15Fb22ab0e263e1b805ebc6da78d67c2f0d",
-      "doi": "10.1103/rpkq-g3pq",
-      "summary": "Predicting the distance traveled by landslides, avalanches or debris flows is of primary interest for risk management and for limiting the devastation of these natural hazards. The increase of the run-out with the volume of the landslide is a crucial feature that has been documented for geophysical …",
-      "citation": "Phys. Rev. Research",
-      "publisher": "American Physical Society"
-    },
-    {
-      "journalKey": "PRResearch",
-      "journal": "Phys. Rev. Research",
-      "journalShort": "PRResearch",
-      "type": "accepted",
       "title": "Multifractal magnons around localized defects",
       "authors": [
         "Adarsh Hullahalli",
@@ -17601,22 +17609,18 @@
       "journal": "Phys. Rev. Research",
       "journalShort": "PRResearch",
       "type": "accepted",
-      "title": "Non-Littrow-induced distortion of optical vortices from fork gratings in pulse compression",
+      "title": "Minimal model for long runout landslides",
       "authors": [
-        "Yubo Wu",
-        "Yuxing Han",
-        "Hongchao Cao",
-        "Fanyu Kong",
-        "Yibin Zhang",
-        "Xinliang Wang",
-        "Yunxia Jin",
-        "Yuxin Leng",
-        "Jianda Shao"
+        "Ludovic Brivady",
+        "Rory T. Cerbus",
+        "Thierry Faug",
+        "Pierre-Yves Lagrée",
+        "Hamid Kellay"
       ],
       "date": "2026-12-15T10:00:00+00:00",
-      "link": "https://journals.aps.org/prresearch/accepted/5e071JcfHef1380a51e23795f96a163627c99faea",
-      "doi": "10.1103/3tbm-g86k",
-      "summary": "Petawatt ultrafast lasers rely almost universally on Treacy pulse compressors, yet this architecture is not naturally compatible with the generation of diffraction-limited optical vortices. When the final grating of a Treacy compressor is replaced by a fork grating, the beam acquires orbital angular…",
+      "link": "https://journals.aps.org/prresearch/accepted/dd072Y15Fb22ab0e263e1b805ebc6da78d67c2f0d",
+      "doi": "10.1103/rpkq-g3pq",
+      "summary": "Predicting the distance traveled by landslides, avalanches or debris flows is of primary interest for risk management and for limiting the devastation of these natural hazards. The increase of the run-out with the volume of the landslide is a crucial feature that has been documented for geophysical …",
       "citation": "Phys. Rev. Research",
       "publisher": "American Physical Society"
     },
@@ -17671,24 +17675,6 @@
       "journal": "Phys. Rev. X",
       "journalShort": "PRX",
       "type": "accepted",
-      "title": "Simultaneous inference of network structure and dynamics: How much data is needed?",
-      "authors": [
-        "Yi-Ting Sun",
-        "Ting-Ting Gao",
-        "Gang Yan"
-      ],
-      "date": "2026-12-15T10:00:00+00:00",
-      "link": "https://journals.aps.org/prx/accepted/38078K8dG9f1b51311cb593537424f3948b869c6b",
-      "doi": "10.1103/lx3y-38hg",
-      "summary": "Understanding complex systems requires knowledge of both their network structure, which captures the interactions among components, and their dynamical mechanisms, which govern system evolution. While recent advances have enabled data-driven inference of either network topology or governing equation…",
-      "citation": "Phys. Rev. X",
-      "publisher": "American Physical Society"
-    },
-    {
-      "journalKey": "PRX",
-      "journal": "Phys. Rev. X",
-      "journalShort": "PRX",
-      "type": "accepted",
       "title": "Carrier duality from the convergence of Dirac and high-order van Hove fermions",
       "authors": [
         "Meng Lyu",
@@ -17714,6 +17700,24 @@
       "link": "https://journals.aps.org/prx/accepted/8e070K7dFe610310d03f9760e3dccc2302776b77c",
       "doi": "10.1103/bxkp-chdw",
       "summary": "The convergence of highly mobile Dirac fermions and flat-band heavy electrons offers a paradigm for emergent quantum phenomena. However, experimental realization of such intriguing state remains elusive. In this study, we report a dual carrier regime in the kagome metal Co3In2S2, wherein the charge …",
+      "citation": "Phys. Rev. X",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRX",
+      "journal": "Phys. Rev. X",
+      "journalShort": "PRX",
+      "type": "accepted",
+      "title": "Simultaneous inference of network structure and dynamics: How much data is needed?",
+      "authors": [
+        "Yi-Ting Sun",
+        "Ting-Ting Gao",
+        "Gang Yan"
+      ],
+      "date": "2026-12-15T10:00:00+00:00",
+      "link": "https://journals.aps.org/prx/accepted/38078K8dG9f1b51311cb593537424f3948b869c6b",
+      "doi": "10.1103/lx3y-38hg",
+      "summary": "Understanding complex systems requires knowledge of both their network structure, which captures the interactions among components, and their dynamical mechanisms, which govern system evolution. While recent advances have enabled data-driven inference of either network topology or governing equation…",
       "citation": "Phys. Rev. X",
       "publisher": "American Physical Society"
     },
@@ -18346,82 +18350,6 @@
       "journal": "Phys. Rev. Lett.",
       "journalShort": "PRL",
       "type": "accepted",
-      "title": "Erratum: Transport and temperature: Exact spectrum and Drude weight for the one-dimensional infinite-$U$ Hubbard model [Phys. Rev. Lett. 137 , 166501 (2026)]",
-      "authors": [
-        "Shuo Liu",
-        "Yuhao Ma",
-        "Hitesh J. Changlani",
-        "Philip W. Phillips",
-        "B. Andrei Bernevig"
-      ],
-      "date": "2026-12-14T10:00:00+00:00",
-      "link": "https://journals.aps.org/prl/accepted/d3075Y66L6fRee15f0646569f6369a915dcf829d4",
-      "doi": "10.1103/57fp-dg3l",
-      "summary": "",
-      "citation": "Phys. Rev. Lett.",
-      "publisher": "American Physical Society"
-    },
-    {
-      "journalKey": "PRL",
-      "journal": "Phys. Rev. Lett.",
-      "journalShort": "PRL",
-      "type": "accepted",
-      "title": "Entanglement in multiple degrees of freedom on a single metasurface",
-      "authors": [
-        "Rui Zhong",
-        "Yifei Liu",
-        "Yue Jiang",
-        "Yutong Xiao",
-        "Xingyuan Huo",
-        "Yiyang Zhang",
-        "Ruwen Peng",
-        "Mu Wang"
-      ],
-      "date": "2026-12-14T10:00:00+00:00",
-      "link": "https://journals.aps.org/prl/accepted/6e07fY9fJ1b17f90b29812390c0736acf9eaed2e3",
-      "doi": "10.1103/mzq5-mryh",
-      "summary": "Generating and distributing entanglement across multiple quantum degrees of freedom (DOFs) is essential for scalable quantum communication, yet integrating diverse entangled states within a single compact platform remains challenging. Here we demonstrate a universal quantum metasurface that generate…",
-      "citation": "Phys. Rev. Lett.",
-      "publisher": "American Physical Society"
-    },
-    {
-      "journalKey": "PRL",
-      "journal": "Phys. Rev. Lett.",
-      "journalShort": "PRL",
-      "type": "accepted",
-      "title": "Measurement of branching fraction and transition magnetic moment of the hyperon Dalitz decay ${Σ}^{0}→Λ{e}^{+}{e}^{−}$",
-      "authors": [
-        "M. Ablikim et al."
-      ],
-      "date": "2026-12-14T10:00:00+00:00",
-      "link": "https://journals.aps.org/prl/accepted/df07cY17Id117393c6ab7675524e4c45e6279456b",
-      "doi": "10.1103/zrzw-tsh6",
-      "summary": "Based on a data sample of 10 billion $J/ψ$ events collected with the BESIII detector operating at the BEPCII collider, we report the first measurement of the absolute branching fraction of the Dalitz decay ${Σ}^{0}→Λ{e}^{+}{e}^{−}$. The ${Σ}^{0}$ hyperons are produced through the process $\\Jpsisigsi…",
-      "citation": "Phys. Rev. Lett.",
-      "publisher": "American Physical Society"
-    },
-    {
-      "journalKey": "PRL",
-      "journal": "Phys. Rev. Lett.",
-      "journalShort": "PRL",
-      "type": "accepted",
-      "title": "Waveguide-mediated enhancement of free-electron coupling to nanoscale absorbers",
-      "authors": [
-        "Leila Prelat",
-        "F. Javier García de Abajo"
-      ],
-      "date": "2026-12-14T10:00:00+00:00",
-      "link": "https://journals.aps.org/prl/accepted/7f070Y5aFde2ab0629167f76d426f444d4397ce82",
-      "doi": "10.1103/33xl-th1z",
-      "summary": "Free electrons generate highly localized optical near fields, but their direct coupling to narrow resonances in nanoscale absorbers is inefficient because the interaction is short-range and broadband. We theoretically show that a dielectric waveguide can overcome this limitation by converting the el…",
-      "citation": "Phys. Rev. Lett.",
-      "publisher": "American Physical Society"
-    },
-    {
-      "journalKey": "PRL",
-      "journal": "Phys. Rev. Lett.",
-      "journalShort": "PRL",
-      "type": "accepted",
       "title": "Softening of a Fractional Quantum Hall Graviton by Tilted Magnetic Fields in Wide Quantum Wells",
       "authors": [
         "Yifan Wang",
@@ -18527,6 +18455,82 @@
       "link": "https://journals.aps.org/prl/accepted/65071Y4dZe518b99d351901587e5f38405530fee7",
       "doi": "10.1103/fzc8-86yq",
       "summary": "Quantum advantage has been explored extensively in gate-model settings. Here, building on Instantaneous Quantum Polynomial-time (IQP) sampling, we show that a hybrid digital-analog-digital quantum computing (DADQC) model admits a hardware-native realization of IQP-type sampling. We consider a device…",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
+      "title": "Erratum: Transport and temperature: Exact spectrum and Drude weight for the one-dimensional infinite-$U$ Hubbard model [Phys. Rev. Lett. 137 , 166501 (2026)]",
+      "authors": [
+        "Shuo Liu",
+        "Yuhao Ma",
+        "Hitesh J. Changlani",
+        "Philip W. Phillips",
+        "B. Andrei Bernevig"
+      ],
+      "date": "2026-12-14T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/d3075Y66L6fRee15f0646569f6369a915dcf829d4",
+      "doi": "10.1103/57fp-dg3l",
+      "summary": "",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
+      "title": "Entanglement in multiple degrees of freedom on a single metasurface",
+      "authors": [
+        "Rui Zhong",
+        "Yifei Liu",
+        "Yue Jiang",
+        "Yutong Xiao",
+        "Xingyuan Huo",
+        "Yiyang Zhang",
+        "Ruwen Peng",
+        "Mu Wang"
+      ],
+      "date": "2026-12-14T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/6e07fY9fJ1b17f90b29812390c0736acf9eaed2e3",
+      "doi": "10.1103/mzq5-mryh",
+      "summary": "Generating and distributing entanglement across multiple quantum degrees of freedom (DOFs) is essential for scalable quantum communication, yet integrating diverse entangled states within a single compact platform remains challenging. Here we demonstrate a universal quantum metasurface that generate…",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
+      "title": "Measurement of branching fraction and transition magnetic moment of the hyperon Dalitz decay ${Σ}^{0}→Λ{e}^{+}{e}^{−}$",
+      "authors": [
+        "M. Ablikim et al."
+      ],
+      "date": "2026-12-14T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/df07cY17Id117393c6ab7675524e4c45e6279456b",
+      "doi": "10.1103/zrzw-tsh6",
+      "summary": "Based on a data sample of 10 billion $J/ψ$ events collected with the BESIII detector operating at the BEPCII collider, we report the first measurement of the absolute branching fraction of the Dalitz decay ${Σ}^{0}→Λ{e}^{+}{e}^{−}$. The ${Σ}^{0}$ hyperons are produced through the process $\\Jpsisigsi…",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
+      "title": "Waveguide-mediated enhancement of free-electron coupling to nanoscale absorbers",
+      "authors": [
+        "Leila Prelat",
+        "F. Javier García de Abajo"
+      ],
+      "date": "2026-12-14T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/7f070Y5aFde2ab0629167f76d426f444d4397ce82",
+      "doi": "10.1103/33xl-th1z",
+      "summary": "Free electrons generate highly localized optical near fields, but their direct coupling to narrow resonances in nanoscale absorbers is inefficient because the interaction is short-range and broadband. We theoretically show that a dielectric waveguide can overcome this limitation by converting the el…",
       "citation": "Phys. Rev. Lett.",
       "publisher": "American Physical Society"
     },
@@ -19607,6 +19611,23 @@
       "journal": "Phys. Rev. Research",
       "journalShort": "PRResearch",
       "type": "accepted",
+      "title": "Quadratic power enhancement via induced spin correlations in an extended Dicke quantum battery",
+      "authors": [
+        "Harsh Sharma",
+        "Himadri Shekhar Dhar"
+      ],
+      "date": "2026-12-13T10:00:00+00:00",
+      "link": "https://journals.aps.org/prresearch/accepted/7c07fYf1A3a1f88385a05714088239cd32d116749",
+      "doi": "10.1103/ddvv-stsd",
+      "summary": "We demonstrate a quadratic enhancement of power in a battery consisting of $N$ two-level systems or spins interacting with two photonic cavity modes, where one of the modes is in the dispersive regime. In contrast to Dicke batteries, the power enhancement arises from a ${N}^{2}$ scaling of both spin…",
+      "citation": "Phys. Rev. Research",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRResearch",
+      "journal": "Phys. Rev. Research",
+      "journalShort": "PRResearch",
+      "type": "accepted",
       "title": "Classification of vortices in microcavity exciton-polaritons via machine learning",
       "authors": [
         "Tobias Schneider",
@@ -19626,15 +19647,36 @@
       "journal": "Phys. Rev. Research",
       "journalShort": "PRResearch",
       "type": "accepted",
-      "title": "Quadratic power enhancement via induced spin correlations in an extended Dicke quantum battery",
+      "title": "Multipartite device-independent quantum key distribution using W states",
       "authors": [
-        "Harsh Sharma",
-        "Himadri Shekhar Dhar"
+        "Makoto Ishihara",
+        "Wojciech Roga",
+        "Masahiro Takeoka"
       ],
       "date": "2026-12-13T10:00:00+00:00",
-      "link": "https://journals.aps.org/prresearch/accepted/7c07fYf1A3a1f88385a05714088239cd32d116749",
-      "doi": "10.1103/ddvv-stsd",
-      "summary": "We demonstrate a quadratic enhancement of power in a battery consisting of $N$ two-level systems or spins interacting with two photonic cavity modes, where one of the modes is in the dispersive regime. In contrast to Dicke batteries, the power enhancement arises from a ${N}^{2}$ scaling of both spin…",
+      "link": "https://journals.aps.org/prresearch/accepted/ca075De7Dab19702e1ce2e899b8e582f66f0c59ba",
+      "doi": "10.1103/g1f1-8hhj",
+      "summary": "Multipartite device-independent quantum key distribution (DI-QKD), also known as device-independent conference key agreement, enables more than two remote parties to share a common key with information-theoretic security even without trusting the devices. So far, several multipartite DI-QKD protocol…",
+      "citation": "Phys. Rev. Research",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2603.00937v1"
+    },
+    {
+      "journalKey": "PRResearch",
+      "journal": "Phys. Rev. Research",
+      "journalShort": "PRResearch",
+      "type": "accepted",
+      "title": "Maximal information transmission in a sequential model for cell division",
+      "authors": [
+        "Krishna P. Ramachandran",
+        "Motasem ElGamel",
+        "Farshid Jafarpour",
+        "Andrew Mugler"
+      ],
+      "date": "2026-12-13T10:00:00+00:00",
+      "link": "https://journals.aps.org/prresearch/accepted/5707fJ5fF4a1e00de26d0637012b995aa05e1fc49",
+      "doi": "10.1103/l1nv-nds5",
+      "summary": "In proliferating cell populations, adaptive changes to biochemical reactions can change a cell’s division time, which in turn can change the population size. However, biochemical reactions are subject to noise, and therefore the conditions for optimal information transmission from the molecular to t…",
       "citation": "Phys. Rev. Research",
       "publisher": "American Physical Society"
     },
@@ -19749,44 +19791,6 @@
       "journal": "Phys. Rev. Research",
       "journalShort": "PRResearch",
       "type": "accepted",
-      "title": "Multipartite device-independent quantum key distribution using W states",
-      "authors": [
-        "Makoto Ishihara",
-        "Wojciech Roga",
-        "Masahiro Takeoka"
-      ],
-      "date": "2026-12-13T10:00:00+00:00",
-      "link": "https://journals.aps.org/prresearch/accepted/ca075De7Dab19702e1ce2e899b8e582f66f0c59ba",
-      "doi": "10.1103/g1f1-8hhj",
-      "summary": "Multipartite device-independent quantum key distribution (DI-QKD), also known as device-independent conference key agreement, enables more than two remote parties to share a common key with information-theoretic security even without trusting the devices. So far, several multipartite DI-QKD protocol…",
-      "citation": "Phys. Rev. Research",
-      "publisher": "American Physical Society",
-      "arxiv": "https://arxiv.org/abs/2603.00937v1"
-    },
-    {
-      "journalKey": "PRResearch",
-      "journal": "Phys. Rev. Research",
-      "journalShort": "PRResearch",
-      "type": "accepted",
-      "title": "Maximal information transmission in a sequential model for cell division",
-      "authors": [
-        "Krishna P. Ramachandran",
-        "Motasem ElGamel",
-        "Farshid Jafarpour",
-        "Andrew Mugler"
-      ],
-      "date": "2026-12-13T10:00:00+00:00",
-      "link": "https://journals.aps.org/prresearch/accepted/5707fJ5fF4a1e00de26d0637012b995aa05e1fc49",
-      "doi": "10.1103/l1nv-nds5",
-      "summary": "In proliferating cell populations, adaptive changes to biochemical reactions can change a cell’s division time, which in turn can change the population size. However, biochemical reactions are subject to noise, and therefore the conditions for optimal information transmission from the molecular to t…",
-      "citation": "Phys. Rev. Research",
-      "publisher": "American Physical Society"
-    },
-    {
-      "journalKey": "PRResearch",
-      "journal": "Phys. Rev. Research",
-      "journalShort": "PRResearch",
-      "type": "accepted",
       "title": "Constant-depth quantum imaginary time evolution ansatz using dynamic fan-out circuits",
       "authors": [
         "Albert Lund",
@@ -19800,30 +19804,6 @@
       "summary": "Dynamic quantum circuits combine mid-circuit measurement with classical feed-forward, enabling circuit constructions with reduced entangling-gate depth. Here, we investigate their use in Quantum Imaginary Time Evolution (QITE), where circuit depth and parameter growth limit practical implementations…",
       "citation": "Phys. Rev. Research",
       "publisher": "American Physical Society"
-    },
-    {
-      "journalKey": "PRResearch",
-      "journal": "Phys. Rev. Research",
-      "journalShort": "PRResearch",
-      "type": "accepted",
-      "title": "Photon correlation spectroscopy as a probe of critical fluctuations in correlated electron systems",
-      "authors": [
-        "Natasha Kiper",
-        "Bertrand Evrard",
-        "Yuya Shimazaki",
-        "Ido Schwartz",
-        "Martin Kroner",
-        "Kenji Watanabe",
-        "Takashi Taniguchi",
-        "Atac İmamoğlu"
-      ],
-      "date": "2026-12-12T10:00:00+00:00",
-      "link": "https://journals.aps.org/prresearch/accepted/d107eK2dH6513013a27f4666ee200d42d3621ac56",
-      "doi": "10.1103/6zd1-4f7h",
-      "summary": "We demonstrate photon correlation spectroscopy as a tool to measure electronic fluctuations in van der Waals heterostructures. The system we study consists of two MoSe2 monolayers separated by a monolayer hBN spacer, exhibiting a weak moiré potential and correlated Mott states at integer filling of …",
-      "citation": "Phys. Rev. Research",
-      "publisher": "American Physical Society",
-      "arxiv": "https://arxiv.org/abs/2607.19295v1"
     },
     {
       "journalKey": "PRResearch",
@@ -19860,6 +19840,30 @@
       "citation": "Phys. Rev. Research",
       "publisher": "American Physical Society",
       "arxiv": "https://arxiv.org/abs/2607.25265v1"
+    },
+    {
+      "journalKey": "PRResearch",
+      "journal": "Phys. Rev. Research",
+      "journalShort": "PRResearch",
+      "type": "accepted",
+      "title": "Photon correlation spectroscopy as a probe of critical fluctuations in correlated electron systems",
+      "authors": [
+        "Natasha Kiper",
+        "Bertrand Evrard",
+        "Yuya Shimazaki",
+        "Ido Schwartz",
+        "Martin Kroner",
+        "Kenji Watanabe",
+        "Takashi Taniguchi",
+        "Atac İmamoğlu"
+      ],
+      "date": "2026-12-12T10:00:00+00:00",
+      "link": "https://journals.aps.org/prresearch/accepted/d107eK2dH6513013a27f4666ee200d42d3621ac56",
+      "doi": "10.1103/6zd1-4f7h",
+      "summary": "We demonstrate photon correlation spectroscopy as a tool to measure electronic fluctuations in van der Waals heterostructures. The system we study consists of two MoSe2 monolayers separated by a monolayer hBN spacer, exhibiting a weak moiré potential and correlated Mott states at integer filling of …",
+      "citation": "Phys. Rev. Research",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2607.19295v1"
     },
     {
       "journalKey": "PRResearch",
@@ -20085,33 +20089,6 @@
       "journal": "Phys. Rev. Lett.",
       "journalShort": "PRL",
       "type": "accepted",
-      "title": "Experimental realization of all-optical terahertz attoclock",
-      "authors": [
-        "Yanjun Gao",
-        "Yizhu Zhang",
-        "Yulin Chen",
-        "Jingjing Zhao",
-        "Meng Li",
-        "Xiaokun Liu",
-        "Yange Chen",
-        "Jiahui Guo",
-        "Kiyoshi Ueda",
-        "Ahai Chen",
-        "Yuhai Jiang"
-      ],
-      "date": "2026-12-11T10:00:00+00:00",
-      "link": "https://journals.aps.org/prl/accepted/4c07dY43A181889920495949d61141ec868b06f44",
-      "doi": "10.1103/gfhj-fxnb",
-      "summary": "The attoclock is a powerful tool for probing ultrafast electron dynamics with attosecond precision. Here, we demonstrate an all-optical terahertz (THz) attoclock that reconstructs photoionization dynamics by detecting the THz radiation emitted from Ar atoms ionized by two-color (800 nm/400 nm) laser…",
-      "citation": "Phys. Rev. Lett.",
-      "publisher": "American Physical Society",
-      "arxiv": "https://arxiv.org/abs/2511.16477v2"
-    },
-    {
-      "journalKey": "PRL",
-      "journal": "Phys. Rev. Lett.",
-      "journalShort": "PRL",
-      "type": "accepted",
       "title": "Doping-controlled topological phase transition in superconducting Sn/Si(111)",
       "authors": [
         "Matthew Bunney",
@@ -20162,6 +20139,33 @@
       "citation": "Phys. Rev. Lett.",
       "publisher": "American Physical Society",
       "arxiv": "https://arxiv.org/abs/2605.16494v1"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
+      "title": "Experimental realization of all-optical terahertz attoclock",
+      "authors": [
+        "Yanjun Gao",
+        "Yizhu Zhang",
+        "Yulin Chen",
+        "Jingjing Zhao",
+        "Meng Li",
+        "Xiaokun Liu",
+        "Yange Chen",
+        "Jiahui Guo",
+        "Kiyoshi Ueda",
+        "Ahai Chen",
+        "Yuhai Jiang"
+      ],
+      "date": "2026-12-11T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/4c07dY43A181889920495949d61141ec868b06f44",
+      "doi": "10.1103/gfhj-fxnb",
+      "summary": "The attoclock is a powerful tool for probing ultrafast electron dynamics with attosecond precision. Here, we demonstrate an all-optical terahertz (THz) attoclock that reconstructs photoionization dynamics by detecting the THz radiation emitted from Ar atoms ionized by two-color (800 nm/400 nm) laser…",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2511.16477v2"
     },
     {
       "journalKey": "PRL",
@@ -20744,24 +20748,6 @@
       "journal": "Phys. Rev. Research",
       "journalShort": "PRResearch",
       "type": "accepted",
-      "title": "Non-reciprocally interacting Ornstein-Uhlenbeck processes: Exceptional points, anomalous relaxation, pseudo-equilibrium and boundary refrigeration",
-      "authors": [
-        "Soumya Kanti Pal",
-        "Shamik Gupta"
-      ],
-      "date": "2026-12-11T10:00:00+00:00",
-      "link": "https://journals.aps.org/prresearch/accepted/d3077JabJ111e309217990a9aea2161c9335f33aa",
-      "doi": "10.1103/wgxm-nz8t",
-      "summary": "Non-reciprocal interactions are ubiquitous in active, biological, and disordered systems, generically driving them out of equilibrium. Here, we introduce a hierarchy of non-reciprocally interacting Ornstein-Uhlenbeck (NROU) models governed by a tunable non-reciprocity parameter g. At a special point…",
-      "citation": "Phys. Rev. Research",
-      "publisher": "American Physical Society",
-      "arxiv": "https://arxiv.org/abs/2609.05391v1"
-    },
-    {
-      "journalKey": "PRResearch",
-      "journal": "Phys. Rev. Research",
-      "journalShort": "PRResearch",
-      "type": "accepted",
       "title": "Magneto-optical trapping of zinc",
       "authors": [
         "Lukas Möller",
@@ -20810,6 +20796,24 @@
       "summary": "While quantum networks have been extensively studied as a natural extension of the standard Bell scenario with a richer correlation structure, general constructions of nonlinear Bell inequalities with self-testing properties are still largely lacking. In this work, we present a general method for co…",
       "citation": "Phys. Rev. Research",
       "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRResearch",
+      "journal": "Phys. Rev. Research",
+      "journalShort": "PRResearch",
+      "type": "accepted",
+      "title": "Non-reciprocally interacting Ornstein-Uhlenbeck processes: Exceptional points, anomalous relaxation, pseudo-equilibrium and boundary refrigeration",
+      "authors": [
+        "Soumya Kanti Pal",
+        "Shamik Gupta"
+      ],
+      "date": "2026-12-11T10:00:00+00:00",
+      "link": "https://journals.aps.org/prresearch/accepted/d3077JabJ111e309217990a9aea2161c9335f33aa",
+      "doi": "10.1103/wgxm-nz8t",
+      "summary": "Non-reciprocal interactions are ubiquitous in active, biological, and disordered systems, generically driving them out of equilibrium. Here, we introduce a hierarchy of non-reciprocally interacting Ornstein-Uhlenbeck (NROU) models governed by a tunable non-reciprocity parameter g. At a special point…",
+      "citation": "Phys. Rev. Research",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2609.05391v1"
     },
     {
       "journalKey": "PRResearch",
@@ -21150,43 +21154,6 @@
       "journal": "Phys. Rev. Lett.",
       "journalShort": "PRL",
       "type": "accepted",
-      "title": "Tomonaga-Luttinger liquid and charge-density wave in a quasi-one-dimensional material",
-      "authors": [
-        "Jing Li",
-        "Guo-Wei Yang",
-        "Bai-Zhuo Li",
-        "Yi Liu",
-        "Si-Qi Wu",
-        "Ji-Yong Liu",
-        "Jin-Ke Bao",
-        "Xiaoxian Yan",
-        "Hua-Xun Li",
-        "Jia-Xin Li",
-        "Jia-Lu Wang",
-        "Yun-Lei Sun",
-        "Yi-Ming Lu",
-        "Jia-Yi Lu",
-        "Yi-Qiang Lin",
-        "Hui Xing",
-        "Chao Cao",
-        "Hao Jiang",
-        "Yang Liu",
-        "Guang-Han Cao",
-        "Hai-Qing Lin"
-      ],
-      "date": "2026-12-10T10:00:00+00:00",
-      "link": "https://journals.aps.org/prl/accepted/5807eYeaDd025b0338cd0d047bb83406408c0dfa3",
-      "doi": "10.1103/1kk9-b9m2",
-      "summary": "In one-dimensional (1D) electron systems, the Fermi liquid state breaks down due either to electron interactions, which results in a Tomonaga-Luttinger liquid (TLL) state, or to Peierls instability, which leads to an insulating charge-density-wave (CDW) phase. In general, these two phenomena are mut…",
-      "citation": "Phys. Rev. Lett.",
-      "publisher": "American Physical Society",
-      "arxiv": "https://arxiv.org/abs/2603.28186v1"
-    },
-    {
-      "journalKey": "PRL",
-      "journal": "Phys. Rev. Lett.",
-      "journalShort": "PRL",
-      "type": "accepted",
       "title": "Spontaneously formed excitonic density wave with vortex-antivortex lattice in twisted semiconductor bilayers",
       "authors": [
         "Deguang Wu",
@@ -21230,6 +21197,43 @@
       "summary": "We investigate terahertz (THz) harmonic generation in a high mobility InSb film on a CdTe buffer layer, demonstrating, for the first time, efficient in-plane magnetic field-induced second-harmonic generation (SHG). We also achieve significant third-harmonic generation (THG), rivalling Dirac material…",
       "citation": "Phys. Rev. Lett.",
       "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
+      "title": "Tomonaga-Luttinger liquid and charge-density wave in a quasi-one-dimensional material",
+      "authors": [
+        "Jing Li",
+        "Guo-Wei Yang",
+        "Bai-Zhuo Li",
+        "Yi Liu",
+        "Si-Qi Wu",
+        "Ji-Yong Liu",
+        "Jin-Ke Bao",
+        "Xiaoxian Yan",
+        "Hua-Xun Li",
+        "Jia-Xin Li",
+        "Jia-Lu Wang",
+        "Yun-Lei Sun",
+        "Yi-Ming Lu",
+        "Jia-Yi Lu",
+        "Yi-Qiang Lin",
+        "Hui Xing",
+        "Chao Cao",
+        "Hao Jiang",
+        "Yang Liu",
+        "Guang-Han Cao",
+        "Hai-Qing Lin"
+      ],
+      "date": "2026-12-10T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/5807eYeaDd025b0338cd0d047bb83406408c0dfa3",
+      "doi": "10.1103/1kk9-b9m2",
+      "summary": "In one-dimensional (1D) electron systems, the Fermi liquid state breaks down due either to electron interactions, which results in a Tomonaga-Luttinger liquid (TLL) state, or to Peierls instability, which leads to an insulating charge-density-wave (CDW) phase. In general, these two phenomena are mut…",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2603.28186v1"
     },
     {
       "journalKey": "PRL",
@@ -21419,6 +21423,42 @@
       "journal": "Phys. Rev. E",
       "journalShort": "PRE",
       "type": "accepted",
+      "title": "Cascade of Volterra-operator Baik–Ben Arous–Péché transitions in a correlated Wigner matrix",
+      "authors": [
+        "Masato Hisakado"
+      ],
+      "date": "2026-12-10T10:00:00+00:00",
+      "link": "https://journals.aps.org/pre/accepted/9a07bR74He61282c388e58947b987d207f3fa60df",
+      "doi": "10.1103/pzh7-pys1",
+      "summary": "We study a Wigner-type random matrix in which the off-diagonal correlation between entries is generated by a random factor shared among entries in a given row and column, with the coupling strength held fixed as the matrix size grows. Although the bulk spectral moments remain those of the pure semic…",
+      "citation": "Phys. Rev. E",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRE",
+      "journal": "Phys. Rev. E",
+      "journalShort": "PRE",
+      "type": "accepted",
+      "title": "Structural balance, directed attitudes, and social fields in systems of two groups",
+      "authors": [
+        "Maciej Wołoszyn",
+        "Malgorzata J. Krawczyk",
+        "Maria Nawojczyk",
+        "Krzysztof Kułakowski"
+      ],
+      "date": "2026-12-10T10:00:00+00:00",
+      "link": "https://journals.aps.org/pre/accepted/03078R34Fd617927e6f004e2c114b534b723539ba",
+      "doi": "10.1103/gt4t-4wmp",
+      "summary": "This work considers a system described by a complete weighted graph, where directed link weights represent social attitudes. The system comprises two groups of sizes ${N}_{1}$ and ${N}_{2}$, with nodes in each group sharing identical link structures. The dynamics is governed by time-evolution equati…",
+      "citation": "Phys. Rev. E",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2612.18732v1"
+    },
+    {
+      "journalKey": "PRE",
+      "journal": "Phys. Rev. E",
+      "journalShort": "PRE",
+      "type": "accepted",
       "title": "Forgetful trustors and mindful trustees: A path to trustworthiness on square lattices",
       "authors": [
         "Haidong Zhang",
@@ -21472,42 +21512,6 @@
       "citation": "Phys. Rev. E",
       "publisher": "American Physical Society",
       "arxiv": "https://arxiv.org/abs/2605.29552v1"
-    },
-    {
-      "journalKey": "PRE",
-      "journal": "Phys. Rev. E",
-      "journalShort": "PRE",
-      "type": "accepted",
-      "title": "Cascade of Volterra-operator Baik–Ben Arous–Péché transitions in a correlated Wigner matrix",
-      "authors": [
-        "Masato Hisakado"
-      ],
-      "date": "2026-12-10T10:00:00+00:00",
-      "link": "https://journals.aps.org/pre/accepted/9a07bR74He61282c388e58947b987d207f3fa60df",
-      "doi": "10.1103/pzh7-pys1",
-      "summary": "We study a Wigner-type random matrix in which the off-diagonal correlation between entries is generated by a random factor shared among entries in a given row and column, with the coupling strength held fixed as the matrix size grows. Although the bulk spectral moments remain those of the pure semic…",
-      "citation": "Phys. Rev. E",
-      "publisher": "American Physical Society"
-    },
-    {
-      "journalKey": "PRE",
-      "journal": "Phys. Rev. E",
-      "journalShort": "PRE",
-      "type": "accepted",
-      "title": "Structural balance, directed attitudes, and social fields in systems of two groups",
-      "authors": [
-        "Maciej Wołoszyn",
-        "Malgorzata J. Krawczyk",
-        "Maria Nawojczyk",
-        "Krzysztof Kułakowski"
-      ],
-      "date": "2026-12-10T10:00:00+00:00",
-      "link": "https://journals.aps.org/pre/accepted/03078R34Fd617927e6f004e2c114b534b723539ba",
-      "doi": "10.1103/gt4t-4wmp",
-      "summary": "This work considers a system described by a complete weighted graph, where directed link weights represent social attitudes. The system comprises two groups of sizes ${N}_{1}$ and ${N}_{2}$, with nodes in each group sharing identical link structures. The dynamics is governed by time-evolution equati…",
-      "citation": "Phys. Rev. E",
-      "publisher": "American Physical Society",
-      "arxiv": "https://arxiv.org/abs/2612.18732v1"
     },
     {
       "journalKey": "PRApplied",
@@ -21810,46 +21814,6 @@
       "journal": "Phys. Rev. Research",
       "journalShort": "PRResearch",
       "type": "accepted",
-      "title": "Precision of Gaussian, Lorentzian, and pseudo-Voigt peak fitting under Gaussian noise",
-      "authors": [
-        "Yuuki Hagiwara",
-        "Tatsu Kuwatani"
-      ],
-      "date": "2026-12-10T10:00:00+00:00",
-      "link": "https://journals.aps.org/prresearch/accepted/7507bJ03J3c1b104228170320b5fd072b8bff1315",
-      "doi": "10.1103/7byj-1sfv",
-      "summary": "Discriminating subtle differences in measured signals is essential to scientific discovery. Understanding how peak shape, noise statistics, and parameter covariance govern the precision of fitted peak parameters is fundamental to measurement design. However, a unified theoretical framework for compa…",
-      "citation": "Phys. Rev. Research",
-      "publisher": "American Physical Society"
-    },
-    {
-      "journalKey": "PRResearch",
-      "journal": "Phys. Rev. Research",
-      "journalShort": "PRResearch",
-      "type": "accepted",
-      "title": "Nullifiers of non-Gaussian cluster states through homodyne measurement",
-      "authors": [
-        "Vojtěch Kala",
-        "Casper A. Breum",
-        "Mikkel V. Larsen",
-        "Ulrik L. Andersen",
-        "Jonas S. Neergaard-Nielsen",
-        "Radim Filip",
-        "Petr Marek"
-      ],
-      "date": "2026-12-10T10:00:00+00:00",
-      "link": "https://journals.aps.org/prresearch/accepted/b807cD57C1718201e2c20928416545509cad51087",
-      "doi": "10.1103/8y3x-wr4t",
-      "summary": "In continuous variable optical platforms, large-scale Gaussian cluster states have already been demonstrated, but non-Gaussian resources are essential to achieve universality and fault tolerance in measurement-based quantum computation. However, characterizing and certifying non-Gaussian cluster sta…",
-      "citation": "Phys. Rev. Research",
-      "publisher": "American Physical Society",
-      "arxiv": "https://arxiv.org/abs/2505.21066v3"
-    },
-    {
-      "journalKey": "PRResearch",
-      "journal": "Phys. Rev. Research",
-      "journalShort": "PRResearch",
-      "type": "accepted",
       "title": "Neuromodulatory control of working memory dynamics in recurrent neural networks",
       "authors": [
         "Jiajing Liu",
@@ -21911,21 +21875,40 @@
       "journal": "Phys. Rev. Research",
       "journalShort": "PRResearch",
       "type": "accepted",
-      "title": "Coherent spectroscopy of collective excitations in superfluid helium far from equilibrium",
+      "title": "Precision of Gaussian, Lorentzian, and pseudo-Voigt peak fitting under Gaussian noise",
       "authors": [
-        "Gabriel Voith",
-        "Alexander A. Milner",
-        "Michael J. Desrochers",
-        "Philip C. E. Stamp",
-        "Valery Milner"
+        "Yuuki Hagiwara",
+        "Tatsu Kuwatani"
       ],
       "date": "2026-12-10T10:00:00+00:00",
-      "link": "https://journals.aps.org/prresearch/accepted/2407eY69Had2f91fb0d762d52d957870b452184c4",
-      "doi": "10.1103/rbz2-4g2d",
-      "summary": "Ultrafast dynamics of collective excitations in superfluids remains largely unexplored beyond the roton region of the Landau excitation spectrum, despite the importance of such dynamics for understanding nonequilibrium processes in these systems. Here, we employ ultrafast coherent control with seque…",
+      "link": "https://journals.aps.org/prresearch/accepted/7507bJ03J3c1b104228170320b5fd072b8bff1315",
+      "doi": "10.1103/7byj-1sfv",
+      "summary": "Discriminating subtle differences in measured signals is essential to scientific discovery. Understanding how peak shape, noise statistics, and parameter covariance govern the precision of fitted peak parameters is fundamental to measurement design. However, a unified theoretical framework for compa…",
+      "citation": "Phys. Rev. Research",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRResearch",
+      "journal": "Phys. Rev. Research",
+      "journalShort": "PRResearch",
+      "type": "accepted",
+      "title": "Nullifiers of non-Gaussian cluster states through homodyne measurement",
+      "authors": [
+        "Vojtěch Kala",
+        "Casper A. Breum",
+        "Mikkel V. Larsen",
+        "Ulrik L. Andersen",
+        "Jonas S. Neergaard-Nielsen",
+        "Radim Filip",
+        "Petr Marek"
+      ],
+      "date": "2026-12-10T10:00:00+00:00",
+      "link": "https://journals.aps.org/prresearch/accepted/b807cD57C1718201e2c20928416545509cad51087",
+      "doi": "10.1103/8y3x-wr4t",
+      "summary": "In continuous variable optical platforms, large-scale Gaussian cluster states have already been demonstrated, but non-Gaussian resources are essential to achieve universality and fault tolerance in measurement-based quantum computation. However, characterizing and certifying non-Gaussian cluster sta…",
       "citation": "Phys. Rev. Research",
       "publisher": "American Physical Society",
-      "arxiv": "https://arxiv.org/abs/2605.17835v4"
+      "arxiv": "https://arxiv.org/abs/2505.21066v3"
     },
     {
       "journalKey": "PRResearch",
@@ -21946,6 +21929,27 @@
       "citation": "Phys. Rev. Research",
       "publisher": "American Physical Society",
       "arxiv": "https://arxiv.org/abs/2606.30075v1"
+    },
+    {
+      "journalKey": "PRResearch",
+      "journal": "Phys. Rev. Research",
+      "journalShort": "PRResearch",
+      "type": "accepted",
+      "title": "Coherent spectroscopy of collective excitations in superfluid helium far from equilibrium",
+      "authors": [
+        "Gabriel Voith",
+        "Alexander A. Milner",
+        "Michael J. Desrochers",
+        "Philip C. E. Stamp",
+        "Valery Milner"
+      ],
+      "date": "2026-12-10T10:00:00+00:00",
+      "link": "https://journals.aps.org/prresearch/accepted/2407eY69Had2f91fb0d762d52d957870b452184c4",
+      "doi": "10.1103/rbz2-4g2d",
+      "summary": "Ultrafast dynamics of collective excitations in superfluids remains largely unexplored beyond the roton region of the Landau excitation spectrum, despite the importance of such dynamics for understanding nonequilibrium processes in these systems. Here, we employ ultrafast coherent control with seque…",
+      "citation": "Phys. Rev. Research",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2605.17835v4"
     },
     {
       "journalKey": "PRResearch",
@@ -22346,69 +22350,6 @@
       "journal": "Phys. Rev. Lett.",
       "journalShort": "PRL",
       "type": "accepted",
-      "title": "Relaxation-Time-Independent Second-Order Geometric Nonlinear Magnetization",
-      "authors": [
-        "Xiao-Bin Qiang",
-        "Zhi-Hao Wei",
-        "Zi-Xuan Gao",
-        "Shangjian Jin",
-        "Fang Qin",
-        "Guoqing Chang",
-        "Hai-Zhou Lu",
-        "X. C. Xie"
-      ],
-      "date": "2026-12-09T10:00:00+00:00",
-      "link": "https://journals.aps.org/prl/accepted/69071Y08E4523e0fd4a11218cbcd0f57c8de6fe01",
-      "doi": "10.1103/xwhk-tfhd",
-      "summary": "Quantum geometry characterizes the geometric structure of quantum states. Recent advances have highlighted its relevance to various aspects of physics. Here, we theoretically reveal a mechanism for nonlinear orbital magnetization that is independent of the relaxation time and entirely determined by …",
-      "citation": "Phys. Rev. Lett.",
-      "publisher": "American Physical Society"
-    },
-    {
-      "journalKey": "PRL",
-      "journal": "Phys. Rev. Lett.",
-      "journalShort": "PRL",
-      "type": "accepted",
-      "title": "Stray-field-free large anomalous Nernst effect through Berry curvature engineering",
-      "authors": [
-        "Zhaowei Zhang",
-        "Yue-Xin Huang",
-        "Lulu Xiong",
-        "Qian Zhang",
-        "Xiufang Lu",
-        "Ning Cao",
-        "Aifeng Wang",
-        "Xiaoyuan Zhou",
-        "Chusheng Zhang",
-        "Hanxiang Zhang",
-        "Feifei Zhou",
-        "Jin Cao",
-        "Bo Liang",
-        "Yu Zhou",
-        "Yaofang Zhang",
-        "Cunquan Li",
-        "Yazhou Deng",
-        "Bo Fu",
-        "Hao Wu",
-        "Kenji Watanabe",
-        "Takashi Taniguchi",
-        "Shengyuan A. Yang",
-        "Cong Xiao",
-        "Naizhou Wang",
-        "Weibo Gao"
-      ],
-      "date": "2026-12-09T10:00:00+00:00",
-      "link": "https://journals.aps.org/prl/accepted/7307eY87Hab2a71835ef7ff009e35741cb1f6c47e",
-      "doi": "10.1103/92bz-71g3",
-      "summary": "Naizhou Wang, and Weibo Gao The anomalous Nernst effect (ANE) offers a promising route toward compact transverse thermoelectric devices. A long-standing challenge is to achieve a large Nernst coefficient in fully compensated antiferromagnets, whose absence of stray magnetic fields makes them especially attractive for magnetica…",
-      "citation": "Phys. Rev. Lett.",
-      "publisher": "American Physical Society"
-    },
-    {
-      "journalKey": "PRL",
-      "journal": "Phys. Rev. Lett.",
-      "journalShort": "PRL",
-      "type": "accepted",
       "title": "Extended single-atom tweezer arrays in high-cooperativity cavity QED",
       "authors": [
         "Thomas Picot",
@@ -22481,6 +22422,24 @@
       "journal": "Phys. Rev. Lett.",
       "journalShort": "PRL",
       "type": "accepted",
+      "title": "Noninvertible symmetries and selection rules for renormalization group flows of coset models",
+      "authors": [
+        "Valentin Benedetti",
+        "Paul Fendley",
+        "Javier M. Magan"
+      ],
+      "date": "2026-12-09T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/ff073Yf6D922ac0cc35a8a89f66dc053016b7db2f",
+      "doi": "10.1103/tpsl-3k9p",
+      "summary": "We analyze superselection sectors, non-invertible symmetries and selection rules for renormalization group flows triggered via perturbations of a two-dimensional conformal field theory (CFT${}_{2}$). To this end we describe a method whose input is the local data, and whose output is the set of submo…",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
       "title": "Excursion-set structure factor of the auroral electric field",
       "authors": [
         "Magnus F Ivarsen",
@@ -22501,16 +22460,61 @@
       "journal": "Phys. Rev. Lett.",
       "journalShort": "PRL",
       "type": "accepted",
-      "title": "Noninvertible symmetries and selection rules for renormalization group flows of coset models",
+      "title": "Relaxation-Time-Independent Second-Order Geometric Nonlinear Magnetization",
       "authors": [
-        "Valentin Benedetti",
-        "Paul Fendley",
-        "Javier M. Magan"
+        "Xiao-Bin Qiang",
+        "Zhi-Hao Wei",
+        "Zi-Xuan Gao",
+        "Shangjian Jin",
+        "Fang Qin",
+        "Guoqing Chang",
+        "Hai-Zhou Lu",
+        "X. C. Xie"
       ],
       "date": "2026-12-09T10:00:00+00:00",
-      "link": "https://journals.aps.org/prl/accepted/ff073Yf6D922ac0cc35a8a89f66dc053016b7db2f",
-      "doi": "10.1103/tpsl-3k9p",
-      "summary": "We analyze superselection sectors, non-invertible symmetries and selection rules for renormalization group flows triggered via perturbations of a two-dimensional conformal field theory (CFT${}_{2}$). To this end we describe a method whose input is the local data, and whose output is the set of submo…",
+      "link": "https://journals.aps.org/prl/accepted/69071Y08E4523e0fd4a11218cbcd0f57c8de6fe01",
+      "doi": "10.1103/xwhk-tfhd",
+      "summary": "Quantum geometry characterizes the geometric structure of quantum states. Recent advances have highlighted its relevance to various aspects of physics. Here, we theoretically reveal a mechanism for nonlinear orbital magnetization that is independent of the relaxation time and entirely determined by …",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
+      "title": "Stray-field-free large anomalous Nernst effect through Berry curvature engineering",
+      "authors": [
+        "Zhaowei Zhang",
+        "Yue-Xin Huang",
+        "Lulu Xiong",
+        "Qian Zhang",
+        "Xiufang Lu",
+        "Ning Cao",
+        "Aifeng Wang",
+        "Xiaoyuan Zhou",
+        "Chusheng Zhang",
+        "Hanxiang Zhang",
+        "Feifei Zhou",
+        "Jin Cao",
+        "Bo Liang",
+        "Yu Zhou",
+        "Yaofang Zhang",
+        "Cunquan Li",
+        "Yazhou Deng",
+        "Bo Fu",
+        "Hao Wu",
+        "Kenji Watanabe",
+        "Takashi Taniguchi",
+        "Shengyuan A. Yang",
+        "Cong Xiao",
+        "Naizhou Wang",
+        "Weibo Gao"
+      ],
+      "date": "2026-12-09T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/7307eY87Hab2a71835ef7ff009e35741cb1f6c47e",
+      "doi": "10.1103/92bz-71g3",
+      "summary": "Naizhou Wang, and Weibo Gao The anomalous Nernst effect (ANE) offers a promising route toward compact transverse thermoelectric devices. A long-standing challenge is to achieve a large Nernst coefficient in fully compensated antiferromagnets, whose absence of stray magnetic fields makes them especially attractive for magnetica…",
       "citation": "Phys. Rev. Lett.",
       "publisher": "American Physical Society"
     },
@@ -23508,6 +23512,86 @@
       "journal": "Phys. Rev. Lett.",
       "journalShort": "PRL",
       "type": "accepted",
+      "title": "Anomalous lattice softening driven by hidden criticality in high-pressure bcc ice",
+      "authors": [
+        "Yifeng Yao",
+        "Kenji Mochizuki"
+      ],
+      "date": "2026-12-08T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/b5070Ye7Dfc29c0718a05ce8838a363e407535050",
+      "doi": "10.1103/v77m-ktrn",
+      "summary": "Anomalous lattice softening precedes hydrogen-bond symmetrization in compressed bcc ice, yet its origin remains elusive. Utilizing path-integral molecular dynamics (PIMD) simulations with a machine-learning potential, we propose that this softening is a macroscopic manifestation of a classical-to-qu…",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
+      "title": "Geometric phase as a diagnostic for driven-dissipative oscillators",
+      "authors": [
+        "Zeen Sun",
+        "Yuan Shen",
+        "Hai-Tao Ding",
+        "Yuancheng Zhan",
+        "Leong-Chuan Kwek"
+      ],
+      "date": "2026-12-08T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/07070Y5dIa51be99901e4ff0e5dc1bbbaca057488",
+      "doi": "10.1103/cr8h-jgjp",
+      "summary": "Driven-dissipative quantum oscillators lock their phase, deform their limit cycles, and undergo dissipative phase transitions, yet these behaviors are read from unrelated quantities defined on the same steady-state density matrix. We show that a single geometric quantity organizes these behaviors an…",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2608.25742v1"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
+      "title": "Equivalence principle at high energies completes the spectrum",
+      "authors": [
+        "Francesco Calisto",
+        "Clifford Cheung",
+        "Grant N. Remmen",
+        "Francesco Sciotti",
+        "Michele Tarquini"
+      ],
+      "date": "2026-12-08T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/80072Y34G3d1a395e6b6241665ba43112f5991076",
+      "doi": "10.1103/h8w5-dybk",
+      "summary": "We prove a version of the completeness hypothesis that follows from the coexistence of symmetry and gravity: tree-level gravitational scattering mandates single-particle states in all possible irreducible representations of the symmetry group constructible from a single seed charge. Our main assumpt…",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2605.20319v1"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
+      "title": "Imbibition in plant seeds: A free-boundary universal framework for swelling porous media",
+      "authors": [
+        "Luca Meacci",
+        "Angiolo Farina",
+        "Lorenzo Fusi",
+        "Roberto Gianni",
+        "Amin Aliyari",
+        "Vincenzo di Bari"
+      ],
+      "date": "2026-12-08T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/0f073Y25A0f1899b23c53b58c3c0da3993163245f",
+      "doi": "10.1103/ycv6-m5vg",
+      "summary": "We present a generalized theory for capillary-driven imbibition in seeds, addressing the limitations of classical rigid-matrix models. By coupling Darcy’s law with the kinematics of a deforming solid skeleton, we formulate the process as a one-phase Stefan problem with two interacting free boundarie…",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
       "title": "Excited-state band unfolding reveals mechanism of light-induced phase transition in WS${}_{2}$",
       "authors": [
         "Zhenhui Li",
@@ -23589,86 +23673,6 @@
       "link": "https://journals.aps.org/prl/accepted/4107aY0aE9a1349589a02911270fff36098b2ec44",
       "doi": "10.1103/w8zv-kfk7",
       "summary": "Magnetic materials with zero net magnetization and unconventional spin splitting are promising for spintronics, but multidomain structures can obscure their intrinsic properties. Here, we use helicity-resolved second-harmonic generation (SHG) microscopy to image chiral magnetic domains in the odd-pa…",
-      "citation": "Phys. Rev. Lett.",
-      "publisher": "American Physical Society"
-    },
-    {
-      "journalKey": "PRL",
-      "journal": "Phys. Rev. Lett.",
-      "journalShort": "PRL",
-      "type": "accepted",
-      "title": "Anomalous lattice softening driven by hidden criticality in high-pressure bcc ice",
-      "authors": [
-        "Yifeng Yao",
-        "Kenji Mochizuki"
-      ],
-      "date": "2026-12-08T10:00:00+00:00",
-      "link": "https://journals.aps.org/prl/accepted/b5070Ye7Dfc29c0718a05ce8838a363e407535050",
-      "doi": "10.1103/v77m-ktrn",
-      "summary": "Anomalous lattice softening precedes hydrogen-bond symmetrization in compressed bcc ice, yet its origin remains elusive. Utilizing path-integral molecular dynamics (PIMD) simulations with a machine-learning potential, we propose that this softening is a macroscopic manifestation of a classical-to-qu…",
-      "citation": "Phys. Rev. Lett.",
-      "publisher": "American Physical Society"
-    },
-    {
-      "journalKey": "PRL",
-      "journal": "Phys. Rev. Lett.",
-      "journalShort": "PRL",
-      "type": "accepted",
-      "title": "Geometric phase as a diagnostic for driven-dissipative oscillators",
-      "authors": [
-        "Zeen Sun",
-        "Yuan Shen",
-        "Hai-Tao Ding",
-        "Yuancheng Zhan",
-        "Leong-Chuan Kwek"
-      ],
-      "date": "2026-12-08T10:00:00+00:00",
-      "link": "https://journals.aps.org/prl/accepted/07070Y5dIa51be99901e4ff0e5dc1bbbaca057488",
-      "doi": "10.1103/cr8h-jgjp",
-      "summary": "Driven-dissipative quantum oscillators lock their phase, deform their limit cycles, and undergo dissipative phase transitions, yet these behaviors are read from unrelated quantities defined on the same steady-state density matrix. We show that a single geometric quantity organizes these behaviors an…",
-      "citation": "Phys. Rev. Lett.",
-      "publisher": "American Physical Society",
-      "arxiv": "https://arxiv.org/abs/2608.25742v1"
-    },
-    {
-      "journalKey": "PRL",
-      "journal": "Phys. Rev. Lett.",
-      "journalShort": "PRL",
-      "type": "accepted",
-      "title": "Equivalence principle at high energies completes the spectrum",
-      "authors": [
-        "Francesco Calisto",
-        "Clifford Cheung",
-        "Grant N. Remmen",
-        "Francesco Sciotti",
-        "Michele Tarquini"
-      ],
-      "date": "2026-12-08T10:00:00+00:00",
-      "link": "https://journals.aps.org/prl/accepted/80072Y34G3d1a395e6b6241665ba43112f5991076",
-      "doi": "10.1103/h8w5-dybk",
-      "summary": "We prove a version of the completeness hypothesis that follows from the coexistence of symmetry and gravity: tree-level gravitational scattering mandates single-particle states in all possible irreducible representations of the symmetry group constructible from a single seed charge. Our main assumpt…",
-      "citation": "Phys. Rev. Lett.",
-      "publisher": "American Physical Society",
-      "arxiv": "https://arxiv.org/abs/2605.20319v1"
-    },
-    {
-      "journalKey": "PRL",
-      "journal": "Phys. Rev. Lett.",
-      "journalShort": "PRL",
-      "type": "accepted",
-      "title": "Imbibition in plant seeds: A free-boundary universal framework for swelling porous media",
-      "authors": [
-        "Luca Meacci",
-        "Angiolo Farina",
-        "Lorenzo Fusi",
-        "Roberto Gianni",
-        "Amin Aliyari",
-        "Vincenzo di Bari"
-      ],
-      "date": "2026-12-08T10:00:00+00:00",
-      "link": "https://journals.aps.org/prl/accepted/0f073Y25A0f1899b23c53b58c3c0da3993163245f",
-      "doi": "10.1103/ycv6-m5vg",
-      "summary": "We present a generalized theory for capillary-driven imbibition in seeds, addressing the limitations of classical rigid-matrix models. By coupling Darcy’s law with the kinematics of a deforming solid skeleton, we formulate the process as a one-phase Stefan problem with two interacting free boundarie…",
       "citation": "Phys. Rev. Lett.",
       "publisher": "American Physical Society"
     },
@@ -23885,6 +23889,79 @@
       "journal": "Phys. Rev. E",
       "journalShort": "PRE",
       "type": "accepted",
+      "title": "Shared environmental risk selects asymmetric inheritance of a protective reserve",
+      "authors": [
+        "Quentin Thommen"
+      ],
+      "date": "2026-12-08T10:00:00+00:00",
+      "link": "https://journals.aps.org/pre/accepted/4107aRf2Ice1f6261619071991927aab450badc19",
+      "doi": "10.1103/gblf-gqnd",
+      "summary": "Environmental sharing changes the value of diversification even when the marginal statistics experienced by each lineage remain unchanged. A minimal model of cell division couples this effect to the inheritance of a conserved protective reserve. Each mother partitions its reserve between two daughte…",
+      "citation": "Phys. Rev. E",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2608.13370v1"
+    },
+    {
+      "journalKey": "PRE",
+      "journal": "Phys. Rev. E",
+      "journalShort": "PRE",
+      "type": "accepted",
+      "title": "State-selective stochastic resetting in intermittent diffusive-ballistic transport",
+      "authors": [
+        "Ervin K. Lenzi",
+        "Lucas B. Bueno",
+        "Rodrigo J. Jaronski",
+        "Derik W. Gryczak",
+        "Gabriel G. da Rocha",
+        "Enrique C. Gabrick"
+      ],
+      "date": "2026-12-08T10:00:00+00:00",
+      "link": "https://journals.aps.org/pre/accepted/a807bRc4H7318724f9a18c28debc55a0978d24003",
+      "doi": "10.1103/8k1c-tbgk",
+      "summary": "We investigate stochastic resetting in an intermittent transport process in which a particle alternates between a diffusive state and two ballistic states with opposite velocities, and in which resetting acts only while the particle is in the diffusive state. Each reset returns the particle to the r…",
+      "citation": "Phys. Rev. E",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRE",
+      "journal": "Phys. Rev. E",
+      "journalShort": "PRE",
+      "type": "accepted",
+      "title": "Thermodynamic crossovers in supercritical matter: One, no one, and one hundred thousand",
+      "authors": [
+        "Yang Xu",
+        "Matteo Baggioli"
+      ],
+      "date": "2026-12-08T10:00:00+00:00",
+      "link": "https://journals.aps.org/pre/accepted/e4070R8fK971f02448829e82baa168daf949b45c5",
+      "doi": "10.1103/1q5b-4s5q",
+      "summary": "Beyond a critical point, two thermodynamic phases become continuously connected, without being separated by any thermodynamic singularity. The paradigmatic example is the liquid–gas transition, where several criteria have been proposed to distinguish liquid-like and gas-like regimes within the super…",
+      "citation": "Phys. Rev. E",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2610.39986v1"
+    },
+    {
+      "journalKey": "PRE",
+      "journal": "Phys. Rev. E",
+      "journalShort": "PRE",
+      "type": "accepted",
+      "title": "Origins of suppressed self-diffusion of nanoscale constituents of a complex liquid",
+      "authors": [
+        "Christian P. N. Tanner et al."
+      ],
+      "date": "2026-12-08T10:00:00+00:00",
+      "link": "https://journals.aps.org/pre/accepted/f6079Ya2N261638ab7c13fd94f3f3f0a7150ac80e",
+      "doi": "10.1103/p79s-rkfj",
+      "summary": "Understanding and ultimately controlling the transformations and properties of nanoscale systems, from proteins to synthetic nanomaterial assemblies, is limited by the inability to uncover their dynamics on their characteristic length and time scales. Here, we nevertheless demonstrate this ability u…",
+      "citation": "Phys. Rev. E",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2404.17756v4"
+    },
+    {
+      "journalKey": "PRE",
+      "journal": "Phys. Rev. E",
+      "journalShort": "PRE",
+      "type": "accepted",
       "title": "Field-induced 1/3-dimer phase and magnetization plateau in the frustrated honeycomb Ising model",
       "authors": [
         "Mouhcine Azhari",
@@ -23934,79 +24011,6 @@
       "citation": "Phys. Rev. E",
       "publisher": "American Physical Society",
       "arxiv": "https://arxiv.org/abs/2611.23526v1"
-    },
-    {
-      "journalKey": "PRE",
-      "journal": "Phys. Rev. E",
-      "journalShort": "PRE",
-      "type": "accepted",
-      "title": "State-selective stochastic resetting in intermittent diffusive-ballistic transport",
-      "authors": [
-        "Ervin K. Lenzi",
-        "Lucas B. Bueno",
-        "Rodrigo J. Jaronski",
-        "Derik W. Gryczak",
-        "Gabriel G. da Rocha",
-        "Enrique C. Gabrick"
-      ],
-      "date": "2026-12-08T10:00:00+00:00",
-      "link": "https://journals.aps.org/pre/accepted/a807bRc4H7318724f9a18c28debc55a0978d24003",
-      "doi": "10.1103/8k1c-tbgk",
-      "summary": "We investigate stochastic resetting in an intermittent transport process in which a particle alternates between a diffusive state and two ballistic states with opposite velocities, and in which resetting acts only while the particle is in the diffusive state. Each reset returns the particle to the r…",
-      "citation": "Phys. Rev. E",
-      "publisher": "American Physical Society"
-    },
-    {
-      "journalKey": "PRE",
-      "journal": "Phys. Rev. E",
-      "journalShort": "PRE",
-      "type": "accepted",
-      "title": "Shared environmental risk selects asymmetric inheritance of a protective reserve",
-      "authors": [
-        "Quentin Thommen"
-      ],
-      "date": "2026-12-08T10:00:00+00:00",
-      "link": "https://journals.aps.org/pre/accepted/4107aRf2Ice1f6261619071991927aab450badc19",
-      "doi": "10.1103/gblf-gqnd",
-      "summary": "Environmental sharing changes the value of diversification even when the marginal statistics experienced by each lineage remain unchanged. A minimal model of cell division couples this effect to the inheritance of a conserved protective reserve. Each mother partitions its reserve between two daughte…",
-      "citation": "Phys. Rev. E",
-      "publisher": "American Physical Society",
-      "arxiv": "https://arxiv.org/abs/2608.13370v1"
-    },
-    {
-      "journalKey": "PRE",
-      "journal": "Phys. Rev. E",
-      "journalShort": "PRE",
-      "type": "accepted",
-      "title": "Thermodynamic crossovers in supercritical matter: One, no one, and one hundred thousand",
-      "authors": [
-        "Yang Xu",
-        "Matteo Baggioli"
-      ],
-      "date": "2026-12-08T10:00:00+00:00",
-      "link": "https://journals.aps.org/pre/accepted/e4070R8fK971f02448829e82baa168daf949b45c5",
-      "doi": "10.1103/1q5b-4s5q",
-      "summary": "Beyond a critical point, two thermodynamic phases become continuously connected, without being separated by any thermodynamic singularity. The paradigmatic example is the liquid–gas transition, where several criteria have been proposed to distinguish liquid-like and gas-like regimes within the super…",
-      "citation": "Phys. Rev. E",
-      "publisher": "American Physical Society",
-      "arxiv": "https://arxiv.org/abs/2610.39986v1"
-    },
-    {
-      "journalKey": "PRE",
-      "journal": "Phys. Rev. E",
-      "journalShort": "PRE",
-      "type": "accepted",
-      "title": "Origins of suppressed self-diffusion of nanoscale constituents of a complex liquid",
-      "authors": [
-        "Christian P. N. Tanner et al."
-      ],
-      "date": "2026-12-08T10:00:00+00:00",
-      "link": "https://journals.aps.org/pre/accepted/f6079Ya2N261638ab7c13fd94f3f3f0a7150ac80e",
-      "doi": "10.1103/p79s-rkfj",
-      "summary": "Understanding and ultimately controlling the transformations and properties of nanoscale systems, from proteins to synthetic nanomaterial assemblies, is limited by the inability to uncover their dynamics on their characteristic length and time scales. Here, we nevertheless demonstrate this ability u…",
-      "citation": "Phys. Rev. E",
-      "publisher": "American Physical Society",
-      "arxiv": "https://arxiv.org/abs/2404.17756v4"
     },
     {
       "journalKey": "PRApplied",
@@ -24596,44 +24600,6 @@
       "journal": "Phys. Rev. Lett.",
       "journalShort": "PRL",
       "type": "accepted",
-      "title": "Correlation versus causation in quantum criticality",
-      "authors": [
-        "Conrad Wichmann",
-        "Ryan Thorngren",
-        "Ruben Verresen"
-      ],
-      "date": "2026-12-07T10:00:00+00:00",
-      "link": "https://journals.aps.org/prl/accepted/ee070Yc7J5c16c9700983d919843c897fae99e570",
-      "doi": "10.1103/bwrj-7j4h",
-      "summary": "Correlation functions $⟨{O}_{1}(x)\\phantom{\\rule{0.167em}{0ex}}{O}_{2}(0)⟩$ reveal scaling dimensions through spatial decay. We instead consider static susceptibility, the change in $⟨{O}_{1}(x)⟩$ from perturbing the Hamiltonian by ${O}_{2}(0)$, which we term causation for short. In a conformal fiel…",
-      "citation": "Phys. Rev. Lett.",
-      "publisher": "American Physical Society",
-      "arxiv": "https://arxiv.org/abs/2608.12770v1"
-    },
-    {
-      "journalKey": "PRL",
-      "journal": "Phys. Rev. Lett.",
-      "journalShort": "PRL",
-      "type": "accepted",
-      "title": "Quasibound rings in the continuum with photonic time crystals",
-      "authors": [
-        "Haoyu Qin",
-        "Weixuan Zhang",
-        "Lei Huang",
-        "Xiangdong Zhang"
-      ],
-      "date": "2026-12-07T10:00:00+00:00",
-      "link": "https://journals.aps.org/prl/accepted/5707eY07G0223509506b21a85a1c1f86d5f09b1ca",
-      "doi": "10.1103/vfnr-8rh4",
-      "summary": "Trapping electromagnetic waves in open systems plays an important role in photonic science and applications. Bound states in the continuum (BICs) provide a powerful route towards this goal. To date, optical implementations have largely relied on elaborately engineered spatial structures, such as pho…",
-      "citation": "Phys. Rev. Lett.",
-      "publisher": "American Physical Society"
-    },
-    {
-      "journalKey": "PRL",
-      "journal": "Phys. Rev. Lett.",
-      "journalShort": "PRL",
-      "type": "accepted",
       "title": "Direct measurement of the energy spectrum of a quantum dot qubit",
       "authors": [
         "J. Reily",
@@ -24694,6 +24660,43 @@
       "citation": "Phys. Rev. Lett.",
       "publisher": "American Physical Society",
       "arxiv": "https://arxiv.org/abs/2607.25838v2"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
+      "title": "Thermodynamic description and efficiency for propagating fronts",
+      "authors": [
+        "R. Tiani",
+        "Y. De Decker",
+        "L. Rongy"
+      ],
+      "date": "2026-12-07T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/95079Y2aD8f1589436038080bbeba694c399b1df6",
+      "doi": "10.1103/ys45-k7w3",
+      "summary": "We describe dissipative traveling fronts within a common thermodynamic framework. Such structures require a continuous input of energy and matter to sustain their motion while irreversibly producing entropy. Within the present thermodynamic framework, we identify a generalized work rate from which, …",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRL",
+      "journal": "Phys. Rev. Lett.",
+      "journalShort": "PRL",
+      "type": "accepted",
+      "title": "Correlation versus causation in quantum criticality",
+      "authors": [
+        "Conrad Wichmann",
+        "Ryan Thorngren",
+        "Ruben Verresen"
+      ],
+      "date": "2026-12-07T10:00:00+00:00",
+      "link": "https://journals.aps.org/prl/accepted/ee070Yc7J5c16c9700983d919843c897fae99e570",
+      "doi": "10.1103/bwrj-7j4h",
+      "summary": "Correlation functions $⟨{O}_{1}(x)\\phantom{\\rule{0.167em}{0ex}}{O}_{2}(0)⟩$ reveal scaling dimensions through spatial decay. We instead consider static susceptibility, the change in $⟨{O}_{1}(x)⟩$ from perturbing the Hamiltonian by ${O}_{2}(0)$, which we term causation for short. In a conformal fiel…",
+      "citation": "Phys. Rev. Lett.",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2608.12770v1"
     },
     {
       "journalKey": "PRE",
@@ -25111,6 +25114,84 @@
       "journal": "Phys. Rev. E",
       "journalShort": "PRE",
       "type": "accepted",
+      "title": "PeNN: A Physics-Enhanced Numerical Network with neural correction for solving PDEs with sharp features under diverse conditions",
+      "authors": [
+        "Chengzhi Xiong",
+        "Bin Lin",
+        "Zifu Kou",
+        "Zhonglei Wang",
+        "Yang Lu",
+        "Yuchun Pu",
+        "Qiang Deng",
+        "Wei Zhong"
+      ],
+      "date": "2026-12-07T10:00:00+00:00",
+      "link": "https://journals.aps.org/pre/accepted/70075R6dEe91ed2897f817c68f06d0e25281f7dc1",
+      "doi": "10.1103/vvmb-vfd7",
+      "summary": "Machine learning methods for solving partial differential equations (PDEs) often struggle to balance numerical accuracy with generalization across diverse physical scenarios, particularly in temporal extrapolation. We present a Physics-Enhanced Numerical Network (PeNN), a numerical–neural framework …",
+      "citation": "Phys. Rev. E",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRE",
+      "journal": "Phys. Rev. E",
+      "journalShort": "PRE",
+      "type": "accepted",
+      "title": "Origin of edge currents in chiral active liquids",
+      "authors": [
+        "Faisal Alsallom",
+        "David T. Limmer"
+      ],
+      "date": "2026-12-07T10:00:00+00:00",
+      "link": "https://journals.aps.org/pre/accepted/e207dYd8E2218e9c032f03911b8506772349d384c",
+      "doi": "10.1103/h68q-whr4",
+      "summary": "Chiral active liquids generically exhibit unidirectional edge currents in confinement. While this phenomenon has been attributed to model-specific mechanisms and interpreted through phenomenological equations, a universal understanding of it, and its connection to microscopic dynamics remain absent.…",
+      "citation": "Phys. Rev. E",
+      "publisher": "American Physical Society",
+      "arxiv": "https://arxiv.org/abs/2603.18159v2"
+    },
+    {
+      "journalKey": "PRE",
+      "journal": "Phys. Rev. E",
+      "journalShort": "PRE",
+      "type": "accepted",
+      "title": "Dissociating the intensity and phase origins of sleepiness through a threshold-distance model of sleep-wake dynamics",
+      "authors": [
+        "Yi Yao",
+        "Zijun Ning",
+        "Yunhong Qu",
+        "Dongping Yang",
+        "Chenggui Yao"
+      ],
+      "date": "2026-12-07T10:00:00+00:00",
+      "link": "https://journals.aps.org/pre/accepted/2c07cR61K1817429751f28834c5cd5d26b13c83e0",
+      "doi": "10.1103/q81b-tl9m",
+      "summary": "Sleep–wake regulation can be viewed as a bistable switch driven by two forces: the homeostatic pressure relaxes toward a wake asymptote, and the circadian oscillator moves the sleep-onset threshold at which the mutually inhibitory neural populations exchange dominance. In this work, we take the sign…",
+      "citation": "Phys. Rev. E",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRE",
+      "journal": "Phys. Rev. E",
+      "journalShort": "PRE",
+      "type": "accepted",
+      "title": "Physics-informed modeling of strongly nonlinear internal solitary waves via the Gardner-Kawahara equation",
+      "authors": [
+        "Rui Zhao",
+        "Yunhu Wang"
+      ],
+      "date": "2026-12-07T10:00:00+00:00",
+      "link": "https://journals.aps.org/pre/accepted/5307dRa0F6317220d4da9e09d9ffb006fa1cc3e05",
+      "doi": "10.1103/7xcz-czmk",
+      "summary": "Internal waves in stratified oceans are governed by nonlinear dispersive models, for which reliable wave-field reconstruction and identification of uncertain environmental parameters are essential for accurate prediction and physical interpretation. This study develops a framework based on physics-i…",
+      "citation": "Phys. Rev. E",
+      "publisher": "American Physical Society"
+    },
+    {
+      "journalKey": "PRE",
+      "journal": "Phys. Rev. E",
+      "journalShort": "PRE",
+      "type": "accepted",
       "title": "Synchronizability and quenchability of a three-oscillator thermoacoustic chain under external forcing",
       "authors": [
         "Haoming Xu",
@@ -25160,84 +25241,6 @@
       "link": "https://journals.aps.org/pre/accepted/6d073R6aF521462e087e0e049abba8102451704fd",
       "doi": "10.1103/vhzw-vg6x",
       "summary": "Two-phase electrokinetic (EK) flows, which involve the complex interplay of fluid dynamics, electrostatics, and species transport, play a critical role in micro- and nanofluidic applications. However, developing a mathematical model that accurately captures the interfacial dynamics and multi-physics…",
-      "citation": "Phys. Rev. E",
-      "publisher": "American Physical Society"
-    },
-    {
-      "journalKey": "PRE",
-      "journal": "Phys. Rev. E",
-      "journalShort": "PRE",
-      "type": "accepted",
-      "title": "Origin of edge currents in chiral active liquids",
-      "authors": [
-        "Faisal Alsallom",
-        "David T. Limmer"
-      ],
-      "date": "2026-12-07T10:00:00+00:00",
-      "link": "https://journals.aps.org/pre/accepted/e207dYd8E2218e9c032f03911b8506772349d384c",
-      "doi": "10.1103/h68q-whr4",
-      "summary": "Chiral active liquids generically exhibit unidirectional edge currents in confinement. While this phenomenon has been attributed to model-specific mechanisms and interpreted through phenomenological equations, a universal understanding of it, and its connection to microscopic dynamics remain absent.…",
-      "citation": "Phys. Rev. E",
-      "publisher": "American Physical Society",
-      "arxiv": "https://arxiv.org/abs/2603.18159v2"
-    },
-    {
-      "journalKey": "PRE",
-      "journal": "Phys. Rev. E",
-      "journalShort": "PRE",
-      "type": "accepted",
-      "title": "PeNN: A Physics-Enhanced Numerical Network with neural correction for solving PDEs with sharp features under diverse conditions",
-      "authors": [
-        "Chengzhi Xiong",
-        "Bin Lin",
-        "Zifu Kou",
-        "Zhonglei Wang",
-        "Yang Lu",
-        "Yuchun Pu",
-        "Qiang Deng",
-        "Wei Zhong"
-      ],
-      "date": "2026-12-07T10:00:00+00:00",
-      "link": "https://journals.aps.org/pre/accepted/70075R6dEe91ed2897f817c68f06d0e25281f7dc1",
-      "doi": "10.1103/vvmb-vfd7",
-      "summary": "Machine learning methods for solving partial differential equations (PDEs) often struggle to balance numerical accuracy with generalization across diverse physical scenarios, particularly in temporal extrapolation. We present a Physics-Enhanced Numerical Network (PeNN), a numerical–neural framework …",
-      "citation": "Phys. Rev. E",
-      "publisher": "American Physical Society"
-    },
-    {
-      "journalKey": "PRE",
-      "journal": "Phys. Rev. E",
-      "journalShort": "PRE",
-      "type": "accepted",
-      "title": "Dissociating the intensity and phase origins of sleepiness through a threshold-distance model of sleep-wake dynamics",
-      "authors": [
-        "Yi Yao",
-        "Zijun Ning",
-        "Yunhong Qu",
-        "Dongping Yang",
-        "Chenggui Yao"
-      ],
-      "date": "2026-12-07T10:00:00+00:00",
-      "link": "https://journals.aps.org/pre/accepted/2c07cR61K1817429751f28834c5cd5d26b13c83e0",
-      "doi": "10.1103/q81b-tl9m",
-      "summary": "Sleep–wake regulation can be viewed as a bistable switch driven by two forces: the homeostatic pressure relaxes toward a wake asymptote, and the circadian oscillator moves the sleep-onset threshold at which the mutually inhibitory neural populations exchange dominance. In this work, we take the sign…",
-      "citation": "Phys. Rev. E",
-      "publisher": "American Physical Society"
-    },
-    {
-      "journalKey": "PRE",
-      "journal": "Phys. Rev. E",
-      "journalShort": "PRE",
-      "type": "accepted",
-      "title": "Physics-informed modeling of strongly nonlinear internal solitary waves via the Gardner-Kawahara equation",
-      "authors": [
-        "Rui Zhao",
-        "Yunhu Wang"
-      ],
-      "date": "2026-12-07T10:00:00+00:00",
-      "link": "https://journals.aps.org/pre/accepted/5307dRa0F6317220d4da9e09d9ffb006fa1cc3e05",
-      "doi": "10.1103/7xcz-czmk",
-      "summary": "Internal waves in stratified oceans are governed by nonlinear dispersive models, for which reliable wave-field reconstruction and identification of uncertain environmental parameters are essential for accurate prediction and physical interpretation. This study develops a framework based on physics-i…",
       "citation": "Phys. Rev. E",
       "publisher": "American Physical Society"
     },
@@ -25979,20 +25982,6 @@
       "citation": "Phys. Rev. Research",
       "publisher": "American Physical Society",
       "arxiv": "https://arxiv.org/abs/2511.15845v2"
-    },
-    {
-      "journalKey": "NanoLett",
-      "journal": "Nano Letters",
-      "journalShort": "Nano Lett.",
-      "type": "published",
-      "title": "Tuning Cobalt Content for High-Stability Lithium-Rich Mn-Based Cathodes within a Cost-Competitive Window",
-      "authors": [
-        "Wei Liu, Yuxin Lin, Huaqiang Chen, Chao Zhang, Haiping Zhang, Yumin Bai, Shijie Song, Kejun Zhang, and Jie Sun"
-      ],
-      "date": "2026-12-06T00:00:00+00:00",
-      "link": "https://pubs.acs.org/nalefd/article/26/49/17335/5481946/Tuning-Cobalt-Content-for-High-Stability-Lithium",
-      "doi": "10.1021/acs.nanolett.6c05226",
-      "summary": "Abstract Lithium-rich manganese-based (LRM) layered oxides are promising low-cost, high-energy cathodes but suffer voltage fade and structural degradation. Cobalt doping mitigates these issues, yet the quantitative trade-off between cobalt content, cost, and stability remains unclear. Herein, we establish a cost-competitive cobalt window through per-kWh cost evaluation, revealing that cobalt fractions exceeding 7 mol % eliminate LRM’s cost advantage over LiNi 0.9 Co 0.05 Mn 0.05 O 2 cathodes. Guided by this threshold, we investigate LRM cathodes with 0.5–5 mol % cobalt. The optimal 2 mol % cobalt-doped cathode delivers 173.3 mAh g –1 at 1 C and 93.59% capacity retention after 300 cycles, with an an ultralow voltage fade of 0.38 mV per cycle. Moderate cobalt suppresses Li/Ni antisite and stabilizes Mn–O bonding, while excess cobalt triggers Co–Co aggregation, lowers transition-metal migration barriers, and accelerates irreversible phase transformation. This work provides atomic-level insights and actionable design rules for low-cobalt, high-stability LRM cathodes under practical industrial cost constraints."
     }
   ]
 }
