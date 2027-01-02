@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2027-01-01T23:43:09.058299+00:00",
+  "generatedAt": "2027-01-02T06:27:04.975012+00:00",
   "windowDays": 14,
   "coverage": {
-    "latest": "2027-01-01T10:00:00+00:00",
-    "earliest": "2026-12-19T00:00:00+00:00",
-    "count": 1046
+    "latest": "2027-01-01T11:00:42+00:00",
+    "earliest": "2026-12-21T00:00:00+00:00",
+    "count": 1036
   },
   "sources": [
     {
@@ -163,7 +163,7 @@
     }
   ],
   "buildReport": {
-    "generatedAt": "2027-01-01T23:43:09.058299+00:00",
+    "generatedAt": "2027-01-02T06:27:04.975012+00:00",
     "windowDays": 14,
     "sources": [
       {
@@ -378,17 +378,18 @@
       },
       {
         "url": "https://www.nature.com/nature.rss",
-        "ok": true,
+        "ok": false,
         "status": 200,
-        "contentType": "application/rss+xml; charset=utf-8",
-        "entries": 75,
-        "bozo": false,
-        "error": "",
-        "latestArticleAt": "2026-12-23T00:00:00+00:00",
+        "contentType": "text/html; charset=utf-8",
+        "entries": 0,
+        "bozo": true,
+        "error": "HTTP 200 response is not a recognized RSS/Atom feed",
+        "latestArticleAt": null,
         "key": "Nature",
         "journal": "Nature",
         "type": "published",
-        "origin": "recent"
+        "origin": "recent",
+        "retainedItems": 46
       },
       {
         "url": "https://www.nature.com/nphys.rss",
@@ -420,18 +421,17 @@
       },
       {
         "url": "https://www.nature.com/nmat.rss",
-        "ok": false,
+        "ok": true,
         "status": 200,
-        "contentType": "text/html; charset=utf-8",
-        "entries": 0,
-        "bozo": true,
-        "error": "HTTP 200 response is not a recognized RSS/Atom feed",
-        "latestArticleAt": null,
+        "contentType": "application/rss+xml; charset=utf-8",
+        "entries": 8,
+        "bozo": false,
+        "error": "",
+        "latestArticleAt": "2026-12-29T00:00:00+00:00",
         "key": "NatMater",
         "journal": "Nature Materials",
         "type": "published",
-        "origin": "recent",
-        "retainedItems": 8
+        "origin": "recent"
       },
       {
         "url": "https://www.nature.com/nnano.rss",
@@ -480,10 +480,10 @@
         "ok": true,
         "status": 200,
         "contentType": "text/xml",
-        "entries": 2,
+        "entries": 4,
         "bozo": false,
         "error": "",
-        "latestArticleAt": "2026-12-31T05:00:43+00:00",
+        "latestArticleAt": "2027-01-01T11:00:42+00:00",
         "key": "NanoLett",
         "journal": "Nano Letters",
         "type": "published",
@@ -634,22 +634,50 @@
       },
       {
         "url": "https://rss.arxiv.org/rss/cond-mat",
-        "ok": true,
+        "ok": false,
         "status": 200,
         "contentType": "application/rss+xml",
-        "entries": 211,
+        "entries": 0,
         "bozo": false,
-        "error": "",
-        "latestArticleAt": "2027-01-01T05:00:00+00:00",
+        "error": "HTTP 200 feed contained no entries",
+        "latestArticleAt": null,
         "key": "arXivCM",
         "journal": "arXiv: cond-mat",
         "type": "preprint",
         "origin": "rss"
       }
     ],
-    "retainedItems": 19
+    "retainedItems": 57
   },
   "items": [
+    {
+      "journalKey": "NanoLett",
+      "journal": "Nano Letters",
+      "journalShort": "Nano Lett.",
+      "type": "published",
+      "title": "A Hybrid Photovoltaic–Hydrovoltaic Cell with Synergistic and Complementary Power Generation",
+      "authors": [
+        "Yang Li, Shouwei Gao, Xuezhi Qin, Yijun Zeng, Wanghuai Xu, Yawei Feng, Hongbo Wang, Pingan Zhu, and Zuankai Wang"
+      ],
+      "date": "2027-01-01T11:00:42+00:00",
+      "link": "https://pubs.acs.org/nalefd/article/doi/10.1021/acs.nanolett.6c05667/5503882/A-Hybrid-Photovoltaic-Hydrovoltaic-Cell-with",
+      "doi": "10.1021/acs.nanolett.6c05667",
+      "summary": "Abstract Harvesting renewable energy from solar holds immense potential for facilitating fossil fuel phaseout and enabling the transition to a sustainable power sector. Despite notable progress, solar photovoltaics still suffer from unfavorable heat accumulation-induced performance degradation and inherent output intermittency. Here, we develop a properly stacked hybrid photovoltaic–hydrovoltaic (PV–HV) cell that operates in a complementary and synergistic manner, showcasing an average power increment of approximately 11.6% as compared with that of single solar cell. This rational stacking configuration allows for a more appropriate operating temperature that not exceeds 42 °C for mounted solar cell, owing to the byproduct of “cooling effect” brought by the bottom hydrovoltaic cell during water evaporation. We envision that our hybrid tandem PV–HV cell not only shows excellent capability in maximally harvesting solar energy but also provides a paradigm shift in seamless integration of hybrid cells that achieves mutual reinforcement for both generator units."
+    },
+    {
+      "journalKey": "NanoLett",
+      "journal": "Nano Letters",
+      "journalShort": "Nano Lett.",
+      "type": "published",
+      "title": "Ferroelectric Switching of Single-Spin Negative Differential Resistance Enabled by Isolated State in α-In 2 Se 3 -Based van der Waals Heterojunctions",
+      "authors": [
+        "Yuanyuan Tai, Hengze Qu, Jialin Yang, Tong Xu, Huipu Wang, Yongzhen Yu, Wenhan Zhou, and Shengli Zhang"
+      ],
+      "date": "2027-01-01T11:00:42+00:00",
+      "link": "https://pubs.acs.org/nalefd/article/doi/10.1021/acs.nanolett.6c04551/5503881/Ferroelectric-Switching-of-Single-Spin-Negative",
+      "doi": "10.1021/acs.nanolett.6c04551",
+      "summary": "Abstract Eliminating reliance on magnetic fields and using ferroelectric polarization alone to selectively control a specific spin channel is a central challenge in developing multiferroic tunnel junctions. Here we construct an α-In 2 Se 3 /NiBr 2 van der Waals tunnel heterojunction exhibiting ferroelectrically switchable single-spin negative differential resistance (NDR). First-principles and quantum-transport calculations show that reversing the α-In 2 Se 3 polarization switches the spin-down channel between type-I and type-II band alignments, whereas the spin-up channel remains type-I. In the type-II configuration, an isolated spin-down band of NiBr 2 enters the bias window and successively aligns and misaligns with the bands of α-In 2 Se 3 , restricting NDR to a specific spin–polarization combination. Consequently, polarization reversal alone nonvolatilely switches single-spin NDR on and off, yielding a strongly spin-dependent tunneling electroresistance (TER) and markedly modulating the spin filtering. This strategy offers a new design paradigm for nonvolatile and low-power multiferroic tunnel junctions for high-density memory and logic applications."
+    },
     {
       "journalKey": "PRResearch",
       "journal": "Phys. Rev. Research",
@@ -1593,169 +1621,18 @@
       "summary": "Science Advances, Volume 13, Issue 1, January 2027."
     },
     {
-      "journalKey": "arXivCM",
-      "journal": "arXiv: cond-mat",
-      "journalShort": "arXiv cond-mat",
-      "type": "preprint",
-      "title": "Low-rank tensor decomposition of the electron-phonon vertex in the Wannier representation",
+      "journalKey": "NanoLett",
+      "journal": "Nano Letters",
+      "journalShort": "Nano Lett.",
+      "type": "published",
+      "title": "Colloidal 2D WS 2 Nanosheets Exhibiting High-Purity Single Photon Emission",
       "authors": [
-        "Davide Patricelli, Samuel Recker, Cesare Franchini"
+        "Markus Xemaire, Jakob Keck, Marco Kögel, Marc Brecht, Jannik C. Meyer, Alfred J. Meixner, and Jannika Lauth"
       ],
-      "date": "2027-01-01T05:00:00+00:00",
-      "link": "https://arxiv.org/abs/2612.49177",
-      "arxiv": "https://arxiv.org/abs/2612.49177",
-      "doi": null,
-      "summary": "First-principles calculations of electron-phonon interactions rely on interpolating the electron-phonon vertex from coarse to fine momentum grids in the Wannier representation, a step whose memory and cost limit the calculation of transport, superconductivity and polarons. In this representation the vertex has an intrinsic low-rank structure, rooted in the localization of the Wannier functions and of the deformation potential, which allows it to be compressed and its interpolation to be accelerated. Existing schemes based on the singular value decomposition (SVD) exploit this structure separately for each triplet of orbitals and atomic displacement, treating the tensor as a collection of independent matrices. Here we introduce a tensor representation in real space, based on the Tucker decomposition, in which a single pair of lattice-vector bases is shared by all orbitals and displacements and the coupling is carried by a small core tensor. The factorization is deterministic, has an exactly known reconstruction error, and replaces the vertex in standard interpolation workflows without further changes. For silicon, lead and magnesium diboride, at fixed reconstruction error it requires 2-7 times less memory and, for momenta evaluated on demand, interpolates 1.6-3.6 times faster than the SVD, with comparable accuracy for the superconducting properties and a lower one for the hole mobility of silicon; at equal cost, it is equally or more accurate for all the observables considered. In a diagrammatic Monte Carlo calculation of the electron polaron in LiF, at fixed reconstruction error the Tucker representation increases the on-demand sampling rate by a factor of 3.3 over the SVD and uses a quarter of the memory for the short-range factors, and both reproduce the polaron energy of the uncompressed vertex within 1%."
-    },
-    {
-      "journalKey": "arXivCM",
-      "journal": "arXiv: cond-mat",
-      "journalShort": "arXiv cond-mat",
-      "type": "preprint",
-      "title": "Anomaly Bounds on Central Charge in Quantum Spin Chains",
-      "authors": [
-        "Ryohei Kobayashi, Maissam Barkeshli"
-      ],
-      "date": "2027-01-01T05:00:00+00:00",
-      "link": "https://arxiv.org/abs/2612.49180",
-      "arxiv": "https://arxiv.org/abs/2612.49180",
-      "doi": null,
-      "summary": "The Lieb-Schultz-Mattis (LSM) theorem forces a one-dimensional spin chain to remain gapless when its symmetries are unbroken. We show that the LSM anomaly places a lower bound on the central charge of a rational conformal field theory (CFT) describing the symmetric gapless state. We consider a translation-invariant spin chain with onsite $\\mathbb Z_n\\times\\mathbb Z_n$ symmetry with a primitive projective representation per unit cell. For $n$ a prime power, we prove that a unitary rational CFT matching this anomaly with a unique vacuum must satisfy $c\\ge n-1$. When $n=2$, this bound applies to generic unitary CFTs without the assumption of rationality. The proof combines anomaly-enforced degeneracies in twisted sectors with the modular properties of CFT characters. The $SU(n)_1$ Wess-Zumino-Witten theory saturates the bound. We also derive central charge bounds for more general finite-group anomalies that enforce multiplets in twisted sectors."
-    },
-    {
-      "journalKey": "arXivCM",
-      "journal": "arXiv: cond-mat",
-      "journalShort": "arXiv cond-mat",
-      "type": "preprint",
-      "title": "Conserved boundary charges for integrable boundary defects",
-      "authors": [
-        "Abay Zhakenov, Pradip Kattel, Yicheng Tang, Natan Andrei"
-      ],
-      "date": "2027-01-01T05:00:00+00:00",
-      "link": "https://arxiv.org/abs/2612.49188",
-      "arxiv": "https://arxiv.org/abs/2612.49188",
-      "doi": null,
-      "summary": "An integrable defect at the boundary of an open spin-1/2 XXZ chain can bind a single mode to the edge, thereby partitioning the many-body spectrum into disjoint sectors depending on whether that mode is occupied or empty. While the projector onto either sector commutes with the Hamiltonian by construction, writing it as a sum over eigenstates does not make its locality apparent. Here, we construct this projector explicitly by nesting two Sklyanin double-row transfer matrices evaluated at spectral parameters separated by $i$, obtaining a matrix-product operator of bond dimension 16 whose Pauli-string weight decays exponentially into the bulk. We carry this out for two integrable defects, a spin-1/2 impurity coupled to the end of the chain and a longitudinal magnetic field on the first site. In both cases, the resulting conserved edge charge gives rise to a persistent infinite-temperature autocorrelation of boundary observables, for which we derive closed-form Mazur bounds. Moreover, a local unitary pulse flips the stored occupation with a probability that decays exponentially with its distance from the boundary, with a localization length that diverges at the unbinding threshold. In the isotropic Heisenberg chain with a boundary impurity, the operator matches Prosen's quasi-local edge mode found in the continuous-time limit of an integrable circuit, whereas in the gapped XXZ regime at zero field it reduces to Fendley's strong zero mode that pairs opposite-parity eigenstates. Away from that limit, conserved edge charges of this form persist with and without a bulk gap, and without any spectral pairing. In a boundary field, further edge charges of the same type, constructed with auxiliary spins larger than 1/2, detect bound states of several flipped spins. They account for the memory of the edge spin at intermediate fields, where the charge with auxiliary spins 1/2 is no longer localized."
-    },
-    {
-      "journalKey": "arXivCM",
-      "journal": "arXiv: cond-mat",
-      "journalShort": "arXiv cond-mat",
-      "type": "preprint",
-      "title": "Disentangling Disorder and Quantum Fluctuations in a Triangular Bilayer Antiferromagnet",
-      "authors": [
-        "Bhushan Thipe, Yi Xu, Joseph A. Paddison, David Dahlbom, Barry Winn, Alexander I. Kolesnikov, Matthew B. Stone, Qiang Zhang, Jue Liu, Shengzhi Zhang, Minseong Lee, Olha Pokhvata, Sviatoslav Baranets, David P. Young, Juraj Hasik, Philippe Corboz, Kipton Barros, Andriy H. Nevidomskyy, Xiaojian Bai"
-      ],
-      "date": "2027-01-01T05:00:00+00:00",
-      "link": "https://arxiv.org/abs/2612.49193",
-      "arxiv": "https://arxiv.org/abs/2612.49193",
-      "doi": null,
-      "summary": "Excitation continua in frustrated magnets are often interpreted as signatures of quantum many-body effects, yet quenched disorder can produce similarly broad spectra. Here we investigate their interplay in the spin-1 triangular bilayer antiferromagnet K2Ni2(SeO3)3. Inelastic neutron scattering reveals a broad continuum that dominates the spectrum over much of the Brillouin zone, while sharp excitations persist near the ordering wave vector. Motivated by the local crystal structure, we develop a microscopic model in which positional disorder of Se produces correlated variations in the exchange interactions around triangular plaquettes. The local threefold symmetry of the exchange interactions helps preserve both the sharp collective modes and the observed one-third magnetization plateau despite strong exchange variations. Spin-wave calculations show that exchange disorder predominantly redistributes spectral weight within the one-magnon band, whereas quantum fluctuations renormalize the dispersion and generate a continuum above it. The two effects are nevertheless intertwined, as exchange disorder smears out the signatures of van Hove singularities in the two-magnon continuum."
-    },
-    {
-      "journalKey": "arXivCM",
-      "journal": "arXiv: cond-mat",
-      "journalShort": "arXiv cond-mat",
-      "type": "preprint",
-      "title": "Electronic topology and transport in CP2K: From topological quantum chemistry to spectral localizers",
-      "authors": [
-        "Thomas D. K\\\"uhne, Alexander Cerjan, Vladislav Efremkin, Hermann Schulz-Baldes, Emil Prodan"
-      ],
-      "date": "2027-01-01T05:00:00+00:00",
-      "link": "https://arxiv.org/abs/2612.43977",
-      "arxiv": "https://arxiv.org/abs/2612.43977",
-      "doi": null,
-      "summary": "We extend CP2K to calculate electronic transport and topology from the same first-principles Hamiltonian, without fitting a tight-binding model. Accounting for the overlap of Gaussian atomic orbitals in operator products and spectral problems lets us combine finite-temperature Kubo transport, Wilson loops and real-space Chern markers. Our implementation of topological quantum chemistry tests whether the symmetry representations of the calculated bands admit a nonnegative integer decomposition into atomic contributions. Analytic matrix elements of position and periodic phase factors allow us to construct spectral localizers and the quadratic pseudospectrum in finite and periodic systems. Distributed block-sparse factorizations yield local indices and bounds on their stability without full diagonalization. In stanene, the periodic localizer recovers the nontrivial Wilson-loop index after spectral flattening on sufficiently large tori. On small tori, a large localizer gap can protect a different index. In a 96-atom bismuth flake, the local index changes near each edge along a line through the center. The localizer gap must close at both transitions even though the electronic spectrum remains fixed."
-    },
-    {
-      "journalKey": "arXivCM",
-      "journal": "arXiv: cond-mat",
-      "journalShort": "arXiv cond-mat",
-      "type": "preprint",
-      "title": "Entanglement of Black Hole States in Quantum Spin Chains",
-      "authors": [
-        "Emil Hedegaard, Charlotte Kristjansen, Konstantin Zarembo"
-      ],
-      "date": "2027-01-01T05:00:00+00:00",
-      "link": "https://arxiv.org/abs/2612.46791",
-      "arxiv": "https://arxiv.org/abs/2612.46791",
-      "doi": null,
-      "summary": "We investigate the complexity and thermal properties of the black hole state of the integrable SO(6) spin chain which encodes thermal one-point functions in holography. In particular, we prove that the state's R\\'enyi entropy has a phase transition as a function of the R\\'enyi index where its behavior changes from volume scaling to at most logarithmic scaling. We furthermore prove a lower bound on the average energy density of the state, and we calculate, in a saddle point approximation, the emptiness formation probability of the state in the infinite temperature ensemble. Finally, we study the Krylov complexity of the state. In a parallel line of investigation we carry out an analysis for the black hole state of the integrable SU(2) spin chain and point out similarities and differences between the two cases. In both cases, where relevant, we compare the results to results obtained in a chaotic version of the spin chain."
-    },
-    {
-      "journalKey": "arXivCM",
-      "journal": "arXiv: cond-mat",
-      "journalShort": "arXiv cond-mat",
-      "type": "preprint",
-      "title": "The Full Diagonal Clifford Hierarchy for Any Prime-Dimensional Qudit from Cyclotomic Quantum Double Codes",
-      "authors": [
-        "Xiaochuan Cheng, Juven Wang, Haiqi Wu"
-      ],
-      "date": "2027-01-01T05:00:00+00:00",
-      "link": "https://arxiv.org/abs/2612.49147",
-      "arxiv": "https://arxiv.org/abs/2612.49147",
-      "doi": null,
-      "summary": "We realize the full diagonal Clifford hierarchy of a single logical qudit of arbitrary prime dimension $p$ using a family of two-dimensional quantum double codes. Our construction is based on a cyclotomic family of finite $p$-groups $G_{p,r}$, indexed by an integer $r \\geq 1$, and encodes a logical qudit on a triangular patch with three gapped boundaries. The cyclotomic structure enables independent control of the $p-1$ relative phases in increments of $2\\pi/p^r$ through local operations along a single boundary, realizing all diagonal gates through level $r(p-1)$ of the Clifford hierarchy. By coupling a symmetry-protected topological (SPT) layer on a spatial slice to the bulk gauge field and incorporating compatible boundary counterterms, we extend the accessible diagonal hierarchy by exactly one level within the same code. All these logical gates are implemented by geometrically local, constant-depth circuits in two spatial dimensions. Varying $r$ realizes every diagonal gate at any finite level of the hierarchy."
-    },
-    {
-      "journalKey": "arXivCM",
-      "journal": "arXiv: cond-mat",
-      "journalShort": "arXiv cond-mat",
-      "type": "preprint",
-      "title": "Universal work extraction for correlated quantum states on 1D spin chains",
-      "authors": [
-        "Yuichi Mori, Kaito Watanabe, Ryuji Takagi"
-      ],
-      "date": "2027-01-01T05:00:00+00:00",
-      "link": "https://arxiv.org/abs/2612.49181",
-      "arxiv": "https://arxiv.org/abs/2612.49181",
-      "doi": null,
-      "summary": "The maximum amount of work extracted from nonequilibrium quantum states is characterized by the Helmholtz free energy, under the critical assumption that the experimenter has an exact description of the quantum states and that the given states have no correlations. However, perfect knowledge of the input quantum states does not necessarily reflect the natural operational setting. Furthermore, in a physically realistic system, interactions between subsystems create correlations among the quantum states, making the situation difficult to analyze. In this work, we characterize the optimal extractable work for correlated states whose description is unknown. We present a work extraction protocol on a one-dimensional spin chain that achieves the extractable work universally: optimal rates of work extraction can be achieved without knowledge of the input correlated Gibbs states of translation-invariant local Hamiltonians. The protocol is based on the information-theoretic task of hypothesis testing, and as a by-product, we also prove a new quantum Sanov's theorem for the set of Gibbs states. Our work provides a way of handling beyond-i.i.d. settings with limited knowledge by enhancing the interplay between statistical mechanics and information theory."
-    },
-    {
-      "journalKey": "arXivCM",
-      "journal": "arXiv: cond-mat",
-      "journalShort": "arXiv cond-mat",
-      "type": "preprint",
-      "title": "Categorical eigenstate thermalization",
-      "authors": [
-        "Kristan Jensen, Sridip Pal, Moshe Rozali"
-      ],
-      "date": "2027-01-01T05:00:00+00:00",
-      "link": "https://arxiv.org/abs/2612.49182",
-      "arxiv": "https://arxiv.org/abs/2612.49182",
-      "doi": null,
-      "summary": "We formulate the eigenstate thermalization hypothesis (ETH) for 1+1-dimensional systems with a categorical symmetry. Matrix elements must be resolved by representations of the tube algebra, or equivalently by objects of the Drinfeld center, since resolving them by conserved charges alone can lead to apparent violations of the ETH. We present a categorical Wigner-Eckart theorem that splits matrix elements into Clebsch-Gordan coefficients and reduced matrix elements, which we propose obey the ETH. We test this in chains with non-abelian, anomalous, and non-invertible symmetry, and give evidence that the smooth part of the reduced matrix elements of local operators is nearly the same in every symmetry sector."
-    },
-    {
-      "journalKey": "arXivCM",
-      "journal": "arXiv: cond-mat",
-      "journalShort": "arXiv cond-mat",
-      "type": "preprint",
-      "title": "Three-dimensional hydroelectromechanical modelling and shape optimisation of submerged piezoelectric wave energy converters",
-      "authors": [
-        "Zachary J. Wegert, Ben Wilks, Michael H. Meylan, Ngamta Thamwattana, Vivien J. Challis"
-      ],
-      "date": "2027-01-01T05:00:00+00:00",
-      "link": "https://arxiv.org/abs/2612.50747",
-      "arxiv": "https://arxiv.org/abs/2612.50747",
-      "doi": null,
-      "summary": "We present a three-dimensional, fully coupled hydroelectromechanical model for submerged piezoelectric wave energy converters. The model is derived for a flat plate with a piecewise-smooth boundary and consisting of a general elastic substrate material and general piezoelectric material layers. The model can accommodate non-standard material symmetries, anisotropy, and new device geometries and configurations. The model is solved using an expansion in dry modes as was recently developed for solving the wave scattering problem for submerged anisotropic elastic plates. We present numerical investigations showing the impact of different boundary conditions and incident wave angles, and a preliminary investigation of shape optimisation to improve power generation. The shape optimisation study shows that tailoring the geometry of a piezoelectric wave energy converter to a specific incident wave period can substantially improve power output compared to a reference design. We further demonstrate that an array of piezoelectric wave energy converters, each optimised for a distinct incident wave period, achieves significant broadband power generation. Our open-source code is provided at https://github.com/zjwegert/SemiAnalyticWECs.jl."
-    },
-    {
-      "journalKey": "arXivCM",
-      "journal": "arXiv: cond-mat",
-      "journalShort": "arXiv cond-mat",
-      "type": "preprint",
-      "title": "Bifurcation of laser-dressed band extrema in solids under intense low-frequency fields",
-      "authors": [
-        "Alexander Flegel, Liang-Wen Pi, Liang-You Peng, Mikhail Frolov"
-      ],
-      "date": "2027-01-01T05:00:00+00:00",
-      "link": "https://arxiv.org/abs/2610.05895",
-      "arxiv": "https://arxiv.org/abs/2610.05895",
-      "doi": null,
-      "summary": "-cross Abstract: We show that an intense low-frequency laser field can qualitatively modify the local extremal structure of an interband energy gap in a crystal when the gap is defined in a Houston basis with phases fixed by parallel transport. Diagonalizing the multiband coefficient matrix in this frame, we obtain the instantaneous laser-dressed bands and derive a quartic normal form for the dressed gap near a high-symmetry point. At a critical field, the longitudinal quadratic part of this normal form changes sign. If the corresponding quartic coefficient is positive, a single symmetric minimum splits into two symmetry-related minima separated by a local maximum along the field direction. For representative band parameters, the longitudinal curvature of the optically active gap changes sign at internal fields of about 3.4~MV/cm along [001] in LiF and 0.46~MV/cm along [111] in ZnS. We decompose the quadratic part into a homogeneous contribution, which rescales the zero-field curvature, and a contribution from the curvature of the field-induced gap correction. In the Kronig--Penney model, the latter drives the bifurcation at the zone boundary. The resulting local maximum of the dressed gap produces an additional van Hove feature above the lower edge of the instantaneous interband spectrum. In the same model, a sign change in the short-time return contrast between the zone boundary and nearby momenta signals the reversal of gap curvature. An accelerated optical superlattice offers a possible realization of the same phase-sensitive test with cold atoms."
+      "date": "2027-01-01T07:01:00+00:00",
+      "link": "https://pubs.acs.org/nalefd/article/doi/10.1021/acs.nanolett.6c05276/5503863/Colloidal-2D-WS2-Nanosheets-Exhibiting-High-Purity",
+      "doi": "10.1021/acs.nanolett.6c05276",
+      "summary": "Abstract The search for quantum emitters, delivering single photons at cryogenic and elevated temperatures for photonic quantum technologies, is ever progressing. For example, μm-sized WS 2 monolayers exhibit single photon emission by local defect engineering. Here, we show that wet-chemically synthesized monolayered WS 2 nanosheets with lateral sizes of 14 ± 6 nm readily emit single photons without the need for defect engineering or spectral filtering. Single particle spectroscopy of 70 individual nanosheets shows photoluminescence from excitons (2.02 eV), trions (1.94 eV) and defect-localized states (1.85 eV) with fast emission (τ 1 &lt; 0.2 ns, τ 2 = 3.2 ns), allowing highly frequent excitation cycles. Pulsed at 80 MHz, colloidal WS 2 nanosheets exhibit limited spectral diffusion, no blinking and distinct photon antibunching ( g 2 (0) = 0.07 at 5 K), thereby tackling challenges of established colloidal quantum dot systems (blinking, longer emission cycles), while retaining high single photon purity as key quality of deterministic quantum emitters."
     },
     {
       "journalKey": "arXivCM",
@@ -5150,20 +5027,6 @@
       "summary": "Knowing the three-dimensional atomic structures of molecules and clusters is fundamental to understanding their reactivity and assembly. A ring of carbon atoms and a hollow cage can share a chemical formula. How the atoms are arranged determines which sites a reactant can reach. Yet binding to another species or landing on a surface can rearrange those very sites that govern chemistry. To gain this structural information still remains a central challenge. Here we show that a chemical formula and a single collision area directly guide the three-dimensional placement of atoms without a predefined bond map. Our equivariant generative model, Area2Atom, recovers structures within 0.1 nm for over 90% of unseen clusters and molecules, boosts exact molecular bonding recovery 2.6-fold over composition alone and compresses quantum-chemical cluster searches by an order of magnitude. For measured areas across unseen clusters, Area2Atom proposes their atomic structures with collision areas matching those of measurements to ~0.01 nm^2, while sweeping the prescribed area reveals how chemical bonding governs three-dimensional shape across 50 elements. Converting a single global observable into atomic coordinates establishes a direct bridge from measurements to atomic structure, reactivity and atomic assembly."
     },
     {
-      "journalKey": "NanoLett",
-      "journal": "Nano Letters",
-      "journalShort": "Nano Lett.",
-      "type": "published",
-      "title": "Atomic-Resolution STEM-EELS Mapping toward the Multi-keV Regime: Experiment Design, Acquisition, Analysis, and Validation",
-      "authors": [
-        "Hongguang Wang, Yuhan Wang, Saleh Gorji, Julius Bürger, Kersten Hahn, Ray Twesten, Liam Spillane, and Peter A. van Aken"
-      ],
-      "date": "2026-12-31T01:00:50+00:00",
-      "link": "https://pubs.acs.org/nalefd/article/doi/10.1021/acs.nanolett.6c04246/5503222/Atomic-Resolution-STEM-EELS-Mapping-toward-the",
-      "doi": "10.1021/acs.nanolett.6c04246",
-      "summary": "Abstract Electron energy-loss spectroscopy (EELS) in scanning transmission electron microscopy (STEM) combines absorption-like spectroscopy with atomic-scale mapping of composition, bonding, and electronic structure. Yet atomic-resolution EELS mapping remains confined below 2–3 keV, whereas technologically important transition-metal K and rare-earth L edges lie in the multi-keV range. Extending EELS to these energies is challenging because of weak inelastic cross sections, chromatic effects, detector noise, specimen drift, and limited counting statistics. Here, we present a practical tutorial for extending atomic-resolution STEM-EELS mapping into this regime. We guide readers through edge and specimen selection, thickness and dose considerations, microscope–spectrometer coupling, counted and multiframe acquisition, map reconstruction, and validation. We demonstrate this workflow with atomic-resolution Mn- L (ca. 640 eV), Sr- L (ca. 1.9 keV), and Mn- K (ca. 6.5 keV) maps in SrMnO 3 . Finally, we discuss common failure modes and reporting standards to promote reproducible measurements of edges difficult to access using conventional atomic-resolution core-loss EELS."
-    },
-    {
       "journalKey": "arXivCM",
       "journal": "arXiv: cond-mat",
       "journalShort": "arXiv cond-mat",
@@ -8231,20 +8094,6 @@
       "summary": "Nature Communications, Published online: 29 December 2026; doi:10.1038/s41467-026-80646-x Valley-locked modes offer robust wave transport but are usually confined to fixed interfaces. Here, the authors show that in-plane Dirac-mass modulation reconfigures acoustic modes between opposite boundaries and extended bulk-like states, enabling spatial transfer and routing."
     },
     {
-      "journalKey": "Newton",
-      "journal": "Newton",
-      "journalShort": "Newton",
-      "type": "published",
-      "title": "Cascade Bi-Sb thermoelectric device for cryogenic cooling",
-      "authors": [
-        "Jiang Chen, Chenhao Lin, Feng Jiang, Longzhi Wu, Xiaojing Ma, Zhengtao Wang, Chaowang Wang, Yao Xu, Wen Zhong, Sheng Ye, Yifan Zhou, Shizhen Zhi, Yue Wu, Kun Liang, Linlin Song, Dongxiang Lv, Feng Cao, Qian Zhang, Jun Mao"
-      ],
-      "date": "2026-12-29T00:00:00+00:00",
-      "link": "https://www.cell.com/newton/fulltext/S2950-6360(26)00377-4?rss=yes",
-      "doi": "10.1016/j.newton.2026.100775",
-      "summary": "Chen et al. combine a bismuth–antimony alloy, low-resistance nickel contacts, and a three-stage design to extend solid-state cooling to cryogenic temperatures. With the hot side held at 150 K, the cooler reaches a maximum temperature difference of about 24.2 K and a maximum cooling power of about 0.74 W, exceeding a bismuth telluride cooler tested under the same hot-side conditions."
-    },
-    {
       "journalKey": "NatMater",
       "journal": "Nature Materials",
       "journalShort": "Nat Mater.",
@@ -8326,6 +8175,20 @@
       "link": "https://www.nature.com/articles/s41563-026-02847-5",
       "doi": "10.1038/s41563-026-02847-5",
       "summary": "Nature Materials, Published online: 29 December 2026; doi:10.1038/s41563-026-02847-5 Magnetic particle imaging probes that switch on in response to biochemical activity are reported. Gadolinium chelates dampen signals from iron oxide nanoclusters, enabling the detection of nitric oxide, glutathione and granzyme B in cells and mouse models."
+    },
+    {
+      "journalKey": "Newton",
+      "journal": "Newton",
+      "journalShort": "Newton",
+      "type": "published",
+      "title": "Cascade Bi-Sb thermoelectric device for cryogenic cooling",
+      "authors": [
+        "Jiang Chen, Chenhao Lin, Feng Jiang, Longzhi Wu, Xiaojing Ma, Zhengtao Wang, Chaowang Wang, Yao Xu, Wen Zhong, Sheng Ye, Yifan Zhou, Shizhen Zhi, Yue Wu, Kun Liang, Linlin Song, Dongxiang Lv, Feng Cao, Qian Zhang, Jun Mao"
+      ],
+      "date": "2026-12-29T00:00:00+00:00",
+      "link": "https://www.cell.com/newton/fulltext/S2950-6360(26)00377-4?rss=yes",
+      "doi": "10.1016/j.newton.2026.100775",
+      "summary": "Chen et al. combine a bismuth–antimony alloy, low-resistance nickel contacts, and a three-stage design to extend solid-state cooling to cryogenic temperatures. With the hot side held at 150 K, the cooler reaches a maximum temperature difference of about 24.2 K and a maximum cooling power of about 0.74 W, exceeding a bismuth telluride cooler tested under the same hot-side conditions."
     },
     {
       "journalKey": "PRL",
@@ -12801,61 +12664,6 @@
       "summary": "Science, Volume 394, Issue 6831, Page 1427-1429, December 2026."
     },
     {
-      "journalKey": "NatNano",
-      "journal": "Nature Nanotechnology",
-      "journalShort": "Nat Nano.",
-      "type": "published",
-      "title": "Geometric design of DNA nanostructures with non-planar curved helices",
-      "authors": [
-        "Nicolas Levy",
-        "Julie Finkel",
-        "Allan Mills",
-        "Gerrit David Wilkens",
-        "Anjelica Kucinic",
-        "Aurélie Ancelin",
-        "Pacôme Perrotin",
-        "Pierre Marcus",
-        "Octave Hazard",
-        "Joris Picot",
-        "Daria Pchelina",
-        "Gaëtan Bellot",
-        "Nicolas Schabanel"
-      ],
-      "date": "2026-12-24T00:00:00+00:00",
-      "link": "https://www.nature.com/articles/s41565-026-02353-4",
-      "doi": "10.1038/s41565-026-02353-4",
-      "summary": "Nature Nanotechnology, Published online: 24 December 2026; doi:10.1038/s41565-026-02353-4 An algorithmic DNA origami design framework enables precise nucleotide placement along complex three-dimensional curved helices and twist-rich, compartmentalized biomimetic nanostructures with full surface addressability."
-    },
-    {
-      "journalKey": "NatNano",
-      "journal": "Nature Nanotechnology",
-      "journalShort": "Nat Nano.",
-      "type": "published",
-      "title": "Local vehicular transport in sliding-lock polymer electrolytes enables high-energy lithium metal batteries",
-      "authors": [
-        "Ruixin Lv",
-        "Chong Luo",
-        "Wenhao Sun",
-        "Ke Wang",
-        "Wangming Tang",
-        "Jiahao Du",
-        "Yi Liu",
-        "Bingran Liu",
-        "Yuhang Zhang",
-        "Ning Zhang",
-        "Lei Chen",
-        "Yang Li",
-        "Xingjiang Liu",
-        "Li Li",
-        "Feng Wu",
-        "Renjie Chen"
-      ],
-      "date": "2026-12-24T00:00:00+00:00",
-      "link": "https://www.nature.com/articles/s41565-026-02351-6",
-      "doi": "10.1038/s41565-026-02351-6",
-      "summary": "Nature Nanotechnology, Published online: 24 December 2026; doi:10.1038/s41565-026-02351-6 A sliding-lock polymer electrolyte uses crown-ether coordination to promote local vehicular Li-ion transport while retaining mechanical stability, enabling 4.12 Ah lithium-metal pouch cells with an initial cell-level specific energy >500 Wh kg−1."
-    },
-    {
       "journalKey": "NatMater",
       "journal": "Nature Materials",
       "journalShort": "Nat Mater.",
@@ -12924,6 +12732,61 @@
       "link": "https://www.nature.com/articles/s41563-026-02857-3",
       "doi": "10.1038/s41563-026-02857-3",
       "summary": "Nature Materials, Published online: 24 December 2026; doi:10.1038/s41563-026-02857-3 As structural materials are deployed in increasingly demanding environments, research efforts are expanding beyond strength and ductility to address the broader challenge of mechanical reliability."
+    },
+    {
+      "journalKey": "NatNano",
+      "journal": "Nature Nanotechnology",
+      "journalShort": "Nat Nano.",
+      "type": "published",
+      "title": "Geometric design of DNA nanostructures with non-planar curved helices",
+      "authors": [
+        "Nicolas Levy",
+        "Julie Finkel",
+        "Allan Mills",
+        "Gerrit David Wilkens",
+        "Anjelica Kucinic",
+        "Aurélie Ancelin",
+        "Pacôme Perrotin",
+        "Pierre Marcus",
+        "Octave Hazard",
+        "Joris Picot",
+        "Daria Pchelina",
+        "Gaëtan Bellot",
+        "Nicolas Schabanel"
+      ],
+      "date": "2026-12-24T00:00:00+00:00",
+      "link": "https://www.nature.com/articles/s41565-026-02353-4",
+      "doi": "10.1038/s41565-026-02353-4",
+      "summary": "Nature Nanotechnology, Published online: 24 December 2026; doi:10.1038/s41565-026-02353-4 An algorithmic DNA origami design framework enables precise nucleotide placement along complex three-dimensional curved helices and twist-rich, compartmentalized biomimetic nanostructures with full surface addressability."
+    },
+    {
+      "journalKey": "NatNano",
+      "journal": "Nature Nanotechnology",
+      "journalShort": "Nat Nano.",
+      "type": "published",
+      "title": "Local vehicular transport in sliding-lock polymer electrolytes enables high-energy lithium metal batteries",
+      "authors": [
+        "Ruixin Lv",
+        "Chong Luo",
+        "Wenhao Sun",
+        "Ke Wang",
+        "Wangming Tang",
+        "Jiahao Du",
+        "Yi Liu",
+        "Bingran Liu",
+        "Yuhang Zhang",
+        "Ning Zhang",
+        "Lei Chen",
+        "Yang Li",
+        "Xingjiang Liu",
+        "Li Li",
+        "Feng Wu",
+        "Renjie Chen"
+      ],
+      "date": "2026-12-24T00:00:00+00:00",
+      "link": "https://www.nature.com/articles/s41565-026-02351-6",
+      "doi": "10.1038/s41565-026-02351-6",
+      "summary": "Nature Nanotechnology, Published online: 24 December 2026; doi:10.1038/s41565-026-02351-6 A sliding-lock polymer electrolyte uses crown-ether coordination to promote local vehicular Li-ion transport while retaining mechanical stability, enabling 4.12 Ah lithium-metal pouch cells with an initial cell-level specific energy >500 Wh kg−1."
     },
     {
       "journalKey": "PRL",
@@ -15474,6 +15337,48 @@
       "publisher": "American Physical Society"
     },
     {
+      "journalKey": "Newton",
+      "journal": "Newton",
+      "journalShort": "Newton",
+      "type": "published",
+      "title": "The simplest detection-loophole-free quantum steering",
+      "authors": [
+        "Nandana T. Raveendranath, Travis J. Baker, Emanuele Polino, Marwan Haddara, L. Krister Shalm, Varun B. Verma, Geoff J. Pryde, Sergei Slussarenko, Howard M. Wiseman, Nora Tischler"
+      ],
+      "date": "2026-12-23T00:00:00+00:00",
+      "link": "https://www.cell.com/newton/fulltext/S2950-6360(26)00375-0?rss=yes",
+      "doi": "10.1016/j.newton.2026.100773",
+      "summary": "Raveendranath et al. present a minimal-resource protocol for quantum steering, a foundational concept in quantum information science. The fundamental efficiency threshold for detection-loophole-free quantum steering is discovered to remain the same even in this minimal scenario. A photonic experiment is performed to validate these findings, achieving the simplest detection-loophole-free steering close to the detection efficiency threshold, with only one single-photon detector at the untrusted side."
+    },
+    {
+      "journalKey": "Newton",
+      "journal": "Newton",
+      "journalShort": "Newton",
+      "type": "published",
+      "title": "All-optical excitation of spin polarization in d-wave altermagnets",
+      "authors": [
+        "Marius Weber, Stephan Wust, Luca Felipe Haag, Paul Herrgen, Akashdeep Akashdeep, Kai Leckron, Christin Schmitt, Rafael Ramos, Takashi Kikkawa, Eiji Saitoh, Mathias Kläui, Libor Šmejkal, Jairo Sinova, Martin Aeschlimann, Gerhard Jakob, Benjamin Stadtmüller, Hans Christian Schneider"
+      ],
+      "date": "2026-12-23T00:00:00+00:00",
+      "link": "https://www.cell.com/newton/fulltext/S2950-6360(26)00372-5?rss=yes",
+      "doi": "10.1016/j.newton.2026.100770",
+      "summary": "Weber et al. perform ultrafast optical measurements on the altermagnet RuO2 and demonstrate theoretically that linearly polarized laser pulses can excite electrons in specific regions of momentum space, so that linear polarization of light can be used to control electronic spin polarization. Their approach also presents an all-optical, table-top approach for detecting altermagnetic order in d-wave altermagnets."
+    },
+    {
+      "journalKey": "Newton",
+      "journal": "Newton",
+      "journalShort": "Newton",
+      "type": "published",
+      "title": "Quantum-inspired tensor networks in machine learning models",
+      "authors": [
+        "Guillermo Valverde, Igor García-Olaizola, Giannicola Scarpa, Alejandro Pozas-Kerstjens"
+      ],
+      "date": "2026-12-23T00:00:00+00:00",
+      "link": "https://www.cell.com/newton/fulltext/S2950-6360(26)00370-1?rss=yes",
+      "doi": "10.1016/j.newton.2026.100768",
+      "summary": "Tensor networks, developed to tame the exponential complexity of quantum many-body systems, are increasingly explored as a potential way to make machine learning models smaller, more interpretable, and more private. In this review, Valverde et al. survey the use of tensor-network methods in machine learning. Among others, they analyze native tensor-network models and tensorized neural networks across compression, explainability, privacy, and quantum machine learning, separating established results from small-scale evidence."
+    },
+    {
       "journalKey": "Nature",
       "journal": "Nature",
       "journalShort": "Nature",
@@ -16074,48 +15979,6 @@
       "link": "https://www.nature.com/articles/s41586-026-11456-w",
       "doi": "10.1038/s41586-026-11456-w",
       "summary": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11456-w A cognitive-map learning system on a memristive chip demonstrates fully on-chip training and planning, providing a hardware-efficient framework for use in edge devices such as wearables, drones and robots."
-    },
-    {
-      "journalKey": "Newton",
-      "journal": "Newton",
-      "journalShort": "Newton",
-      "type": "published",
-      "title": "The simplest detection-loophole-free quantum steering",
-      "authors": [
-        "Nandana T. Raveendranath, Travis J. Baker, Emanuele Polino, Marwan Haddara, L. Krister Shalm, Varun B. Verma, Geoff J. Pryde, Sergei Slussarenko, Howard M. Wiseman, Nora Tischler"
-      ],
-      "date": "2026-12-23T00:00:00+00:00",
-      "link": "https://www.cell.com/newton/fulltext/S2950-6360(26)00375-0?rss=yes",
-      "doi": "10.1016/j.newton.2026.100773",
-      "summary": "Raveendranath et al. present a minimal-resource protocol for quantum steering, a foundational concept in quantum information science. The fundamental efficiency threshold for detection-loophole-free quantum steering is discovered to remain the same even in this minimal scenario. A photonic experiment is performed to validate these findings, achieving the simplest detection-loophole-free steering close to the detection efficiency threshold, with only one single-photon detector at the untrusted side."
-    },
-    {
-      "journalKey": "Newton",
-      "journal": "Newton",
-      "journalShort": "Newton",
-      "type": "published",
-      "title": "All-optical excitation of spin polarization in d-wave altermagnets",
-      "authors": [
-        "Marius Weber, Stephan Wust, Luca Felipe Haag, Paul Herrgen, Akashdeep Akashdeep, Kai Leckron, Christin Schmitt, Rafael Ramos, Takashi Kikkawa, Eiji Saitoh, Mathias Kläui, Libor Šmejkal, Jairo Sinova, Martin Aeschlimann, Gerhard Jakob, Benjamin Stadtmüller, Hans Christian Schneider"
-      ],
-      "date": "2026-12-23T00:00:00+00:00",
-      "link": "https://www.cell.com/newton/fulltext/S2950-6360(26)00372-5?rss=yes",
-      "doi": "10.1016/j.newton.2026.100770",
-      "summary": "Weber et al. perform ultrafast optical measurements on the altermagnet RuO2 and demonstrate theoretically that linearly polarized laser pulses can excite electrons in specific regions of momentum space, so that linear polarization of light can be used to control electronic spin polarization. Their approach also presents an all-optical, table-top approach for detecting altermagnetic order in d-wave altermagnets."
-    },
-    {
-      "journalKey": "Newton",
-      "journal": "Newton",
-      "journalShort": "Newton",
-      "type": "published",
-      "title": "Quantum-inspired tensor networks in machine learning models",
-      "authors": [
-        "Guillermo Valverde, Igor García-Olaizola, Giannicola Scarpa, Alejandro Pozas-Kerstjens"
-      ],
-      "date": "2026-12-23T00:00:00+00:00",
-      "link": "https://www.cell.com/newton/fulltext/S2950-6360(26)00370-1?rss=yes",
-      "doi": "10.1016/j.newton.2026.100768",
-      "summary": "Tensor networks, developed to tame the exponential complexity of quantum many-body systems, are increasingly explored as a potential way to make machine learning models smaller, more interpretable, and more private. In this review, Valverde et al. survey the use of tensor-network methods in machine learning. Among others, they analyze native tensor-network models and tensorized neural networks across compression, explainability, privacy, and quantum machine learning, separating established results from small-scale evidence."
     },
     {
       "journalKey": "PRL",
@@ -20533,6 +20396,91 @@
       "arxiv": "https://arxiv.org/abs/2606.11010v1"
     },
     {
+      "journalKey": "NatNano",
+      "journal": "Nature Nanotechnology",
+      "journalShort": "Nat Nano.",
+      "type": "published",
+      "title": "Label-free optical differentiation of single diffusing amino acids at picomolar concentrations",
+      "authors": [
+        "Julia K. Rasch",
+        "Anna L. Clayborn",
+        "Daniel Sole-Barber",
+        "Carlos A. Saavedra",
+        "Sushu Wan",
+        "Alex J. Fairhall",
+        "Frank Hu",
+        "Jeffrey Bartz",
+        "Yulia Elsner",
+        "Anders J. Bergsten",
+        "Z. Donte’ Young",
+        "Itzel D. Ruiz Barrera",
+        "T. H. Kendrixe Mone",
+        "Nasrin Asgari",
+        "Thomas E. Markland",
+        "Randall H. Goldsmith"
+      ],
+      "date": "2026-12-21T00:00:00+00:00",
+      "link": "https://www.nature.com/articles/s41565-026-02364-1",
+      "doi": "10.1038/s41565-026-02364-1",
+      "summary": "Nature Nanotechnology, Published online: 21 December 2026; doi:10.1038/s41565-026-02364-1 Fibre Fabry–Perot microcavities enable label-free discrimination of diffusing single amino acids, including glycine, in a rolling detection window, with characteristic neuromorphic transmission bursts."
+    },
+    {
+      "journalKey": "NanoLett",
+      "journal": "Nano Letters",
+      "journalShort": "Nano Lett.",
+      "type": "published",
+      "title": "Controlling Terahertz Spintronic Photocurrents in 2D-Semiconductor|Ferromagnet Heterostructures through a Functional Hybrid Interface",
+      "authors": [
+        "Afnan Alostaz, Reza Rouzegar, Eddie Harris-Lee, Genaro Bierhance, Xinhou Chen, Shijie Wang, Kuan Eng Johnson Goh, Daniel E. Bürgler, Claus M. Schneider, Hyunsoo Yang, Elbert E. M. Chia, Sangeeta Sharma, Tobias Kampfrath, and Tom S. Seifert"
+      ],
+      "date": "2026-12-21T00:00:00+00:00",
+      "link": "https://pubs.acs.org/nalefd/article/26/51/17898/5497653/Controlling-Terahertz-Spintronic-Photocurrents-in",
+      "doi": "10.1021/acs.nanolett.6c05330",
+      "summary": "Abstract A profound understanding of terahertz (THz) spin and charge currents in heterostructures involving ferromagnets and two-dimensional (2D) materials promises emerging applications in high-speed sensing and data processing. Yet, ultrafast experimental insights remain limited. Here, we study the efficient photogeneration of THz spin and charge currents in bilayers made from the transition-metal dichalcogenide (TMD) MoS 2 and the ferromagnetic metal (FM) Co. We find that the photocurrent amplitude strongly depends on the pump-photon energy, as previously reported. Surprisingly, however, the current dynamics remains nearly identical for pump-photon energies above and below the MoS 2 band gap. Supported by ab initio calculations, we conclude that an interfacial hybrid metallic layer forms at the MoS 2 /Co boundary with pronounced photon-energy-dependent absorptance that acts like a pump-energy transducer, increasing the spin current in the nearby Co. Our results uncover interfacial hybridization as a yet unexplored route for efficient ultrafast photocurrent generation in 2D-TMD|FM structures."
+    },
+    {
+      "journalKey": "NanoLett",
+      "journal": "Nano Letters",
+      "journalShort": "Nano Lett.",
+      "type": "published",
+      "title": "van der Waals Heterointerfaces for Deterministic Stabilization of Oppositely Charged Domain Walls in Ferroelectric Oxides",
+      "authors": [
+        "Shanzheng Du, Yaqi Shen, Chuanzheng Liao, Jialiang Tang, Chaofeng Gao, Yingchun Cheng, Yahua Yuan, Xiaochi Liu, Fei Xue, Hang Luo, Xuefan Zhou, Dou Zhang, and Jian Sun"
+      ],
+      "date": "2026-12-21T00:00:00+00:00",
+      "link": "https://pubs.acs.org/nalefd/article/26/51/17784/5497558/van-der-Waals-Heterointerfaces-for-Deterministic",
+      "doi": "10.1021/acs.nanolett.6c04554",
+      "summary": "Abstract Stabilization of oppositely charged domain walls (CDWs) in ferroelectric oxides is limited by native-defect asymmetry. Here, we demonstrate deterministic stabilization of both head-to-head (HH) and tail-to-tail (TT) CDWs in single-crystalline Bi 4 Ti 3 O 12 (BiT) using van der Waals heterointerfaces. Spectroscopic and structural analyses reveal the presence of considerable oxygen-deficiency-related defects and negligible bismuth vacancies of &lt;1% in pristine BiT. This pronounced native-defect asymmetry leads to unstable HH walls for lack of negative screening charges. Integrating few-layer MoS 2 and WSe 2 as external electron sources overcomes this limitation. HH CDWs are reliably formed and remain stable for over 60 min. Control experiments utilizing insulating h-BN layers confirm that stabilization arises from interfacial carrier injection rather than other interfacial effects. This nondestructive approach decouples CDW screening from intrinsic lattice chemistry and offers a general route to tailoring localized electronic states and domain-wall configurations in complex oxides."
+    },
+    {
+      "journalKey": "NanoLett",
+      "journal": "Nano Letters",
+      "journalShort": "Nano Lett.",
+      "type": "published",
+      "title": "Macroscopic Surface Plasmonic Fields on ∼5 nm Au Nanoparticle Monolayer Superlattices Enabled by Electronic Coupling and a Visible-Range Epsilon-Near-Zero Response",
+      "authors": [
+        "Haochuan Feng, Wuwen Yan, Quan Shui, Xiuqi Shi, Shirui Weng, and Liangbao Yang"
+      ],
+      "date": "2026-12-21T00:00:00+00:00",
+      "link": "https://pubs.acs.org/nalefd/article/26/51/17823/5497533/Macroscopic-Surface-Plasmonic-Fields-on-5-nm-Au",
+      "doi": "10.1021/acs.nanolett.6c04920",
+      "summary": "Abstract Intense local plasmonic fields in noble-metal nanostructures underpin surface-enhanced Raman scattering (SERS), plasmonic catalysis, and nonlinear optics. However, such hotspots occupy only a tiny fraction of the surface, and large-area surface plasmonic fields remain difficult to realize. Here, we construct macroscopic surface plasmonic-field enhancement using a monolayer superlattice of ultrasmall (∼5 nm) gold nanoparticles with an estimated subnanometer interparticle spacing (∼0.8 nm). Scattering-type scanning near-field optical microscopy and electron energy-loss spectroscopy reveal a spatially extended and relatively uniform plasmonic response, and SERS measurements show strong, spatially reproducible signals from probe molecules adsorbed on the superlattice surface. Electronic-structure and transport measurements support enhanced electronic coupling across the subnanometer interparticle gaps. This collective electronic behavior is correlated with an epsilon-near-zero optical response in the visible range, which contributes to the high-coverage and spatially uniform enhancement observed experimentally. The strategy offers a route to uniform plasmonic enhancement for spectroscopy, sensing, and catalysis."
+    },
+    {
+      "journalKey": "Newton",
+      "journal": "Newton",
+      "journalShort": "Newton",
+      "type": "published",
+      "title": "Observation of large interfacial Dzyaloshinskii-Moriya interaction in an antiferromagnet/heavy metal heterostructure",
+      "authors": [
+        "Kyung Jae Lee, Kouta Kondou, Takuya Nomoto, Tomoya Higo, Masashi Kawaguchi, Takashi Koretsune, Shinji Miwa, Masamitsu Hayashi, Satoru Nakatsuji"
+      ],
+      "date": "2026-12-21T00:00:00+00:00",
+      "link": "https://www.cell.com/newton/fulltext/S2950-6360(26)00362-2?rss=yes",
+      "doi": "10.1016/j.newton.2026.100760",
+      "summary": "Lee et al. observe a large interfacial Dzyaloshinskii-Moriya interaction (i-DMI) in the noncollinear antiferromagnet/heavy metal heterostructure Mn3Sn/W. Its effective field follows the kagome plane anisotropy and increases as the Mn3Sn layer becomes thinner, supporting an interfacial origin. The i-DMI energy density exceeds representative ferromagnet/W values and may be enhanced by the chiral antiferromagnetic interface, highlighting such interfaces as a promising platform for strong chiral magnetic interactions."
+    },
+    {
       "journalKey": "Nature",
       "journal": "Nature",
       "journalShort": "Nature",
@@ -20695,91 +20643,6 @@
       "summary": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04135-3 Those who participate in trials of cell and gene therapies — especially children — need better protection."
     },
     {
-      "journalKey": "NatNano",
-      "journal": "Nature Nanotechnology",
-      "journalShort": "Nat Nano.",
-      "type": "published",
-      "title": "Label-free optical differentiation of single diffusing amino acids at picomolar concentrations",
-      "authors": [
-        "Julia K. Rasch",
-        "Anna L. Clayborn",
-        "Daniel Sole-Barber",
-        "Carlos A. Saavedra",
-        "Sushu Wan",
-        "Alex J. Fairhall",
-        "Frank Hu",
-        "Jeffrey Bartz",
-        "Yulia Elsner",
-        "Anders J. Bergsten",
-        "Z. Donte’ Young",
-        "Itzel D. Ruiz Barrera",
-        "T. H. Kendrixe Mone",
-        "Nasrin Asgari",
-        "Thomas E. Markland",
-        "Randall H. Goldsmith"
-      ],
-      "date": "2026-12-21T00:00:00+00:00",
-      "link": "https://www.nature.com/articles/s41565-026-02364-1",
-      "doi": "10.1038/s41565-026-02364-1",
-      "summary": "Nature Nanotechnology, Published online: 21 December 2026; doi:10.1038/s41565-026-02364-1 Fibre Fabry–Perot microcavities enable label-free discrimination of diffusing single amino acids, including glycine, in a rolling detection window, with characteristic neuromorphic transmission bursts."
-    },
-    {
-      "journalKey": "NanoLett",
-      "journal": "Nano Letters",
-      "journalShort": "Nano Lett.",
-      "type": "published",
-      "title": "Controlling Terahertz Spintronic Photocurrents in 2D-Semiconductor|Ferromagnet Heterostructures through a Functional Hybrid Interface",
-      "authors": [
-        "Afnan Alostaz, Reza Rouzegar, Eddie Harris-Lee, Genaro Bierhance, Xinhou Chen, Shijie Wang, Kuan Eng Johnson Goh, Daniel E. Bürgler, Claus M. Schneider, Hyunsoo Yang, Elbert E. M. Chia, Sangeeta Sharma, Tobias Kampfrath, and Tom S. Seifert"
-      ],
-      "date": "2026-12-21T00:00:00+00:00",
-      "link": "https://pubs.acs.org/nalefd/article/26/51/17898/5497653/Controlling-Terahertz-Spintronic-Photocurrents-in",
-      "doi": "10.1021/acs.nanolett.6c05330",
-      "summary": "Abstract A profound understanding of terahertz (THz) spin and charge currents in heterostructures involving ferromagnets and two-dimensional (2D) materials promises emerging applications in high-speed sensing and data processing. Yet, ultrafast experimental insights remain limited. Here, we study the efficient photogeneration of THz spin and charge currents in bilayers made from the transition-metal dichalcogenide (TMD) MoS 2 and the ferromagnetic metal (FM) Co. We find that the photocurrent amplitude strongly depends on the pump-photon energy, as previously reported. Surprisingly, however, the current dynamics remains nearly identical for pump-photon energies above and below the MoS 2 band gap. Supported by ab initio calculations, we conclude that an interfacial hybrid metallic layer forms at the MoS 2 /Co boundary with pronounced photon-energy-dependent absorptance that acts like a pump-energy transducer, increasing the spin current in the nearby Co. Our results uncover interfacial hybridization as a yet unexplored route for efficient ultrafast photocurrent generation in 2D-TMD|FM structures."
-    },
-    {
-      "journalKey": "NanoLett",
-      "journal": "Nano Letters",
-      "journalShort": "Nano Lett.",
-      "type": "published",
-      "title": "van der Waals Heterointerfaces for Deterministic Stabilization of Oppositely Charged Domain Walls in Ferroelectric Oxides",
-      "authors": [
-        "Shanzheng Du, Yaqi Shen, Chuanzheng Liao, Jialiang Tang, Chaofeng Gao, Yingchun Cheng, Yahua Yuan, Xiaochi Liu, Fei Xue, Hang Luo, Xuefan Zhou, Dou Zhang, and Jian Sun"
-      ],
-      "date": "2026-12-21T00:00:00+00:00",
-      "link": "https://pubs.acs.org/nalefd/article/26/51/17784/5497558/van-der-Waals-Heterointerfaces-for-Deterministic",
-      "doi": "10.1021/acs.nanolett.6c04554",
-      "summary": "Abstract Stabilization of oppositely charged domain walls (CDWs) in ferroelectric oxides is limited by native-defect asymmetry. Here, we demonstrate deterministic stabilization of both head-to-head (HH) and tail-to-tail (TT) CDWs in single-crystalline Bi 4 Ti 3 O 12 (BiT) using van der Waals heterointerfaces. Spectroscopic and structural analyses reveal the presence of considerable oxygen-deficiency-related defects and negligible bismuth vacancies of &lt;1% in pristine BiT. This pronounced native-defect asymmetry leads to unstable HH walls for lack of negative screening charges. Integrating few-layer MoS 2 and WSe 2 as external electron sources overcomes this limitation. HH CDWs are reliably formed and remain stable for over 60 min. Control experiments utilizing insulating h-BN layers confirm that stabilization arises from interfacial carrier injection rather than other interfacial effects. This nondestructive approach decouples CDW screening from intrinsic lattice chemistry and offers a general route to tailoring localized electronic states and domain-wall configurations in complex oxides."
-    },
-    {
-      "journalKey": "NanoLett",
-      "journal": "Nano Letters",
-      "journalShort": "Nano Lett.",
-      "type": "published",
-      "title": "Macroscopic Surface Plasmonic Fields on ∼5 nm Au Nanoparticle Monolayer Superlattices Enabled by Electronic Coupling and a Visible-Range Epsilon-Near-Zero Response",
-      "authors": [
-        "Haochuan Feng, Wuwen Yan, Quan Shui, Xiuqi Shi, Shirui Weng, and Liangbao Yang"
-      ],
-      "date": "2026-12-21T00:00:00+00:00",
-      "link": "https://pubs.acs.org/nalefd/article/26/51/17823/5497533/Macroscopic-Surface-Plasmonic-Fields-on-5-nm-Au",
-      "doi": "10.1021/acs.nanolett.6c04920",
-      "summary": "Abstract Intense local plasmonic fields in noble-metal nanostructures underpin surface-enhanced Raman scattering (SERS), plasmonic catalysis, and nonlinear optics. However, such hotspots occupy only a tiny fraction of the surface, and large-area surface plasmonic fields remain difficult to realize. Here, we construct macroscopic surface plasmonic-field enhancement using a monolayer superlattice of ultrasmall (∼5 nm) gold nanoparticles with an estimated subnanometer interparticle spacing (∼0.8 nm). Scattering-type scanning near-field optical microscopy and electron energy-loss spectroscopy reveal a spatially extended and relatively uniform plasmonic response, and SERS measurements show strong, spatially reproducible signals from probe molecules adsorbed on the superlattice surface. Electronic-structure and transport measurements support enhanced electronic coupling across the subnanometer interparticle gaps. This collective electronic behavior is correlated with an epsilon-near-zero optical response in the visible range, which contributes to the high-coverage and spatially uniform enhancement observed experimentally. The strategy offers a route to uniform plasmonic enhancement for spectroscopy, sensing, and catalysis."
-    },
-    {
-      "journalKey": "Newton",
-      "journal": "Newton",
-      "journalShort": "Newton",
-      "type": "published",
-      "title": "Observation of large interfacial Dzyaloshinskii-Moriya interaction in an antiferromagnet/heavy metal heterostructure",
-      "authors": [
-        "Kyung Jae Lee, Kouta Kondou, Takuya Nomoto, Tomoya Higo, Masashi Kawaguchi, Takashi Koretsune, Shinji Miwa, Masamitsu Hayashi, Satoru Nakatsuji"
-      ],
-      "date": "2026-12-21T00:00:00+00:00",
-      "link": "https://www.cell.com/newton/fulltext/S2950-6360(26)00362-2?rss=yes",
-      "doi": "10.1016/j.newton.2026.100760",
-      "summary": "Lee et al. observe a large interfacial Dzyaloshinskii-Moriya interaction (i-DMI) in the noncollinear antiferromagnet/heavy metal heterostructure Mn3Sn/W. Its effective field follows the kagome plane anisotropy and increases as the Mn3Sn layer becomes thinner, supporting an interfacial origin. The i-DMI energy density exceeds representative ferromagnet/W values and may be enhanced by the chiral antiferromagnetic interface, highlighting such interfaces as a promising platform for strong chiral magnetic interactions."
-    },
-    {
       "journalKey": "NJP",
       "journal": "New Journal of Physics",
       "journalShort": "NJP",
@@ -20904,22 +20767,6 @@
       "link": "https://iopscience.iop.org/article/10.1088/0256-307X/44/1/010707",
       "doi": "10.1088/0256-307X/44/1/010707",
       "summary": "The interplay between magnetism and superconductivity provides fertile ground for engineering exotic topological phases, while dynamical control via periodic driving offers a unique avenue to access quantum states that are inaccessible in static equilibrium. Here, we propose a strategy to realize Floquet chiral topological superconductivity in an altermagnet–superconductor heterostructure driven by elliptically polarized light. We show that for s-wave pairing, the system undergoes a transition from a trivial to a chiral topological superconducting phase. More strikingly, with the introduction of mixed s+d-wave pairing, we find that the system can access Floquet chiral topological superconducting phases with highly tunable Chern numbers up to = 4. These exotic phases are attributed to the intertwining of altermagnetism, superconducting pairing, and the periodic driving field. Our results identify a theoretical mechanism for generating and controlling high-Chern-number chiral topological superconducting phases in proximitized altermagnetic systems."
-    },
-    {
-      "journalKey": "Nature",
-      "journal": "Nature",
-      "journalShort": "Nature",
-      "type": "published",
-      "title": "100 Years of Attenborough: a festive song by Nature",
-      "authors": [
-        "Nick Petrić Howe",
-        "Maren Hunsberger",
-        "Catriona Clarke"
-      ],
-      "date": "2026-12-19T00:00:00+00:00",
-      "link": "https://www.nature.com/articles/d41586-026-04164-y",
-      "doi": "10.1038/d41586-026-04164-y",
-      "summary": "Nature, Published online: 19 December 2026; doi:10.1038/d41586-026-04164-y To celebrate the 100th birthday of David Attenborough, this science song showcases the many things that have been named after the naturalist."
     }
   ]
 }
